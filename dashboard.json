@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T07:16:32.675281+00:00",
-  "player_database_source": "cache",
+  "generated_at": "2026-11-29T20:26:10.083754+00:00",
+  "player_database_source": "sleeper_api",
   "schema_version": 4,
   "league_id": "1394662729981120512",
   "season": "2026",
@@ -105,17 +105,17 @@
     {
       "slot": "WR2",
       "player": {
-        "player_id": "6801",
-        "name": "Tee Higgins",
+        "player_id": "13296",
+        "name": "Caleb Douglas",
         "position": "WR",
-        "team": "CIN",
+        "team": "MIA",
         "status": "Active",
         "active": true,
-        "injury_status": "Questionable",
+        "injury_status": null,
         "injury_notes": null,
         "depth_chart_position": "RWR",
-        "depth_chart_order": 2,
-        "search_rank": 36
+        "depth_chart_order": 1,
+        "search_rank": 199
       }
     },
     {
@@ -163,7 +163,7 @@
         "injury_notes": null,
         "depth_chart_position": "K",
         "depth_chart_order": 1,
-        "search_rank": 89
+        "search_rank": 91
       }
     },
     {
@@ -195,7 +195,7 @@
       "injury_notes": null,
       "depth_chart_position": "QB",
       "depth_chart_order": 1,
-      "search_rank": 22
+      "search_rank": 20
     },
     {
       "player_id": "12507",
@@ -237,6 +237,19 @@
       "search_rank": 98
     },
     {
+      "player_id": "6801",
+      "name": "Tee Higgins",
+      "position": "WR",
+      "team": "CIN",
+      "status": "Active",
+      "active": true,
+      "injury_status": "Out",
+      "injury_notes": null,
+      "depth_chart_position": "RWR",
+      "depth_chart_order": 2,
+      "search_rank": 36
+    },
+    {
       "player_id": "8132",
       "name": "Tyler Allgeier",
       "position": "RB",
@@ -248,19 +261,6 @@
       "depth_chart_position": "RB",
       "depth_chart_order": 1,
       "search_rank": 89
-    },
-    {
-      "player_id": "SEA",
-      "name": "Seahawks",
-      "position": "DEF",
-      "team": "SEA",
-      "status": null,
-      "active": true,
-      "injury_status": null,
-      "injury_notes": null,
-      "depth_chart_position": null,
-      "depth_chart_order": null,
-      "search_rank": null
     }
   ],
   "reserve": [
@@ -281,7 +281,7 @@
   "current_matchup": {
     "week": 12,
     "matchup_id": 5,
-    "my_points": 68.1,
+    "my_points": 101.18,
     "my_lineup": [
       {
         "slot": "QB",
@@ -350,17 +350,17 @@
       {
         "slot": "WR2",
         "player": {
-          "player_id": "6801",
-          "name": "Tee Higgins",
+          "player_id": "13296",
+          "name": "Caleb Douglas",
           "position": "WR",
-          "team": "CIN",
+          "team": "MIA",
           "status": "Active",
           "active": true,
-          "injury_status": "Questionable",
+          "injury_status": null,
           "injury_notes": null,
           "depth_chart_position": "RWR",
-          "depth_chart_order": 2,
-          "search_rank": 36
+          "depth_chart_order": 1,
+          "search_rank": 199
         }
       },
       {
@@ -408,7 +408,7 @@
           "injury_notes": null,
           "depth_chart_position": "K",
           "depth_chart_order": 1,
-          "search_rank": 89
+          "search_rank": 91
         }
       },
       {
@@ -432,7 +432,7 @@
       "roster_id": 2,
       "team_name": "Horsepower",
       "username": "MD1AZ",
-      "points": 62.0,
+      "points": 71.0,
       "lineup": [
         {
           "slot": "QB",
@@ -447,7 +447,7 @@
             "injury_notes": null,
             "depth_chart_position": "QB",
             "depth_chart_order": 1,
-            "search_rank": 290
+            "search_rank": 291
           }
         },
         {
@@ -495,7 +495,7 @@
             "injury_notes": null,
             "depth_chart_position": "LWR",
             "depth_chart_order": 1,
-            "search_rank": 5
+            "search_rank": 6
           }
         },
         {
@@ -533,17 +533,17 @@
         {
           "slot": "FLEX",
           "player": {
-            "player_id": "5872",
-            "name": "Deebo Samuel Sr.",
+            "player_id": "13301",
+            "name": "Antonio Williams",
             "position": "WR",
-            "team": "SF",
+            "team": "WAS",
             "status": "Active",
             "active": true,
             "injury_status": null,
             "injury_notes": null,
-            "depth_chart_position": "SWR",
+            "depth_chart_position": "LWR",
             "depth_chart_order": 2,
-            "search_rank": 130
+            "search_rank": 156
           }
         },
         {
@@ -559,7 +559,7 @@
             "injury_notes": null,
             "depth_chart_position": "K",
             "depth_chart_order": 1,
-            "search_rank": 155
+            "search_rank": 153
           }
         },
         {
@@ -582,6 +582,55 @@
     }
   },
   "recent_transactions": [
+    {
+      "transaction_id": "1432813501042147328",
+      "week": 12,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1795971868337,
+      "roster_ids": [
+        10
+      ],
+      "adds": [
+        {
+          "player": {
+            "player_id": "13296",
+            "name": "Caleb Douglas",
+            "position": "WR",
+            "team": "MIA",
+            "status": "Active",
+            "active": true,
+            "injury_status": null,
+            "injury_notes": null,
+            "depth_chart_position": "RWR",
+            "depth_chart_order": 1,
+            "search_rank": 199
+          },
+          "roster_id": 10,
+          "team_name": "FearNando Mendoza"
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "SEA",
+            "name": "Seahawks",
+            "position": "DEF",
+            "team": "SEA",
+            "status": null,
+            "active": true,
+            "injury_status": null,
+            "injury_notes": null,
+            "depth_chart_position": null,
+            "depth_chart_order": null,
+            "search_rank": null
+          },
+          "roster_id": 10,
+          "team_name": "FearNando Mendoza"
+        }
+      ],
+      "waiver_bid": null
+    },
     {
       "transaction_id": "1428595955736772608",
       "week": 10,
@@ -796,7 +845,7 @@
             "injury_notes": null,
             "depth_chart_position": "SWR",
             "depth_chart_order": 2,
-            "search_rank": 89
+            "search_rank": 91
           },
           "roster_id": 10,
           "team_name": "FearNando Mendoza"
@@ -896,37 +945,6 @@
       ],
       "drops": [],
       "waiver_bid": null
-    },
-    {
-      "transaction_id": "1423365913524051968",
-      "week": 8,
-      "type": "waiver",
-      "status": "complete",
-      "created": 1793719387946,
-      "roster_ids": [
-        10
-      ],
-      "adds": [
-        {
-          "player": {
-            "player_id": "13305",
-            "name": "Mike Washington Jr.",
-            "position": "RB",
-            "team": "LV",
-            "status": "Active",
-            "active": true,
-            "injury_status": null,
-            "injury_notes": null,
-            "depth_chart_position": "RB",
-            "depth_chart_order": 2,
-            "search_rank": 124
-          },
-          "roster_id": 10,
-          "team_name": "FearNando Mendoza"
-        }
-      ],
-      "drops": [],
-      "waiver_bid": null
     }
   ],
   "available_preview": {
@@ -955,7 +973,7 @@
         "injury_notes": null,
         "depth_chart_position": "QB",
         "depth_chart_order": 2,
-        "search_rank": 28
+        "search_rank": 27
       },
       {
         "player_id": "6797",
@@ -968,7 +986,7 @@
         "injury_notes": null,
         "depth_chart_position": "QB",
         "depth_chart_order": 3,
-        "search_rank": 34
+        "search_rank": 33
       },
       {
         "player_id": "12508",
@@ -981,7 +999,7 @@
         "injury_notes": "Surgery",
         "depth_chart_position": "QB",
         "depth_chart_order": 4,
-        "search_rank": 44
+        "search_rank": 43
       },
       {
         "player_id": "11563",
@@ -994,7 +1012,7 @@
         "injury_notes": null,
         "depth_chart_position": "QB",
         "depth_chart_order": 1,
-        "search_rank": 46
+        "search_rank": 45
       },
       {
         "player_id": "4892",
@@ -1007,7 +1025,7 @@
         "injury_notes": null,
         "depth_chart_position": "QB",
         "depth_chart_order": 1,
-        "search_rank": 77
+        "search_rank": 76
       },
       {
         "player_id": "5849",
@@ -1036,19 +1054,6 @@
         "search_rank": 92
       },
       {
-        "player_id": "13269",
-        "name": "Fernando Mendoza",
-        "position": "QB",
-        "team": "LV",
-        "status": "Active",
-        "active": true,
-        "injury_status": null,
-        "injury_notes": null,
-        "depth_chart_position": "QB",
-        "depth_chart_order": 1,
-        "search_rank": 108
-      },
-      {
         "player_id": "8161",
         "name": "Malik Willis",
         "position": "QB",
@@ -1060,6 +1065,19 @@
         "depth_chart_position": "QB",
         "depth_chart_order": 2,
         "search_rank": 122
+      },
+      {
+        "player_id": "138",
+        "name": "Ben Roethlisberger",
+        "position": "QB",
+        "team": "PIT",
+        "status": "Active",
+        "active": true,
+        "injury_status": null,
+        "injury_notes": null,
+        "depth_chart_position": null,
+        "depth_chart_order": null,
+        "search_rank": 176
       }
     ],
     "RB": [
@@ -1245,7 +1263,7 @@
         "injury_notes": null,
         "depth_chart_position": "SWR",
         "depth_chart_order": 2,
-        "search_rank": 89
+        "search_rank": 91
       },
       {
         "player_id": "10222",
@@ -1360,7 +1378,7 @@
         "team": "LAC",
         "status": "Active",
         "active": true,
-        "injury_status": "Questionable",
+        "injury_status": null,
         "injury_notes": null,
         "depth_chart_position": "TE",
         "depth_chart_order": 2,
@@ -1425,7 +1443,7 @@
         "team": "NYG",
         "status": "Active",
         "active": true,
-        "injury_status": null,
+        "injury_status": "Out",
         "injury_notes": null,
         "depth_chart_position": "TE",
         "depth_chart_order": 2,
