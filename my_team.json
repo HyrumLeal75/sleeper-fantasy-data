@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T20:26:10.083754+00:00",
-  "player_database_source": "sleeper_api",
+  "generated_at": "2026-11-30T08:06:04.340124+00:00",
+  "player_database_source": "cache",
   "schema_version": 4,
   "league_id": "1394662729981120512",
   "season": "2026",
@@ -503,7 +503,7 @@
   "current_matchup": {
     "week": 12,
     "matchup_id": 5,
-    "my_points": 101.18,
+    "my_points": 138.04,
     "my_lineup": [
       {
         "slot": "QB",
@@ -654,7 +654,7 @@
       "roster_id": 2,
       "team_name": "Horsepower",
       "username": "MD1AZ",
-      "points": 71.0,
+      "points": 137.4,
       "lineup": [
         {
           "slot": "QB",
@@ -6798,7 +6798,7 @@
     {
       "week": 12,
       "result": "W",
-      "points": 101.18,
+      "points": 138.04,
       "lineup": [
         {
           "slot": "QB",
@@ -6815,7 +6815,7 @@
             "depth_chart_order": 1,
             "search_rank": 102
           },
-          "points": 15.48
+          "points": 30.54
         },
         {
           "slot": "RB",
@@ -6832,7 +6832,7 @@
             "depth_chart_order": 1,
             "search_rank": 384
           },
-          "points": 11.6
+          "points": 18.3
         },
         {
           "slot": "RB",
@@ -6849,7 +6849,7 @@
             "depth_chart_order": 1,
             "search_rank": 27
           },
-          "points": 1.1
+          "points": 2.3
         },
         {
           "slot": "WR",
@@ -6883,7 +6883,7 @@
             "depth_chart_order": 1,
             "search_rank": 199
           },
-          "points": 4.9
+          "points": 7.9
         },
         {
           "slot": "TE",
@@ -6900,7 +6900,7 @@
             "depth_chart_order": 1,
             "search_rank": 63
           },
-          "points": 0.0
+          "points": 10.9
         },
         {
           "slot": "FLEX",
@@ -6969,7 +6969,7 @@
             "depth_chart_order": 1,
             "search_rank": 20
           },
-          "points": 0.0
+          "points": 8.1
         },
         {
           "player": {
@@ -7001,7 +7001,7 @@
             "depth_chart_order": 1,
             "search_rank": 12
           },
-          "points": 0.0
+          "points": 21.9
         },
         {
           "player": {
@@ -7033,7 +7033,7 @@
             "depth_chart_order": 1,
             "search_rank": 98
           },
-          "points": 10.2
+          "points": 11.6
         },
         {
           "player": {
@@ -7065,14 +7065,14 @@
             "depth_chart_order": 1,
             "search_rank": 89
           },
-          "points": 0.0
+          "points": 16.6
         }
       ],
       "opponent": {
         "roster_id": 2,
         "team_name": "Horsepower",
         "username": "MD1AZ",
-        "points": 71.0,
+        "points": 137.4,
         "lineup": [
           {
             "slot": "QB",
@@ -7089,7 +7089,7 @@
               "depth_chart_order": 1,
               "search_rank": 291
             },
-            "points": 0.0
+            "points": 19.4
           },
           {
             "slot": "RB",
@@ -7140,7 +7140,7 @@
               "depth_chart_order": 1,
               "search_rank": 6
             },
-            "points": 0.0
+            "points": 32.8
           },
           {
             "slot": "WR",
@@ -7191,7 +7191,7 @@
               "depth_chart_order": 2,
               "search_rank": 156
             },
-            "points": 0.0
+            "points": 7.2
           },
           {
             "slot": "K",
@@ -7208,7 +7208,7 @@
               "depth_chart_order": 1,
               "search_rank": 153
             },
-            "points": 7.0
+            "points": 8.0
           },
           {
             "slot": "DEF",
@@ -7225,7 +7225,7 @@
               "depth_chart_order": null,
               "search_rank": null
             },
-            "points": 2.0
+            "points": 8.0
           }
         ],
         "bench": [
@@ -7259,7 +7259,7 @@
               "depth_chart_order": 2,
               "search_rank": 85
             },
-            "points": 6.3
+            "points": 14.0
           },
           {
             "player": {
@@ -7275,7 +7275,7 @@
               "depth_chart_order": 2,
               "search_rank": 130
             },
-            "points": 0.0
+            "points": 16.9
           },
           {
             "player": {
@@ -7291,7 +7291,7 @@
               "depth_chart_order": 2,
               "search_rank": 220
             },
-            "points": 13.8
+            "points": 14.5
           },
           {
             "player": {
@@ -7307,7 +7307,7 @@
               "depth_chart_order": 1,
               "search_rank": 34
             },
-            "points": 11.8
+            "points": 11.9
           },
           {
             "player": {
