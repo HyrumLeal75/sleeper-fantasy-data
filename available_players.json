@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T08:06:04.340124+00:00",
-  "player_database_source": "cache",
+  "generated_at": "2026-12-01T01:52:52.689346+00:00",
+  "player_database_source": "sleeper_api",
   "schema_version": 4,
   "league_id": "1394662729981120512",
   "season": "2026",
@@ -44,7 +44,7 @@
         "injury_notes": null,
         "depth_chart_position": "QB",
         "depth_chart_order": 2,
-        "search_rank": 27
+        "search_rank": 29
       },
       {
         "player_id": "6797",
@@ -96,7 +96,7 @@
         "injury_notes": null,
         "depth_chart_position": "QB",
         "depth_chart_order": 1,
-        "search_rank": 76
+        "search_rank": 77
       },
       {
         "player_id": "5849",
@@ -109,7 +109,7 @@
         "injury_notes": null,
         "depth_chart_position": "QB",
         "depth_chart_order": 3,
-        "search_rank": 89
+        "search_rank": 87
       },
       {
         "player_id": "4943",
@@ -136,6 +136,19 @@
         "depth_chart_position": "QB",
         "depth_chart_order": 2,
         "search_rank": 122
+      },
+      {
+        "player_id": "5870",
+        "name": "Daniel Jones",
+        "position": "QB",
+        "team": "ATL",
+        "status": "Active",
+        "active": true,
+        "injury_status": null,
+        "injury_notes": null,
+        "depth_chart_position": null,
+        "depth_chart_order": null,
+        "search_rank": 132
       },
       {
         "player_id": "138",
@@ -356,7 +369,7 @@
         "injury_notes": null,
         "depth_chart_position": "QB",
         "depth_chart_order": 1,
-        "search_rank": 473
+        "search_rank": 471
       },
       {
         "player_id": "6147",
@@ -408,7 +421,7 @@
         "injury_notes": null,
         "depth_chart_position": "QB",
         "depth_chart_order": 4,
-        "search_rank": 497
+        "search_rank": 495
       },
       {
         "player_id": "12511",
@@ -495,7 +508,7 @@
         "team": "CLE",
         "status": "Active",
         "active": true,
-        "injury_status": null,
+        "injury_status": "Out",
         "injury_notes": null,
         "depth_chart_position": "QB",
         "depth_chart_order": 4,
@@ -656,19 +669,6 @@
         "depth_chart_position": "QB",
         "depth_chart_order": 3,
         "search_rank": 596
-      },
-      {
-        "player_id": "6037",
-        "name": "Brett Rypien",
-        "position": "QB",
-        "team": "LV",
-        "status": "Active",
-        "active": true,
-        "injury_status": null,
-        "injury_notes": null,
-        "depth_chart_position": null,
-        "depth_chart_order": null,
-        "search_rank": 601
       }
     ],
     "RB": [
@@ -695,7 +695,7 @@
         "injury_status": "IR",
         "injury_notes": null,
         "depth_chart_position": "RB",
-        "depth_chart_order": 4,
+        "depth_chart_order": 5,
         "search_rank": 80
       },
       {
@@ -783,7 +783,7 @@
         "team": "LAC",
         "status": "Active",
         "active": true,
-        "injury_status": null,
+        "injury_status": "Questionable",
         "injury_notes": null,
         "depth_chart_position": "RB",
         "depth_chart_order": 2,
@@ -851,7 +851,7 @@
         "injury_status": "Out",
         "injury_notes": null,
         "depth_chart_position": "RB",
-        "depth_chart_order": 3,
+        "depth_chart_order": 6,
         "search_rank": 161
       },
       {
@@ -865,7 +865,7 @@
         "injury_notes": null,
         "depth_chart_position": "RB",
         "depth_chart_order": 2,
-        "search_rank": 161
+        "search_rank": 162
       },
       {
         "player_id": "13288",
@@ -981,7 +981,7 @@
         "injury_status": null,
         "injury_notes": null,
         "depth_chart_position": "RB",
-        "depth_chart_order": 4,
+        "depth_chart_order": 3,
         "search_rank": 190
       },
       {
@@ -1059,7 +1059,7 @@
         "injury_status": "IR",
         "injury_notes": null,
         "depth_chart_position": "RB",
-        "depth_chart_order": 4,
+        "depth_chart_order": 5,
         "search_rank": 339
       },
       {
@@ -1098,7 +1098,7 @@
         "injury_status": "Out",
         "injury_notes": null,
         "depth_chart_position": "RB",
-        "depth_chart_order": 4,
+        "depth_chart_order": 5,
         "search_rank": 375
       },
       {
@@ -1124,7 +1124,7 @@
         "injury_status": "Out",
         "injury_notes": null,
         "depth_chart_position": "RB",
-        "depth_chart_order": 4,
+        "depth_chart_order": 5,
         "search_rank": 412
       },
       {
@@ -1215,7 +1215,7 @@
         "injury_status": "Out",
         "injury_notes": null,
         "depth_chart_position": "RB",
-        "depth_chart_order": 3,
+        "depth_chart_order": 6,
         "search_rank": 466
       },
       {
@@ -1437,8 +1437,8 @@
         "active": true,
         "injury_status": null,
         "injury_notes": null,
-        "depth_chart_position": "SWR",
-        "depth_chart_order": 2,
+        "depth_chart_position": null,
+        "depth_chart_order": null,
         "search_rank": 123
       },
       {
@@ -1490,7 +1490,7 @@
         "injury_status": null,
         "injury_notes": null,
         "depth_chart_position": "RWR",
-        "depth_chart_order": 3,
+        "depth_chart_order": 2,
         "search_rank": 160
       },
       {
@@ -1515,7 +1515,7 @@
         "active": true,
         "injury_status": null,
         "injury_notes": null,
-        "depth_chart_position": "RWR",
+        "depth_chart_position": "LWR",
         "depth_chart_order": 3,
         "search_rank": 171
       },
@@ -1632,7 +1632,7 @@
         "active": true,
         "injury_status": null,
         "injury_notes": null,
-        "depth_chart_position": "LWR",
+        "depth_chart_position": "RWR",
         "depth_chart_order": 1,
         "search_rank": 184
       },
@@ -1724,7 +1724,7 @@
         "injury_status": null,
         "injury_notes": null,
         "depth_chart_position": "SWR",
-        "depth_chart_order": 4,
+        "depth_chart_order": 3,
         "search_rank": 195
       },
       {
@@ -1754,6 +1754,19 @@
         "search_rank": 197
       },
       {
+        "player_id": "13285",
+        "name": "Malachi Fields",
+        "position": "WR",
+        "team": "NYG",
+        "status": "Active",
+        "active": true,
+        "injury_status": null,
+        "injury_notes": null,
+        "depth_chart_position": "RWR",
+        "depth_chart_order": 2,
+        "search_rank": 199
+      },
+      {
         "player_id": "12497",
         "name": "Tory Horton",
         "position": "WR",
@@ -1776,20 +1789,7 @@
         "injury_status": "Out",
         "injury_notes": null,
         "depth_chart_position": "LWR",
-        "depth_chart_order": 6,
-        "search_rank": 201
-      },
-      {
-        "player_id": "13285",
-        "name": "Malachi Fields",
-        "position": "WR",
-        "team": "NYG",
-        "status": "Active",
-        "active": true,
-        "injury_status": null,
-        "injury_notes": null,
-        "depth_chart_position": "RWR",
-        "depth_chart_order": 2,
+        "depth_chart_order": 7,
         "search_rank": 201
       },
       {
@@ -1799,8 +1799,8 @@
         "team": "BAL",
         "status": "Active",
         "active": true,
-        "injury_status": null,
-        "injury_notes": null,
+        "injury_status": "Questionable",
+        "injury_notes": "Stinger",
         "depth_chart_position": "LWR",
         "depth_chart_order": 2,
         "search_rank": 203
@@ -1864,10 +1864,10 @@
         "team": "CLE",
         "status": "Active",
         "active": true,
-        "injury_status": null,
+        "injury_status": "Questionable",
         "injury_notes": null,
         "depth_chart_position": "SWR",
-        "depth_chart_order": 6,
+        "depth_chart_order": 5,
         "search_rank": 242
       },
       {
@@ -2051,7 +2051,7 @@
         "injury_status": null,
         "injury_notes": null,
         "depth_chart_position": "TE",
-        "depth_chart_order": 3,
+        "depth_chart_order": 2,
         "search_rank": 140
       },
       {
@@ -2077,7 +2077,7 @@
         "injury_status": "Out",
         "injury_notes": null,
         "depth_chart_position": "TE",
-        "depth_chart_order": 2,
+        "depth_chart_order": 4,
         "search_rank": 144
       },
       {
@@ -2116,7 +2116,7 @@
         "injury_status": "IR",
         "injury_notes": null,
         "depth_chart_position": "TE",
-        "depth_chart_order": 4,
+        "depth_chart_order": 5,
         "search_rank": 178
       },
       {
@@ -2298,7 +2298,7 @@
         "injury_status": null,
         "injury_notes": null,
         "depth_chart_position": "TE",
-        "depth_chart_order": 4,
+        "depth_chart_order": 3,
         "search_rank": 355
       },
       {
@@ -2328,19 +2328,6 @@
         "search_rank": 355
       },
       {
-        "player_id": "13421",
-        "name": "Eli Raridon",
-        "position": "TE",
-        "team": "NE",
-        "status": "Active",
-        "active": true,
-        "injury_status": null,
-        "injury_notes": null,
-        "depth_chart_position": "TE",
-        "depth_chart_order": 2,
-        "search_rank": 363
-      },
-      {
         "player_id": "3258",
         "name": "Nick Vannett",
         "position": "TE",
@@ -2352,6 +2339,19 @@
         "depth_chart_position": "TE",
         "depth_chart_order": 4,
         "search_rank": 363
+      },
+      {
+        "player_id": "13421",
+        "name": "Eli Raridon",
+        "position": "TE",
+        "team": "NE",
+        "status": "Active",
+        "active": true,
+        "injury_status": null,
+        "injury_notes": null,
+        "depth_chart_position": "TE",
+        "depth_chart_order": 2,
+        "search_rank": 365
       },
       {
         "player_id": "12735",
@@ -2373,10 +2373,10 @@
         "team": "LV",
         "status": "Active",
         "active": true,
-        "injury_status": null,
+        "injury_status": "Questionable",
         "injury_notes": null,
         "depth_chart_position": "TE",
-        "depth_chart_order": 3,
+        "depth_chart_order": 2,
         "search_rank": 387
       },
       {
@@ -2480,7 +2480,7 @@
         "injury_status": null,
         "injury_notes": null,
         "depth_chart_position": "TE",
-        "depth_chart_order": 2,
+        "depth_chart_order": 1,
         "search_rank": 418
       },
       {
@@ -2549,19 +2549,6 @@
         "search_rank": 453
       },
       {
-        "player_id": "7568",
-        "name": "Brevin Jordan",
-        "position": "TE",
-        "team": "HOU",
-        "status": "Active",
-        "active": true,
-        "injury_status": "Out",
-        "injury_notes": null,
-        "depth_chart_position": "TE",
-        "depth_chart_order": 5,
-        "search_rank": 454
-      },
-      {
         "player_id": "13319",
         "name": "Oscar Delp",
         "position": "TE",
@@ -2573,6 +2560,19 @@
         "depth_chart_position": "TE",
         "depth_chart_order": 2,
         "search_rank": 454
+      },
+      {
+        "player_id": "7568",
+        "name": "Brevin Jordan",
+        "position": "TE",
+        "team": "HOU",
+        "status": "Active",
+        "active": true,
+        "injury_status": "Out",
+        "injury_notes": null,
+        "depth_chart_position": "TE",
+        "depth_chart_order": 5,
+        "search_rank": 456
       },
       {
         "player_id": "12521",
@@ -2704,7 +2704,7 @@
         "injury_notes": null,
         "depth_chart_position": "K",
         "depth_chart_order": 1,
-        "search_rank": 170
+        "search_rank": 171
       },
       {
         "player_id": "5189",
@@ -2884,8 +2884,8 @@
         "active": true,
         "injury_status": "Out",
         "injury_notes": null,
-        "depth_chart_position": "K",
-        "depth_chart_order": 2,
+        "depth_chart_position": null,
+        "depth_chart_order": null,
         "search_rank": 500
       },
       {
@@ -2910,8 +2910,8 @@
         "active": true,
         "injury_status": null,
         "injury_notes": null,
-        "depth_chart_position": "K",
-        "depth_chart_order": 1,
+        "depth_chart_position": null,
+        "depth_chart_order": null,
         "search_rank": 663
       },
       {
