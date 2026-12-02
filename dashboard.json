@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-01T01:52:52.689346+00:00",
+  "generated_at": "2026-12-02T02:09:03.572730+00:00",
   "player_database_source": "sleeper_api",
   "schema_version": 4,
   "league_id": "1394662729981120512",
   "season": "2026",
-  "current_week": 12,
+  "current_week": 13,
   "team_name": "FearNando Mendoza",
   "username": "Hyrum75",
   "roster_id": 10,
@@ -13,29 +13,29 @@
     "roster_id": 10,
     "team_name": "FearNando Mendoza",
     "username": "Hyrum75",
-    "wins": 6,
+    "wins": 7,
     "losses": 5,
     "ties": 0,
-    "points_for": 1419.46,
-    "points_against": 1463.84,
+    "points_for": 1557.5,
+    "points_against": 1601.24,
     "waiver_position": 6
   },
   "season_summary": {
-    "wins": 6,
+    "wins": 7,
     "losses": 5,
     "ties": 0,
-    "average_points": 129.04,
+    "average_points": 129.79,
     "highest_score": 177.42,
     "lowest_score": 82.0
   },
   "waiver_position": 6,
   "roster_capacity": {
-    "active_players": 15,
+    "active_players": 14,
     "active_capacity": 15,
-    "open_active_slots": 0,
-    "reserve_used": 1,
+    "open_active_slots": 1,
+    "reserve_used": 2,
     "reserve_capacity": 2,
-    "reserve_available": 1
+    "reserve_available": 0
   },
   "lineup": [
     {
@@ -67,23 +67,23 @@
         "injury_notes": null,
         "depth_chart_position": "RB",
         "depth_chart_order": 1,
-        "search_rank": 383
+        "search_rank": 385
       }
     },
     {
       "slot": "RB2",
       "player": {
-        "player_id": "8155",
-        "name": "Breece Hall",
+        "player_id": "8132",
+        "name": "Tyler Allgeier",
         "position": "RB",
-        "team": "NYJ",
+        "team": "ARI",
         "status": "Active",
         "active": true,
         "injury_status": null,
         "injury_notes": null,
         "depth_chart_position": "RB",
         "depth_chart_order": 1,
-        "search_rank": 27
+        "search_rank": 89
       }
     },
     {
@@ -147,7 +147,7 @@
         "injury_notes": null,
         "depth_chart_position": "LWR",
         "depth_chart_order": 2,
-        "search_rank": 63
+        "search_rank": 65
       }
     },
     {
@@ -195,7 +195,7 @@
       "injury_notes": null,
       "depth_chart_position": "QB",
       "depth_chart_order": 1,
-      "search_rank": 22
+      "search_rank": 20
     },
     {
       "player_id": "12507",
@@ -220,7 +220,7 @@
       "injury_status": "Out",
       "injury_notes": null,
       "depth_chart_position": "LWR",
-      "depth_chart_order": 8,
+      "depth_chart_order": 1,
       "search_rank": 153
     },
     {
@@ -237,30 +237,17 @@
       "search_rank": 98
     },
     {
-      "player_id": "6801",
-      "name": "Tee Higgins",
-      "position": "WR",
-      "team": "CIN",
-      "status": "Active",
-      "active": true,
-      "injury_status": "Out",
-      "injury_notes": null,
-      "depth_chart_position": "RWR",
-      "depth_chart_order": 6,
-      "search_rank": 36
-    },
-    {
-      "player_id": "8132",
-      "name": "Tyler Allgeier",
+      "player_id": "8155",
+      "name": "Breece Hall",
       "position": "RB",
-      "team": "ARI",
+      "team": "NYJ",
       "status": "Active",
       "active": true,
       "injury_status": null,
       "injury_notes": null,
       "depth_chart_position": "RB",
       "depth_chart_order": 1,
-      "search_rank": 89
+      "search_rank": 27
     }
   ],
   "reserve": [
@@ -276,12 +263,25 @@
       "depth_chart_position": "RB",
       "depth_chart_order": 5,
       "search_rank": 110
+    },
+    {
+      "player_id": "6801",
+      "name": "Tee Higgins",
+      "position": "WR",
+      "team": "CIN",
+      "status": "Active",
+      "active": true,
+      "injury_status": "Out",
+      "injury_notes": null,
+      "depth_chart_position": "RWR",
+      "depth_chart_order": 2,
+      "search_rank": 36
     }
   ],
   "current_matchup": {
-    "week": 12,
-    "matchup_id": 5,
-    "my_points": 138.04,
+    "week": 13,
+    "matchup_id": 4,
+    "my_points": 0.0,
     "my_lineup": [
       {
         "slot": "QB",
@@ -312,23 +312,23 @@
           "injury_notes": null,
           "depth_chart_position": "RB",
           "depth_chart_order": 1,
-          "search_rank": 383
+          "search_rank": 385
         }
       },
       {
         "slot": "RB2",
         "player": {
-          "player_id": "8155",
-          "name": "Breece Hall",
+          "player_id": "8132",
+          "name": "Tyler Allgeier",
           "position": "RB",
-          "team": "NYJ",
+          "team": "ARI",
           "status": "Active",
           "active": true,
           "injury_status": null,
           "injury_notes": null,
           "depth_chart_position": "RB",
           "depth_chart_order": 1,
-          "search_rank": 27
+          "search_rank": 89
         }
       },
       {
@@ -392,7 +392,7 @@
           "injury_notes": null,
           "depth_chart_position": "LWR",
           "depth_chart_order": 2,
-          "search_rank": 63
+          "search_rank": 65
         }
       },
       {
@@ -429,146 +429,146 @@
       }
     ],
     "opponent": {
-      "roster_id": 2,
-      "team_name": "Horsepower",
-      "username": "MD1AZ",
-      "points": 137.4,
+      "roster_id": 5,
+      "team_name": "Burros Negros",
+      "username": "Duarfo02",
+      "points": 0.0,
       "lineup": [
         {
           "slot": "QB",
           "player": {
-            "player_id": "4017",
-            "name": "Deshaun Watson",
+            "player_id": "9228",
+            "name": "Bryce Young",
             "position": "QB",
-            "team": "CLE",
+            "team": "CAR",
             "status": "Active",
             "active": true,
-            "injury_status": "Out",
+            "injury_status": null,
             "injury_notes": null,
             "depth_chart_position": "QB",
             "depth_chart_order": 1,
-            "search_rank": 291
+            "search_rank": 130
           }
         },
         {
           "slot": "RB1",
           "player": {
-            "player_id": "11586",
-            "name": "Blake Corum",
+            "player_id": "8408",
+            "name": "Jordan Mason",
             "position": "RB",
-            "team": "LAR",
+            "team": "MIN",
             "status": "Active",
             "active": true,
             "injury_status": null,
             "injury_notes": null,
             "depth_chart_position": "RB",
-            "depth_chart_order": 2,
-            "search_rank": 68
+            "depth_chart_order": 1,
+            "search_rank": 91
           }
         },
         {
           "slot": "RB2",
           "player": {
-            "player_id": "8150",
-            "name": "Kyren Williams",
+            "player_id": "9221",
+            "name": "Jahmyr Gibbs",
             "position": "RB",
-            "team": "LAR",
+            "team": "DET",
             "status": "Active",
             "active": true,
-            "injury_status": "Questionable",
+            "injury_status": null,
             "injury_notes": null,
             "depth_chart_position": "RB",
             "depth_chart_order": 1,
-            "search_rank": 13
+            "search_rank": 1
           }
         },
         {
           "slot": "WR1",
           "player": {
-            "player_id": "9488",
-            "name": "Jaxon Smith-Njigba",
+            "player_id": "4037",
+            "name": "Chris Godwin Jr.",
             "position": "WR",
-            "team": "SEA",
-            "status": "Active",
-            "active": true,
-            "injury_status": null,
-            "injury_notes": null,
-            "depth_chart_position": "LWR",
-            "depth_chart_order": 1,
-            "search_rank": 6
-          }
-        },
-        {
-          "slot": "WR2",
-          "player": {
-            "player_id": "10229",
-            "name": "Rashee Rice",
-            "position": "WR",
-            "team": "KC",
+            "team": "TB",
             "status": "Active",
             "active": true,
             "injury_status": null,
             "injury_notes": null,
             "depth_chart_position": "SWR",
+            "depth_chart_order": 2,
+            "search_rank": 88
+          }
+        },
+        {
+          "slot": "WR2",
+          "player": {
+            "player_id": "7526",
+            "name": "Jaylen Waddle",
+            "position": "WR",
+            "team": "DEN",
+            "status": "Active",
+            "active": true,
+            "injury_status": null,
+            "injury_notes": null,
+            "depth_chart_position": "RWR",
             "depth_chart_order": 1,
-            "search_rank": 30
+            "search_rank": 42
           }
         },
         {
           "slot": "TE",
           "player": {
-            "player_id": "1466",
-            "name": "Travis Kelce",
+            "player_id": "8130",
+            "name": "Trey McBride",
             "position": "TE",
-            "team": "KC",
+            "team": "ARI",
             "status": "Active",
             "active": true,
             "injury_status": null,
             "injury_notes": null,
             "depth_chart_position": "TE",
             "depth_chart_order": 1,
-            "search_rank": 89
+            "search_rank": 22
           }
         },
         {
           "slot": "FLEX",
           "player": {
-            "player_id": "13301",
-            "name": "Antonio Williams",
-            "position": "WR",
-            "team": "WAS",
+            "player_id": "13286",
+            "name": "Jadarian Price",
+            "position": "RB",
+            "team": "SEA",
             "status": "Active",
             "active": true,
-            "injury_status": "Questionable",
+            "injury_status": null,
             "injury_notes": null,
-            "depth_chart_position": "LWR",
+            "depth_chart_position": "RB",
             "depth_chart_order": 2,
-            "search_rank": 156
+            "search_rank": 52
           }
         },
         {
           "slot": "K",
           "player": {
-            "player_id": "7839",
-            "name": "Evan McPherson",
+            "player_id": "3451",
+            "name": "Ka'imi Fairbairn",
             "position": "K",
-            "team": "CIN",
+            "team": "HOU",
             "status": "Active",
             "active": true,
             "injury_status": null,
             "injury_notes": null,
             "depth_chart_position": "K",
             "depth_chart_order": 1,
-            "search_rank": 155
+            "search_rank": 128
           }
         },
         {
           "slot": "DEF",
           "player": {
-            "player_id": "NYG",
-            "name": "Giants",
+            "player_id": "CIN",
+            "name": "Bengals",
             "position": "DEF",
-            "team": "NYG",
+            "team": "CIN",
             "status": null,
             "active": true,
             "injury_status": null,
@@ -702,7 +702,7 @@
             "injury_status": null,
             "injury_notes": null,
             "depth_chart_position": "SWR",
-            "depth_chart_order": 1,
+            "depth_chart_order": 2,
             "search_rank": 111
           },
           "roster_id": 10,
@@ -933,7 +933,7 @@
             "team": "TB",
             "status": "Active",
             "active": true,
-            "injury_status": null,
+            "injury_status": "Questionable",
             "injury_notes": null,
             "depth_chart_position": "RB",
             "depth_chart_order": 2,
@@ -973,7 +973,7 @@
         "injury_notes": null,
         "depth_chart_position": "QB",
         "depth_chart_order": 2,
-        "search_rank": 29
+        "search_rank": 27
       },
       {
         "player_id": "6797",
@@ -985,7 +985,7 @@
         "injury_status": "Out",
         "injury_notes": null,
         "depth_chart_position": "QB",
-        "depth_chart_order": 3,
+        "depth_chart_order": 1,
         "search_rank": 33
       },
       {
@@ -1038,7 +1038,7 @@
         "injury_notes": null,
         "depth_chart_position": "QB",
         "depth_chart_order": 3,
-        "search_rank": 87
+        "search_rank": 89
       },
       {
         "player_id": "4943",
@@ -1104,7 +1104,7 @@
         "injury_status": "IR",
         "injury_notes": null,
         "depth_chart_position": "RB",
-        "depth_chart_order": 5,
+        "depth_chart_order": 4,
         "search_rank": 80
       },
       {
@@ -1195,7 +1195,7 @@
         "injury_status": "Questionable",
         "injury_notes": null,
         "depth_chart_position": "RB",
-        "depth_chart_order": 2,
+        "depth_chart_order": 6,
         "search_rank": 141
       },
       {
@@ -1208,7 +1208,7 @@
         "injury_status": "IR",
         "injury_notes": "Surgery",
         "depth_chart_position": "RB",
-        "depth_chart_order": 5,
+        "depth_chart_order": 3,
         "search_rank": 147
       }
     ],
@@ -1223,7 +1223,7 @@
         "injury_status": null,
         "injury_notes": null,
         "depth_chart_position": "LWR",
-        "depth_chart_order": 4,
+        "depth_chart_order": 3,
         "search_rank": 73
       },
       {
@@ -1236,7 +1236,7 @@
         "injury_status": null,
         "injury_notes": null,
         "depth_chart_position": "LWR",
-        "depth_chart_order": 2,
+        "depth_chart_order": 4,
         "search_rank": 75
       },
       {
@@ -1249,7 +1249,7 @@
         "injury_status": "IR",
         "injury_notes": "Fracture",
         "depth_chart_position": null,
-        "depth_chart_order": 9,
+        "depth_chart_order": 8,
         "search_rank": 75
       },
       {
@@ -1288,7 +1288,7 @@
         "injury_status": "Out",
         "injury_notes": "Surgery",
         "depth_chart_position": "RWR",
-        "depth_chart_order": 8,
+        "depth_chart_order": 2,
         "search_rank": 99
       },
       {
@@ -1314,21 +1314,8 @@
         "injury_status": null,
         "injury_notes": null,
         "depth_chart_position": "RWR",
-        "depth_chart_order": 4,
+        "depth_chart_order": 3,
         "search_rank": 107
-      },
-      {
-        "player_id": "7049",
-        "name": "Jauan Jennings",
-        "position": "WR",
-        "team": "MIN",
-        "status": "Active",
-        "active": true,
-        "injury_status": null,
-        "injury_notes": null,
-        "depth_chart_position": null,
-        "depth_chart_order": null,
-        "search_rank": 123
       },
       {
         "player_id": "12484",
@@ -1342,6 +1329,19 @@
         "depth_chart_position": null,
         "depth_chart_order": 10,
         "search_rank": 126
+      },
+      {
+        "player_id": "13293",
+        "name": "Ja'Kobi Lane",
+        "position": "WR",
+        "team": "BAL",
+        "status": "Active",
+        "active": true,
+        "injury_status": null,
+        "injury_notes": null,
+        "depth_chart_position": "RWR",
+        "depth_chart_order": 3,
+        "search_rank": 147
       }
     ],
     "TE": [
@@ -1394,7 +1394,7 @@
         "injury_status": null,
         "injury_notes": null,
         "depth_chart_position": "TE",
-        "depth_chart_order": 1,
+        "depth_chart_order": 2,
         "search_rank": 136
       },
       {
@@ -1420,7 +1420,7 @@
         "injury_status": null,
         "injury_notes": null,
         "depth_chart_position": "TE",
-        "depth_chart_order": 2,
+        "depth_chart_order": 3,
         "search_rank": 140
       },
       {
@@ -1446,7 +1446,7 @@
         "injury_status": "Out",
         "injury_notes": null,
         "depth_chart_position": "TE",
-        "depth_chart_order": 4,
+        "depth_chart_order": 2,
         "search_rank": 144
       },
       {
