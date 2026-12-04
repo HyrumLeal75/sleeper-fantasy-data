@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T07:02:42.460074+00:00",
+  "generated_at": "2026-12-04T07:51:02.567452+00:00",
   "player_database_source": "sleeper_api",
   "schema_version": 4,
   "league_id": "1394662729981120512",
@@ -30,12 +30,12 @@
   },
   "waiver_position": 5,
   "roster_capacity": {
-    "active_players": 14,
+    "active_players": 15,
     "active_capacity": 15,
-    "open_active_slots": 1,
-    "reserve_used": 2,
+    "open_active_slots": 0,
+    "reserve_used": 1,
     "reserve_capacity": 2,
-    "reserve_available": 0
+    "reserve_available": 1
   },
   "lineup": [
     {
@@ -57,17 +57,17 @@
     {
       "slot": "RB1",
       "player": {
-        "player_id": "12495",
-        "name": "Ollie Gordon II",
+        "player_id": "12507",
+        "name": "Omarion Hampton",
         "position": "RB",
-        "team": "MIA",
+        "team": "LAC",
         "status": "Active",
         "active": true,
-        "injury_status": "Questionable",
+        "injury_status": null,
         "injury_notes": null,
         "depth_chart_position": "RB",
         "depth_chart_order": 1,
-        "search_rank": 385
+        "search_rank": 12
       }
     },
     {
@@ -105,17 +105,17 @@
     {
       "slot": "WR2",
       "player": {
-        "player_id": "13296",
-        "name": "Caleb Douglas",
+        "player_id": "11620",
+        "name": "Rome Odunze",
         "position": "WR",
-        "team": "MIA",
+        "team": "CHI",
         "status": "Active",
         "active": true,
         "injury_status": null,
         "injury_notes": null,
-        "depth_chart_position": "RWR",
-        "depth_chart_order": 1,
-        "search_rank": 199
+        "depth_chart_position": "LWR",
+        "depth_chart_order": 2,
+        "search_rank": 65
       }
     },
     {
@@ -137,42 +137,42 @@
     {
       "slot": "FLEX",
       "player": {
-        "player_id": "11620",
-        "name": "Rome Odunze",
-        "position": "WR",
-        "team": "CHI",
+        "player_id": "12495",
+        "name": "Ollie Gordon II",
+        "position": "RB",
+        "team": "MIA",
         "status": "Active",
         "active": true,
         "injury_status": null,
         "injury_notes": null,
-        "depth_chart_position": "LWR",
-        "depth_chart_order": 2,
-        "search_rank": 65
+        "depth_chart_position": "RB",
+        "depth_chart_order": 1,
+        "search_rank": 385
       }
     },
     {
       "slot": "K",
       "player": {
-        "player_id": "11533",
-        "name": "Brandon Aubrey",
+        "player_id": "11792",
+        "name": "Will Reichard",
         "position": "K",
-        "team": "DAL",
+        "team": "MIN",
         "status": "Active",
         "active": true,
         "injury_status": null,
         "injury_notes": null,
         "depth_chart_position": "K",
         "depth_chart_order": 1,
-        "search_rank": 91
+        "search_rank": 171
       }
     },
     {
       "slot": "DEF",
       "player": {
-        "player_id": "DAL",
-        "name": "Cowboys",
+        "player_id": "SEA",
+        "name": "Seahawks",
         "position": "DEF",
-        "team": "DAL",
+        "team": "SEA",
         "status": null,
         "active": true,
         "injury_status": null,
@@ -198,17 +198,17 @@
       "search_rank": 20
     },
     {
-      "player_id": "12507",
-      "name": "Omarion Hampton",
-      "position": "RB",
-      "team": "LAC",
+      "player_id": "13296",
+      "name": "Caleb Douglas",
+      "position": "WR",
+      "team": "MIA",
       "status": "Active",
       "active": true,
       "injury_status": null,
       "injury_notes": null,
-      "depth_chart_position": "RB",
+      "depth_chart_position": "RWR",
       "depth_chart_order": 1,
-      "search_rank": 12
+      "search_rank": 199
     },
     {
       "player_id": "13346",
@@ -237,6 +237,19 @@
       "search_rank": 98
     },
     {
+      "player_id": "6801",
+      "name": "Tee Higgins",
+      "position": "WR",
+      "team": "CIN",
+      "status": "Active",
+      "active": true,
+      "injury_status": "Questionable",
+      "injury_notes": null,
+      "depth_chart_position": "RWR",
+      "depth_chart_order": 2,
+      "search_rank": 36
+    },
+    {
       "player_id": "8155",
       "name": "Breece Hall",
       "position": "RB",
@@ -263,19 +276,6 @@
       "depth_chart_position": "RB",
       "depth_chart_order": 5,
       "search_rank": 110
-    },
-    {
-      "player_id": "6801",
-      "name": "Tee Higgins",
-      "position": "WR",
-      "team": "CIN",
-      "status": "Active",
-      "active": true,
-      "injury_status": "Questionable",
-      "injury_notes": null,
-      "depth_chart_position": "RWR",
-      "depth_chart_order": 2,
-      "search_rank": 36
     }
   ],
   "current_matchup": {
@@ -302,17 +302,17 @@
       {
         "slot": "RB1",
         "player": {
-          "player_id": "12495",
-          "name": "Ollie Gordon II",
+          "player_id": "12507",
+          "name": "Omarion Hampton",
           "position": "RB",
-          "team": "MIA",
+          "team": "LAC",
           "status": "Active",
           "active": true,
-          "injury_status": "Questionable",
+          "injury_status": null,
           "injury_notes": null,
           "depth_chart_position": "RB",
           "depth_chart_order": 1,
-          "search_rank": 385
+          "search_rank": 12
         }
       },
       {
@@ -350,17 +350,17 @@
       {
         "slot": "WR2",
         "player": {
-          "player_id": "13296",
-          "name": "Caleb Douglas",
+          "player_id": "11620",
+          "name": "Rome Odunze",
           "position": "WR",
-          "team": "MIA",
+          "team": "CHI",
           "status": "Active",
           "active": true,
           "injury_status": null,
           "injury_notes": null,
-          "depth_chart_position": "RWR",
-          "depth_chart_order": 1,
-          "search_rank": 199
+          "depth_chart_position": "LWR",
+          "depth_chart_order": 2,
+          "search_rank": 65
         }
       },
       {
@@ -382,42 +382,42 @@
       {
         "slot": "FLEX",
         "player": {
-          "player_id": "11620",
-          "name": "Rome Odunze",
-          "position": "WR",
-          "team": "CHI",
+          "player_id": "12495",
+          "name": "Ollie Gordon II",
+          "position": "RB",
+          "team": "MIA",
           "status": "Active",
           "active": true,
           "injury_status": null,
           "injury_notes": null,
-          "depth_chart_position": "LWR",
-          "depth_chart_order": 2,
-          "search_rank": 65
+          "depth_chart_position": "RB",
+          "depth_chart_order": 1,
+          "search_rank": 385
         }
       },
       {
         "slot": "K",
         "player": {
-          "player_id": "11533",
-          "name": "Brandon Aubrey",
+          "player_id": "11792",
+          "name": "Will Reichard",
           "position": "K",
-          "team": "DAL",
+          "team": "MIN",
           "status": "Active",
           "active": true,
           "injury_status": null,
           "injury_notes": null,
           "depth_chart_position": "K",
           "depth_chart_order": 1,
-          "search_rank": 91
+          "search_rank": 171
         }
       },
       {
         "slot": "DEF",
         "player": {
-          "player_id": "DAL",
-          "name": "Cowboys",
+          "player_id": "SEA",
+          "name": "Seahawks",
           "position": "DEF",
-          "team": "DAL",
+          "team": "SEA",
           "status": null,
           "active": true,
           "injury_status": null,
@@ -462,7 +462,7 @@
             "injury_status": null,
             "injury_notes": null,
             "depth_chart_position": "RB",
-            "depth_chart_order": 1,
+            "depth_chart_order": 2,
             "search_rank": 91
           }
         },
@@ -539,7 +539,7 @@
             "team": "SEA",
             "status": "Active",
             "active": true,
-            "injury_status": null,
+            "injury_status": "Questionable",
             "injury_notes": null,
             "depth_chart_position": "RB",
             "depth_chart_order": 2,
@@ -582,6 +582,104 @@
     }
   },
   "recent_transactions": [
+    {
+      "transaction_id": "1434374687894278146",
+      "week": 13,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796344084288,
+      "roster_ids": [
+        10
+      ],
+      "adds": [
+        {
+          "player": {
+            "player_id": "SEA",
+            "name": "Seahawks",
+            "position": "DEF",
+            "team": "SEA",
+            "status": null,
+            "active": true,
+            "injury_status": null,
+            "injury_notes": null,
+            "depth_chart_position": null,
+            "depth_chart_order": null,
+            "search_rank": null
+          },
+          "roster_id": 10,
+          "team_name": "FearNando Mendoza"
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "DAL",
+            "name": "Cowboys",
+            "position": "DEF",
+            "team": "DAL",
+            "status": null,
+            "active": true,
+            "injury_status": null,
+            "injury_notes": null,
+            "depth_chart_position": null,
+            "depth_chart_order": null,
+            "search_rank": null
+          },
+          "roster_id": 10,
+          "team_name": "FearNando Mendoza"
+        }
+      ],
+      "waiver_bid": null
+    },
+    {
+      "transaction_id": "1434374629442478080",
+      "week": 13,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796344070352,
+      "roster_ids": [
+        10
+      ],
+      "adds": [
+        {
+          "player": {
+            "player_id": "11792",
+            "name": "Will Reichard",
+            "position": "K",
+            "team": "MIN",
+            "status": "Active",
+            "active": true,
+            "injury_status": null,
+            "injury_notes": null,
+            "depth_chart_position": "K",
+            "depth_chart_order": 1,
+            "search_rank": 171
+          },
+          "roster_id": 10,
+          "team_name": "FearNando Mendoza"
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "11533",
+            "name": "Brandon Aubrey",
+            "position": "K",
+            "team": "DAL",
+            "status": "Active",
+            "active": true,
+            "injury_status": null,
+            "injury_notes": null,
+            "depth_chart_position": "K",
+            "depth_chart_order": 1,
+            "search_rank": 91
+          },
+          "roster_id": 10,
+          "team_name": "FearNando Mendoza"
+        }
+      ],
+      "waiver_bid": null
+    },
     {
       "transaction_id": "1432813501042147328",
       "week": 12,
@@ -883,68 +981,6 @@
         }
       ],
       "waiver_bid": null
-    },
-    {
-      "transaction_id": "1423366877270269952",
-      "week": 8,
-      "type": "waiver",
-      "status": "failed",
-      "created": 1793719617721,
-      "roster_ids": [
-        10
-      ],
-      "adds": [
-        {
-          "player": {
-            "player_id": "12469",
-            "name": "Dylan Sampson",
-            "position": "RB",
-            "team": "CLE",
-            "status": "Active",
-            "active": true,
-            "injury_status": null,
-            "injury_notes": null,
-            "depth_chart_position": "RB",
-            "depth_chart_order": 2,
-            "search_rank": 129
-          },
-          "roster_id": 10,
-          "team_name": "FearNando Mendoza"
-        }
-      ],
-      "drops": [],
-      "waiver_bid": null
-    },
-    {
-      "transaction_id": "1423366811918802944",
-      "week": 8,
-      "type": "waiver",
-      "status": "failed",
-      "created": 1793719602139,
-      "roster_ids": [
-        10
-      ],
-      "adds": [
-        {
-          "player": {
-            "player_id": "7567",
-            "name": "Kenny Gainwell",
-            "position": "RB",
-            "team": "TB",
-            "status": "Inactive",
-            "active": true,
-            "injury_status": "IR",
-            "injury_notes": null,
-            "depth_chart_position": "RB",
-            "depth_chart_order": 3,
-            "search_rank": 86
-          },
-          "roster_id": 10,
-          "team_name": "FearNando Mendoza"
-        }
-      ],
-      "drops": [],
-      "waiver_bid": null
     }
   ],
   "available_preview": {
@@ -1019,7 +1055,7 @@
         "name": "Tyler Shough",
         "position": "QB",
         "team": "NO",
-        "status": "Inactive",
+        "status": "Active",
         "active": true,
         "injury_status": "Out",
         "injury_notes": null,
@@ -1117,8 +1153,21 @@
         "injury_status": "IR",
         "injury_notes": null,
         "depth_chart_position": "RB",
-        "depth_chart_order": 3,
+        "depth_chart_order": 4,
         "search_rank": 86
+      },
+      {
+        "player_id": "11583",
+        "name": "Jonathon Brooks",
+        "position": "RB",
+        "team": "CAR",
+        "status": "Active",
+        "active": true,
+        "injury_status": null,
+        "injury_notes": null,
+        "depth_chart_position": "RB",
+        "depth_chart_order": 2,
+        "search_rank": 88
       },
       {
         "player_id": "4137",
@@ -1145,19 +1194,6 @@
         "depth_chart_position": "RB",
         "depth_chart_order": 2,
         "search_rank": 98
-      },
-      {
-        "player_id": "12474",
-        "name": "Woody Marks",
-        "position": "RB",
-        "team": "HOU",
-        "status": "Active",
-        "active": true,
-        "injury_status": null,
-        "injury_notes": null,
-        "depth_chart_position": "RB",
-        "depth_chart_order": 2,
-        "search_rank": 105
       },
       {
         "player_id": "11589",
@@ -1298,11 +1334,24 @@
         "team": "PIT",
         "status": "Active",
         "active": true,
-        "injury_status": null,
+        "injury_status": "Questionable",
         "injury_notes": null,
         "depth_chart_position": "RWR",
         "depth_chart_order": 3,
         "search_rank": 107
+      },
+      {
+        "player_id": "11624",
+        "name": "Xavier Worthy",
+        "position": "WR",
+        "team": "KC",
+        "status": "Active",
+        "active": true,
+        "injury_status": null,
+        "injury_notes": null,
+        "depth_chart_position": "RWR",
+        "depth_chart_order": 3,
+        "search_rank": 122
       },
       {
         "player_id": "12484",
@@ -1329,19 +1378,6 @@
         "depth_chart_position": "RWR",
         "depth_chart_order": 3,
         "search_rank": 147
-      },
-      {
-        "player_id": "8676",
-        "name": "Rashid Shaheed",
-        "position": "WR",
-        "team": "SEA",
-        "status": "Active",
-        "active": true,
-        "injury_status": null,
-        "injury_notes": null,
-        "depth_chart_position": "RWR",
-        "depth_chart_order": 3,
-        "search_rank": 150
       }
     ],
     "TE": [
@@ -1357,6 +1393,19 @@
         "depth_chart_position": "TE",
         "depth_chart_order": 1,
         "search_rank": 83
+      },
+      {
+        "player_id": "5012",
+        "name": "Mark Andrews",
+        "position": "TE",
+        "team": "BAL",
+        "status": "Active",
+        "active": true,
+        "injury_status": null,
+        "injury_notes": null,
+        "depth_chart_position": "TE",
+        "depth_chart_order": 1,
+        "search_rank": 96
       },
       {
         "player_id": "11603",
@@ -1461,22 +1510,22 @@
         "depth_chart_position": "TE",
         "depth_chart_order": 1,
         "search_rank": 148
-      },
+      }
+    ],
+    "K": [
       {
-        "player_id": "12502",
-        "name": "Gunnar Helm",
-        "position": "TE",
-        "team": "TEN",
+        "player_id": "11533",
+        "name": "Brandon Aubrey",
+        "position": "K",
+        "team": "DAL",
         "status": "Active",
         "active": true,
         "injury_status": null,
         "injury_notes": null,
-        "depth_chart_position": "TE",
+        "depth_chart_position": "K",
         "depth_chart_order": 1,
-        "search_rank": 153
-      }
-    ],
-    "K": [
+        "search_rank": 91
+      },
       {
         "player_id": "8259",
         "name": "Cameron Dicker",
@@ -1523,10 +1572,10 @@
         "team": "KC",
         "status": "Active",
         "active": true,
-        "injury_status": null,
+        "injury_status": "Out",
         "injury_notes": null,
         "depth_chart_position": "K",
-        "depth_chart_order": 1,
+        "depth_chart_order": 2,
         "search_rank": 155
       },
       {
@@ -1541,19 +1590,6 @@
         "depth_chart_position": "K",
         "depth_chart_order": 1,
         "search_rank": 157
-      },
-      {
-        "player_id": "11792",
-        "name": "Will Reichard",
-        "position": "K",
-        "team": "MIN",
-        "status": "Active",
-        "active": true,
-        "injury_status": null,
-        "injury_notes": null,
-        "depth_chart_position": "K",
-        "depth_chart_order": 1,
-        "search_rank": 171
       },
       {
         "player_id": "5189",
@@ -1595,17 +1631,17 @@
         "search_rank": 190
       },
       {
-        "player_id": "13545",
-        "name": "Trey Smack",
+        "player_id": "6650",
+        "name": "Chase McLaughlin",
         "position": "K",
-        "team": "GB",
+        "team": "TB",
         "status": "Active",
         "active": true,
         "injury_status": null,
         "injury_notes": null,
         "depth_chart_position": "K",
         "depth_chart_order": 1,
-        "search_rank": 194
+        "search_rank": 199
       }
     ],
     "DEF": [
@@ -1675,6 +1711,19 @@
         "search_rank": null
       },
       {
+        "player_id": "DAL",
+        "name": "Cowboys",
+        "position": "DEF",
+        "team": "DAL",
+        "status": null,
+        "active": true,
+        "injury_status": null,
+        "injury_notes": null,
+        "depth_chart_position": null,
+        "depth_chart_order": null,
+        "search_rank": null
+      },
+      {
         "player_id": "MIA",
         "name": "Dolphins",
         "position": "DEF",
@@ -1714,23 +1763,10 @@
         "search_rank": null
       },
       {
-        "player_id": "CAR",
-        "name": "Panthers",
+        "player_id": "NYJ",
+        "name": "Jets",
         "position": "DEF",
-        "team": "CAR",
-        "status": null,
-        "active": true,
-        "injury_status": null,
-        "injury_notes": null,
-        "depth_chart_position": null,
-        "depth_chart_order": null,
-        "search_rank": null
-      },
-      {
-        "player_id": "NE",
-        "name": "Patriots",
-        "position": "DEF",
-        "team": "NE",
+        "team": "NYJ",
         "status": null,
         "active": true,
         "injury_status": null,
