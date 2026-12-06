@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T20:23:20.456911+00:00",
-  "player_database_source": "sleeper_api",
+  "generated_at": "2026-12-06T07:23:17.751588+00:00",
+  "player_database_source": "cache",
   "schema_version": 4,
   "league_id": "1394662729981120512",
   "season": "2026",
@@ -71,6 +71,19 @@
         "depth_chart_position": "QB",
         "depth_chart_order": 4,
         "search_rank": 43
+      },
+      {
+        "player_id": "11563",
+        "name": "Bo Nix",
+        "position": "QB",
+        "team": "DEN",
+        "status": "Active",
+        "active": true,
+        "injury_status": null,
+        "injury_notes": null,
+        "depth_chart_position": "QB",
+        "depth_chart_order": 1,
+        "search_rank": 45
       },
       {
         "player_id": "4892",
@@ -461,19 +474,6 @@
         "depth_chart_position": "QB",
         "depth_chart_order": 4,
         "search_rank": 499
-      },
-      {
-        "player_id": "11557",
-        "name": "Joe Milton",
-        "position": "QB",
-        "team": "PHI",
-        "status": "Active",
-        "active": true,
-        "injury_status": null,
-        "injury_notes": null,
-        "depth_chart_position": "QB",
-        "depth_chart_order": 1,
-        "search_rank": 503
       },
       {
         "player_id": "2307",
@@ -985,6 +985,19 @@
         "search_rank": 190
       },
       {
+        "player_id": "5995",
+        "name": "Justice Hill",
+        "position": "RB",
+        "team": "BAL",
+        "status": "Active",
+        "active": true,
+        "injury_status": null,
+        "injury_notes": null,
+        "depth_chart_position": "RB",
+        "depth_chart_order": 2,
+        "search_rank": 220
+      },
+      {
         "player_id": "12467",
         "name": "Jordan James",
         "position": "RB",
@@ -1308,19 +1321,6 @@
         "depth_chart_position": "RB",
         "depth_chart_order": 3,
         "search_rank": 502
-      },
-      {
-        "player_id": "12471",
-        "name": "DJ Giddens",
-        "position": "RB",
-        "team": "IND",
-        "status": "Active",
-        "active": true,
-        "injury_status": null,
-        "injury_notes": null,
-        "depth_chart_position": "RB",
-        "depth_chart_order": 2,
-        "search_rank": 503
       }
     ],
     "WR": [

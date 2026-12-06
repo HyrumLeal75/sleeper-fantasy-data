@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T20:23:20.456911+00:00",
-  "player_database_source": "sleeper_api",
+  "generated_at": "2026-12-06T07:23:17.751588+00:00",
+  "player_database_source": "cache",
   "schema_version": 4,
   "league_id": "1394662729981120512",
   "season": "2026",
@@ -1038,6 +1038,19 @@
         "search_rank": 43
       },
       {
+        "player_id": "11563",
+        "name": "Bo Nix",
+        "position": "QB",
+        "team": "DEN",
+        "status": "Active",
+        "active": true,
+        "injury_status": null,
+        "injury_notes": null,
+        "depth_chart_position": "QB",
+        "depth_chart_order": 1,
+        "search_rank": 45
+      },
+      {
         "player_id": "4892",
         "name": "Baker Mayfield",
         "position": "QB",
@@ -1101,19 +1114,6 @@
         "depth_chart_position": null,
         "depth_chart_order": null,
         "search_rank": 132
-      },
-      {
-        "player_id": "138",
-        "name": "Ben Roethlisberger",
-        "position": "QB",
-        "team": "PIT",
-        "status": "Active",
-        "active": true,
-        "injury_status": null,
-        "injury_notes": null,
-        "depth_chart_position": null,
-        "depth_chart_order": null,
-        "search_rank": 176
       }
     ],
     "RB": [

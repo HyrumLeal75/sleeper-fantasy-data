@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T20:23:20.456911+00:00",
-  "player_database_source": "sleeper_api",
+  "generated_at": "2026-12-06T07:23:17.751588+00:00",
+  "player_database_source": "cache",
   "schema_version": 4,
   "league_id": "1394662729981120512",
   "season": "2026",
@@ -805,17 +805,17 @@
         {
           "slot": "QB",
           "player": {
-            "player_id": "11563",
-            "name": "Bo Nix",
+            "player_id": "11557",
+            "name": "Joe Milton",
             "position": "QB",
-            "team": "DEN",
+            "team": "PHI",
             "status": "Active",
             "active": true,
             "injury_status": null,
             "injury_notes": null,
             "depth_chart_position": "QB",
             "depth_chart_order": 1,
-            "search_rank": 45
+            "search_rank": 503
           }
         },
         {
@@ -1001,17 +1001,17 @@
           "search_rank": 130
         },
         {
-          "player_id": "5995",
-          "name": "Justice Hill",
+          "player_id": "6130",
+          "name": "Devin Singletary",
           "position": "RB",
-          "team": "BAL",
+          "team": "NYG",
           "status": "Active",
           "active": true,
           "injury_status": null,
           "injury_notes": null,
           "depth_chart_position": "RB",
-          "depth_chart_order": 2,
-          "search_rank": 220
+          "depth_chart_order": 1,
+          "search_rank": 660
         },
         {
           "player_id": "7543",
@@ -1044,17 +1044,17 @@
           "search_rank": 30
         },
         {
-          "player_id": "11563",
-          "name": "Bo Nix",
+          "player_id": "11557",
+          "name": "Joe Milton",
           "position": "QB",
-          "team": "DEN",
+          "team": "PHI",
           "status": "Active",
           "active": true,
           "injury_status": null,
           "injury_notes": null,
           "depth_chart_position": "QB",
           "depth_chart_order": 1,
-          "search_rank": 45
+          "search_rank": 503
         },
         {
           "player_id": "11586",
@@ -1148,17 +1148,17 @@
           "search_rank": 130
         },
         {
-          "player_id": "5995",
-          "name": "Justice Hill",
+          "player_id": "6130",
+          "name": "Devin Singletary",
           "position": "RB",
-          "team": "BAL",
+          "team": "NYG",
           "status": "Active",
           "active": true,
           "injury_status": null,
           "injury_notes": null,
           "depth_chart_position": "RB",
-          "depth_chart_order": 2,
-          "search_rank": 220
+          "depth_chart_order": 1,
+          "search_rank": 660
         },
         {
           "player_id": "7543",
@@ -3160,17 +3160,17 @@
         {
           "slot": "QB",
           "player": {
-            "player_id": "11560",
-            "name": "Caleb Williams",
+            "player_id": "3163",
+            "name": "Jared Goff",
             "position": "QB",
-            "team": "CHI",
+            "team": "DET",
             "status": "Active",
             "active": true,
             "injury_status": null,
             "injury_notes": null,
             "depth_chart_position": "QB",
             "depth_chart_order": 1,
-            "search_rank": 22
+            "search_rank": 62
           }
         },
         {
@@ -3304,17 +3304,17 @@
       ],
       "bench": [
         {
-          "player_id": "3163",
-          "name": "Jared Goff",
+          "player_id": "11560",
+          "name": "Caleb Williams",
           "position": "QB",
-          "team": "DET",
+          "team": "CHI",
           "status": "Active",
           "active": true,
           "injury_status": null,
           "injury_notes": null,
           "depth_chart_position": "QB",
           "depth_chart_order": 1,
-          "search_rank": 62
+          "search_rank": 22
         },
         {
           "player_id": "5846",
@@ -69519,17 +69519,17 @@
                 {
                   "slot": "QB",
                   "player": {
-                    "player_id": "11560",
-                    "name": "Caleb Williams",
+                    "player_id": "3163",
+                    "name": "Jared Goff",
                     "position": "QB",
-                    "team": "CHI",
+                    "team": "DET",
                     "status": "Active",
                     "active": true,
                     "injury_status": null,
                     "injury_notes": null,
                     "depth_chart_position": "QB",
                     "depth_chart_order": 1,
-                    "search_rank": 22
+                    "search_rank": 62
                   },
                   "points": 0.0
                 },
@@ -69673,6 +69673,22 @@
               "bench": [
                 {
                   "player": {
+                    "player_id": "11560",
+                    "name": "Caleb Williams",
+                    "position": "QB",
+                    "team": "CHI",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "QB",
+                    "depth_chart_order": 1,
+                    "search_rank": 22
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
                     "player_id": "13287",
                     "name": "Jeremiyah Love",
                     "position": "RB",
@@ -69684,22 +69700,6 @@
                     "depth_chart_position": "RB",
                     "depth_chart_order": 8,
                     "search_rank": 15
-                  },
-                  "points": 0.0
-                },
-                {
-                  "player": {
-                    "player_id": "3163",
-                    "name": "Jared Goff",
-                    "position": "QB",
-                    "team": "DET",
-                    "status": "Active",
-                    "active": true,
-                    "injury_status": null,
-                    "injury_notes": null,
-                    "depth_chart_position": "QB",
-                    "depth_chart_order": 1,
-                    "search_rank": 62
                   },
                   "points": 0.0
                 },
@@ -69783,17 +69783,17 @@
                 {
                   "slot": "QB",
                   "player": {
-                    "player_id": "11563",
-                    "name": "Bo Nix",
+                    "player_id": "11557",
+                    "name": "Joe Milton",
                     "position": "QB",
-                    "team": "DEN",
+                    "team": "PHI",
                     "status": "Active",
                     "active": true,
                     "injury_status": null,
                     "injury_notes": null,
                     "depth_chart_position": "QB",
                     "depth_chart_order": 1,
-                    "search_rank": 45
+                    "search_rank": 503
                   },
                   "points": 0.0
                 },
@@ -70001,17 +70001,17 @@
                 },
                 {
                   "player": {
-                    "player_id": "5995",
-                    "name": "Justice Hill",
+                    "player_id": "6130",
+                    "name": "Devin Singletary",
                     "position": "RB",
-                    "team": "BAL",
+                    "team": "NYG",
                     "status": "Active",
                     "active": true,
                     "injury_status": null,
                     "injury_notes": null,
                     "depth_chart_position": "RB",
-                    "depth_chart_order": 2,
-                    "search_rank": 220
+                    "depth_chart_order": 1,
+                    "search_rank": 660
                   },
                   "points": 0.0
                 },
@@ -72580,6 +72580,104 @@
         }
       ],
       "transactions": [
+        {
+          "transaction_id": "1435121070918107136",
+          "week": 13,
+          "type": "free_agent",
+          "status": "complete",
+          "created": 1796522035868,
+          "roster_ids": [
+            2
+          ],
+          "adds": [
+            {
+              "player": {
+                "player_id": "11557",
+                "name": "Joe Milton",
+                "position": "QB",
+                "team": "PHI",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "QB",
+                "depth_chart_order": 1,
+                "search_rank": 503
+              },
+              "roster_id": 2,
+              "team_name": "Horsepower"
+            }
+          ],
+          "drops": [
+            {
+              "player": {
+                "player_id": "11563",
+                "name": "Bo Nix",
+                "position": "QB",
+                "team": "DEN",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "QB",
+                "depth_chart_order": 1,
+                "search_rank": 45
+              },
+              "roster_id": 2,
+              "team_name": "Horsepower"
+            }
+          ],
+          "waiver_bid": null
+        },
+        {
+          "transaction_id": "1435120590993240064",
+          "week": 13,
+          "type": "free_agent",
+          "status": "complete",
+          "created": 1796521921445,
+          "roster_ids": [
+            2
+          ],
+          "adds": [
+            {
+              "player": {
+                "player_id": "6130",
+                "name": "Devin Singletary",
+                "position": "RB",
+                "team": "NYG",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "RB",
+                "depth_chart_order": 1,
+                "search_rank": 660
+              },
+              "roster_id": 2,
+              "team_name": "Horsepower"
+            }
+          ],
+          "drops": [
+            {
+              "player": {
+                "player_id": "5995",
+                "name": "Justice Hill",
+                "position": "RB",
+                "team": "BAL",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "RB",
+                "depth_chart_order": 2,
+                "search_rank": 220
+              },
+              "roster_id": 2,
+              "team_name": "Horsepower"
+            }
+          ],
+          "waiver_bid": null
+        },
         {
           "transaction_id": "1434374687894278146",
           "week": 13,
