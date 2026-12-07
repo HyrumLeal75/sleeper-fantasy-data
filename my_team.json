@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T20:24:53.728414+00:00",
-  "player_database_source": "sleeper_api",
+  "generated_at": "2026-12-07T07:57:28.298096+00:00",
+  "player_database_source": "cache",
   "schema_version": 4,
   "league_id": "1394662729981120512",
   "season": "2026",
@@ -503,7 +503,7 @@
   "current_matchup": {
     "week": 13,
     "matchup_id": 4,
-    "my_points": 33.6,
+    "my_points": 111.12,
     "my_lineup": [
       {
         "slot": "QB",
@@ -654,7 +654,7 @@
       "roster_id": 5,
       "team_name": "Burros Negros",
       "username": "Duarfo02",
-      "points": 30.3,
+      "points": 76.9,
       "lineup": [
         {
           "slot": "QB",
@@ -7331,7 +7331,7 @@
     {
       "week": 13,
       "result": "W",
-      "points": 33.6,
+      "points": 111.12,
       "lineup": [
         {
           "slot": "QB",
@@ -7348,7 +7348,7 @@
             "depth_chart_order": 1,
             "search_rank": 102
           },
-          "points": 0.0
+          "points": 16.82
         },
         {
           "slot": "RB",
@@ -7382,7 +7382,7 @@
             "depth_chart_order": 1,
             "search_rank": 89
           },
-          "points": 0.0
+          "points": 23.8
         },
         {
           "slot": "WR",
@@ -7416,7 +7416,7 @@
             "depth_chart_order": 2,
             "search_rank": 65
           },
-          "points": 17.6
+          "points": 35.9
         },
         {
           "slot": "TE",
@@ -7450,7 +7450,7 @@
             "depth_chart_order": 1,
             "search_rank": 385
           },
-          "points": 0.0
+          "points": 5.6
         },
         {
           "slot": "K",
@@ -7467,7 +7467,7 @@
             "depth_chart_order": 1,
             "search_rank": 171
           },
-          "points": 0.0
+          "points": 13.0
         },
         {
           "slot": "DEF",
@@ -7534,7 +7534,7 @@
             "depth_chart_order": 1,
             "search_rank": 199
           },
-          "points": 0.0
+          "points": 11.0
         },
         {
           "player": {
@@ -7566,7 +7566,7 @@
             "depth_chart_order": 1,
             "search_rank": 98
           },
-          "points": 0.0
+          "points": 1.5
         },
         {
           "player": {
@@ -7605,7 +7605,7 @@
         "roster_id": 5,
         "team_name": "Burros Negros",
         "username": "Duarfo02",
-        "points": 30.3,
+        "points": 76.9,
         "lineup": [
           {
             "slot": "QB",
@@ -7639,7 +7639,7 @@
               "depth_chart_order": 2,
               "search_rank": 91
             },
-            "points": 0.0
+            "points": 11.5
           },
           {
             "slot": "RB",
@@ -7656,7 +7656,7 @@
               "depth_chart_order": 1,
               "search_rank": 1
             },
-            "points": 23.4
+            "points": 23.5
           },
           {
             "slot": "WR",
@@ -7690,7 +7690,7 @@
               "depth_chart_order": 1,
               "search_rank": 42
             },
-            "points": 0.0
+            "points": 10.6
           },
           {
             "slot": "TE",
@@ -7707,7 +7707,7 @@
               "depth_chart_order": 1,
               "search_rank": 22
             },
-            "points": 0.0
+            "points": 13.4
           },
           {
             "slot": "FLEX",
@@ -7741,7 +7741,7 @@
               "depth_chart_order": 1,
               "search_rank": 128
             },
-            "points": 0.0
+            "points": 3.0
           },
           {
             "slot": "DEF",
@@ -7758,7 +7758,7 @@
               "depth_chart_order": null,
               "search_rank": null
             },
-            "points": 0.0
+            "points": 8.0
           }
         ],
         "bench": [
@@ -7840,7 +7840,7 @@
               "depth_chart_order": 1,
               "search_rank": 130
             },
-            "points": 0.0
+            "points": 26.2
           },
           {
             "player": {
