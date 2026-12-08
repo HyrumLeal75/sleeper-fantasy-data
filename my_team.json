@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T07:57:28.298096+00:00",
-  "player_database_source": "cache",
+  "generated_at": "2026-12-08T01:54:40.926070+00:00",
+  "player_database_source": "sleeper_api",
   "schema_version": 4,
   "league_id": "1394662729981120512",
   "season": "2026",
@@ -125,7 +125,7 @@
           "team": "MIA",
           "status": "Active",
           "active": true,
-          "injury_status": null,
+          "injury_status": "Questionable",
           "injury_notes": null,
           "depth_chart_position": "RB",
           "depth_chart_order": 1,
@@ -228,7 +228,7 @@
         "injury_status": "Out",
         "injury_notes": null,
         "depth_chart_position": "RWR",
-        "depth_chart_order": 2,
+        "depth_chart_order": 6,
         "search_rank": 36
       },
       {
@@ -256,7 +256,7 @@
         "injury_status": "IR",
         "injury_notes": "Strain",
         "depth_chart_position": "RB",
-        "depth_chart_order": 5,
+        "depth_chart_order": 4,
         "search_rank": 110
       }
     ],
@@ -298,7 +298,7 @@
         "injury_status": "IR",
         "injury_notes": "Strain",
         "depth_chart_position": "RB",
-        "depth_chart_order": 5,
+        "depth_chart_order": 4,
         "search_rank": 110
       },
       {
@@ -321,7 +321,7 @@
         "team": "MIA",
         "status": "Active",
         "active": true,
-        "injury_status": null,
+        "injury_status": "Questionable",
         "injury_notes": null,
         "depth_chart_position": "RB",
         "depth_chart_order": 1,
@@ -415,7 +415,7 @@
         "injury_status": "Out",
         "injury_notes": null,
         "depth_chart_position": "RWR",
-        "depth_chart_order": 2,
+        "depth_chart_order": 6,
         "search_rank": 36
       },
       {
@@ -503,7 +503,7 @@
   "current_matchup": {
     "week": 13,
     "matchup_id": 4,
-    "my_points": 111.12,
+    "my_points": 137.62,
     "my_lineup": [
       {
         "slot": "QB",
@@ -610,7 +610,7 @@
           "team": "MIA",
           "status": "Active",
           "active": true,
-          "injury_status": null,
+          "injury_status": "Questionable",
           "injury_notes": null,
           "depth_chart_position": "RB",
           "depth_chart_order": 1,
@@ -654,7 +654,7 @@
       "roster_id": 5,
       "team_name": "Burros Negros",
       "username": "Duarfo02",
-      "points": 76.9,
+      "points": 78.3,
       "lineup": [
         {
           "slot": "QB",
@@ -697,7 +697,7 @@
             "team": "DET",
             "status": "Active",
             "active": true,
-            "injury_status": null,
+            "injury_status": "Questionable",
             "injury_notes": null,
             "depth_chart_position": "RB",
             "depth_chart_order": 1,
@@ -889,7 +889,7 @@
             "injury_status": "Out",
             "injury_notes": null,
             "depth_chart_position": "RWR",
-            "depth_chart_order": 2,
+            "depth_chart_order": 6,
             "search_rank": 36
           },
           "points": 8.9
@@ -1076,7 +1076,7 @@
               "team": "CHI",
               "status": "Active",
               "active": true,
-              "injury_status": null,
+              "injury_status": "Questionable",
               "injury_notes": null,
               "depth_chart_position": "QB",
               "depth_chart_order": 1,
@@ -1093,7 +1093,7 @@
               "team": "LAR",
               "status": "Active",
               "active": true,
-              "injury_status": null,
+              "injury_status": "Questionable",
               "injury_notes": null,
               "depth_chart_position": "RB",
               "depth_chart_order": 2,
@@ -1249,7 +1249,7 @@
               "injury_status": "Out",
               "injury_notes": null,
               "depth_chart_position": "RB",
-              "depth_chart_order": 3,
+              "depth_chart_order": 4,
               "search_rank": 98
             },
             "points": 3.7
@@ -1406,7 +1406,7 @@
             "injury_status": "Out",
             "injury_notes": null,
             "depth_chart_position": "RWR",
-            "depth_chart_order": 2,
+            "depth_chart_order": 6,
             "search_rank": 36
           },
           "points": 14.5
@@ -1610,7 +1610,7 @@
               "team": "DET",
               "status": "Active",
               "active": true,
-              "injury_status": null,
+              "injury_status": "Questionable",
               "injury_notes": null,
               "depth_chart_position": "RB",
               "depth_chart_order": 1,
@@ -1923,7 +1923,7 @@
             "injury_status": "Out",
             "injury_notes": null,
             "depth_chart_position": "RWR",
-            "depth_chart_order": 2,
+            "depth_chart_order": 6,
             "search_rank": 36
           },
           "points": 21.0
@@ -2312,7 +2312,7 @@
               "team": "PIT",
               "status": "Active",
               "active": true,
-              "injury_status": "Questionable",
+              "injury_status": null,
               "injury_notes": null,
               "depth_chart_position": "RWR",
               "depth_chart_order": 3,
@@ -2330,8 +2330,8 @@
               "active": true,
               "injury_status": null,
               "injury_notes": null,
-              "depth_chart_position": "RB",
-              "depth_chart_order": 3,
+              "depth_chart_position": null,
+              "depth_chart_order": null,
               "search_rank": 688
             },
             "points": 2.4
@@ -2435,7 +2435,7 @@
             "team": "MIA",
             "status": "Active",
             "active": true,
-            "injury_status": null,
+            "injury_status": "Questionable",
             "injury_notes": null,
             "depth_chart_position": "RB",
             "depth_chart_order": 1,
@@ -2472,7 +2472,7 @@
             "injury_status": "Out",
             "injury_notes": null,
             "depth_chart_position": "RWR",
-            "depth_chart_order": 2,
+            "depth_chart_order": 6,
             "search_rank": 36
           },
           "points": 28.7
@@ -2909,7 +2909,7 @@
               "team": "PIT",
               "status": "Active",
               "active": true,
-              "injury_status": "Questionable",
+              "injury_status": null,
               "injury_notes": null,
               "depth_chart_position": "TE",
               "depth_chart_order": 1,
@@ -2968,7 +2968,7 @@
             "team": "MIA",
             "status": "Active",
             "active": true,
-            "injury_status": null,
+            "injury_status": "Questionable",
             "injury_notes": null,
             "depth_chart_position": "RB",
             "depth_chart_order": 1,
@@ -3139,7 +3139,7 @@
             "injury_status": "Out",
             "injury_notes": null,
             "depth_chart_position": "RWR",
-            "depth_chart_order": 2,
+            "depth_chart_order": 6,
             "search_rank": 36
           },
           "points": 4.2
@@ -3292,8 +3292,8 @@
               "team": "MIN",
               "status": "Active",
               "active": true,
-              "injury_status": null,
-              "injury_notes": null,
+              "injury_status": "Questionable",
+              "injury_notes": "Surgery",
               "depth_chart_position": "RWR",
               "depth_chart_order": 2,
               "search_rank": 99
@@ -3326,7 +3326,7 @@
               "team": "GB",
               "status": "Active",
               "active": true,
-              "injury_status": null,
+              "injury_status": "Questionable",
               "injury_notes": null,
               "depth_chart_position": "RWR",
               "depth_chart_order": 2,
@@ -3394,7 +3394,7 @@
               "team": "HOU",
               "status": "Active",
               "active": true,
-              "injury_status": "Questionable",
+              "injury_status": null,
               "injury_notes": null,
               "depth_chart_position": "LWR",
               "depth_chart_order": 4,
@@ -3672,7 +3672,7 @@
             "injury_status": "IR",
             "injury_notes": "Strain",
             "depth_chart_position": "RB",
-            "depth_chart_order": 5,
+            "depth_chart_order": 4,
             "search_rank": 110
           },
           "points": 18.5
@@ -3685,7 +3685,7 @@
             "team": "MIA",
             "status": "Active",
             "active": true,
-            "injury_status": null,
+            "injury_status": "Questionable",
             "injury_notes": null,
             "depth_chart_position": "RB",
             "depth_chart_order": 1,
@@ -3720,7 +3720,7 @@
             "injury_status": "Out",
             "injury_notes": null,
             "depth_chart_position": "RWR",
-            "depth_chart_order": 2,
+            "depth_chart_order": 6,
             "search_rank": 36
           },
           "points": 0.0
@@ -3810,7 +3810,7 @@
               "injury_status": "Out",
               "injury_notes": null,
               "depth_chart_position": "RB",
-              "depth_chart_order": 4,
+              "depth_chart_order": 5,
               "search_rank": 44
             },
             "points": 24.7
@@ -4049,7 +4049,7 @@
             "team": "MIA",
             "status": "Active",
             "active": true,
-            "injury_status": null,
+            "injury_status": "Questionable",
             "injury_notes": null,
             "depth_chart_position": "RB",
             "depth_chart_order": 1,
@@ -4103,7 +4103,7 @@
             "injury_status": "Out",
             "injury_notes": null,
             "depth_chart_position": "RWR",
-            "depth_chart_order": 2,
+            "depth_chart_order": 6,
             "search_rank": 36
           },
           "points": 28.8
@@ -4221,7 +4221,7 @@
             "injury_status": "IR",
             "injury_notes": "Strain",
             "depth_chart_position": "RB",
-            "depth_chart_order": 5,
+            "depth_chart_order": 4,
             "search_rank": 110
           },
           "points": 8.7
@@ -4598,7 +4598,7 @@
             "team": "MIA",
             "status": "Active",
             "active": true,
-            "injury_status": null,
+            "injury_status": "Questionable",
             "injury_notes": null,
             "depth_chart_position": "RB",
             "depth_chart_order": 1,
@@ -4652,7 +4652,7 @@
             "injury_status": "Out",
             "injury_notes": null,
             "depth_chart_position": "RWR",
-            "depth_chart_order": 2,
+            "depth_chart_order": 6,
             "search_rank": 36
           },
           "points": 39.5
@@ -4738,7 +4738,7 @@
             "injury_status": "IR",
             "injury_notes": "Strain",
             "depth_chart_position": "RB",
-            "depth_chart_order": 5,
+            "depth_chart_order": 4,
             "search_rank": 110
           },
           "points": 0.0
@@ -4940,7 +4940,7 @@
               "team": "PIT",
               "status": "Active",
               "active": true,
-              "injury_status": "Questionable",
+              "injury_status": null,
               "injury_notes": null,
               "depth_chart_position": "TE",
               "depth_chart_order": 1,
@@ -5025,7 +5025,7 @@
               "team": "CLE",
               "status": "Active",
               "active": true,
-              "injury_status": null,
+              "injury_status": "Questionable",
               "injury_notes": null,
               "depth_chart_position": "RB",
               "depth_chart_order": 1,
@@ -5089,7 +5089,7 @@
               "team": "PIT",
               "status": "Active",
               "active": true,
-              "injury_status": null,
+              "injury_status": "Out",
               "injury_notes": null,
               "depth_chart_position": "RB",
               "depth_chart_order": 2,
@@ -5147,7 +5147,7 @@
             "team": "MIA",
             "status": "Active",
             "active": true,
-            "injury_status": null,
+            "injury_status": "Questionable",
             "injury_notes": null,
             "depth_chart_position": "RB",
             "depth_chart_order": 1,
@@ -5201,7 +5201,7 @@
             "injury_status": "Out",
             "injury_notes": null,
             "depth_chart_position": "RWR",
-            "depth_chart_order": 2,
+            "depth_chart_order": 6,
             "search_rank": 36
           },
           "points": 20.2
@@ -5287,7 +5287,7 @@
             "injury_status": "IR",
             "injury_notes": "Strain",
             "depth_chart_position": "RB",
-            "depth_chart_order": 5,
+            "depth_chart_order": 4,
             "search_rank": 110
           },
           "points": 0.0
@@ -5561,7 +5561,7 @@
               "injury_status": "Out",
               "injury_notes": null,
               "depth_chart_position": "RB",
-              "depth_chart_order": 3,
+              "depth_chart_order": 4,
               "search_rank": 98
             },
             "points": 0.0
@@ -5712,7 +5712,7 @@
             "team": "MIA",
             "status": "Active",
             "active": true,
-            "injury_status": null,
+            "injury_status": "Questionable",
             "injury_notes": null,
             "depth_chart_position": "RB",
             "depth_chart_order": 1,
@@ -5766,7 +5766,7 @@
             "injury_status": "Out",
             "injury_notes": null,
             "depth_chart_position": "RWR",
-            "depth_chart_order": 2,
+            "depth_chart_order": 6,
             "search_rank": 36
           },
           "points": 11.6
@@ -5868,7 +5868,7 @@
             "injury_status": "IR",
             "injury_notes": "Strain",
             "depth_chart_position": "RB",
-            "depth_chart_order": 5,
+            "depth_chart_order": 4,
             "search_rank": 110
           },
           "points": 0.0
@@ -6006,7 +6006,7 @@
               "injury_status": "Out",
               "injury_notes": null,
               "depth_chart_position": "RB",
-              "depth_chart_order": 6,
+              "depth_chart_order": 5,
               "search_rank": 669
             },
             "points": 1.9
@@ -6123,7 +6123,7 @@
               "team": "CHI",
               "status": "Active",
               "active": true,
-              "injury_status": null,
+              "injury_status": "Questionable",
               "injury_notes": null,
               "depth_chart_position": "QB",
               "depth_chart_order": 1,
@@ -6158,7 +6158,7 @@
               "injury_status": "IR",
               "injury_notes": "Sprain",
               "depth_chart_position": "RB",
-              "depth_chart_order": 8,
+              "depth_chart_order": 7,
               "search_rank": 15
             },
             "points": 0.0
@@ -6216,13 +6216,13 @@
               "player_id": "6806",
               "name": "J.K. Dobbins",
               "position": "RB",
-              "team": null,
+              "team": "JAX",
               "status": "Active",
               "active": true,
               "injury_status": null,
               "injury_notes": null,
-              "depth_chart_position": null,
-              "depth_chart_order": null,
+              "depth_chart_position": "RB",
+              "depth_chart_order": 4,
               "search_rank": 68
             },
             "points": 0.0
@@ -6261,7 +6261,7 @@
             "team": "MIA",
             "status": "Active",
             "active": true,
-            "injury_status": null,
+            "injury_status": "Questionable",
             "injury_notes": null,
             "depth_chart_position": "RB",
             "depth_chart_order": 1,
@@ -6315,7 +6315,7 @@
             "injury_status": "Out",
             "injury_notes": null,
             "depth_chart_position": "RWR",
-            "depth_chart_order": 2,
+            "depth_chart_order": 6,
             "search_rank": 36
           },
           "points": 12.3
@@ -6433,7 +6433,7 @@
             "injury_status": "IR",
             "injury_notes": "Strain",
             "depth_chart_position": "RB",
-            "depth_chart_order": 5,
+            "depth_chart_order": 4,
             "search_rank": 110
           },
           "points": 0.0
@@ -6538,7 +6538,7 @@
               "injury_status": "Out",
               "injury_notes": null,
               "depth_chart_position": "RB",
-              "depth_chart_order": 6,
+              "depth_chart_order": 5,
               "search_rank": 37
             },
             "points": 5.8
@@ -6688,7 +6688,7 @@
               "team": "PIT",
               "status": "Active",
               "active": true,
-              "injury_status": null,
+              "injury_status": "Out",
               "injury_notes": null,
               "depth_chart_position": "RB",
               "depth_chart_order": 2,
@@ -6826,7 +6826,7 @@
             "team": "MIA",
             "status": "Active",
             "active": true,
-            "injury_status": null,
+            "injury_status": "Questionable",
             "injury_notes": null,
             "depth_chart_position": "RB",
             "depth_chart_order": 1,
@@ -6982,7 +6982,7 @@
             "injury_status": "IR",
             "injury_notes": "Strain",
             "depth_chart_position": "RB",
-            "depth_chart_order": 5,
+            "depth_chart_order": 4,
             "search_rank": 110
           },
           "points": 0.0
@@ -7046,7 +7046,7 @@
             "injury_status": "Out",
             "injury_notes": null,
             "depth_chart_position": "RWR",
-            "depth_chart_order": 2,
+            "depth_chart_order": 6,
             "search_rank": 36
           },
           "points": 0.0
@@ -7117,7 +7117,7 @@
               "team": "LAR",
               "status": "Active",
               "active": true,
-              "injury_status": null,
+              "injury_status": "Questionable",
               "injury_notes": null,
               "depth_chart_position": "RB",
               "depth_chart_order": 2,
@@ -7331,7 +7331,7 @@
     {
       "week": 13,
       "result": "W",
-      "points": 111.12,
+      "points": 137.62,
       "lineup": [
         {
           "slot": "QB",
@@ -7399,7 +7399,7 @@
             "depth_chart_order": 1,
             "search_rank": 10
           },
-          "points": 0.0
+          "points": 22.5
         },
         {
           "slot": "WR",
@@ -7444,7 +7444,7 @@
             "team": "MIA",
             "status": "Active",
             "active": true,
-            "injury_status": null,
+            "injury_status": "Questionable",
             "injury_notes": null,
             "depth_chart_position": "RB",
             "depth_chart_order": 1,
@@ -7484,7 +7484,7 @@
             "depth_chart_order": null,
             "search_rank": null
           },
-          "points": 0.0
+          "points": 4.0
         }
       ],
       "bench": [
@@ -7515,7 +7515,7 @@
             "injury_status": "IR",
             "injury_notes": "Strain",
             "depth_chart_position": "RB",
-            "depth_chart_order": 5,
+            "depth_chart_order": 4,
             "search_rank": 110
           },
           "points": 0.0
@@ -7579,7 +7579,7 @@
             "injury_status": "Out",
             "injury_notes": null,
             "depth_chart_position": "RWR",
-            "depth_chart_order": 2,
+            "depth_chart_order": 6,
             "search_rank": 36
           },
           "points": 0.0
@@ -7605,7 +7605,7 @@
         "roster_id": 5,
         "team_name": "Burros Negros",
         "username": "Duarfo02",
-        "points": 76.9,
+        "points": 78.3,
         "lineup": [
           {
             "slot": "QB",
@@ -7622,7 +7622,7 @@
               "depth_chart_order": 1,
               "search_rank": 92
             },
-            "points": 0.0
+            "points": 1.4
           },
           {
             "slot": "RB",
@@ -7650,7 +7650,7 @@
               "team": "DET",
               "status": "Active",
               "active": true,
-              "injury_status": null,
+              "injury_status": "Questionable",
               "injury_notes": null,
               "depth_chart_position": "RB",
               "depth_chart_order": 1,
@@ -8150,7 +8150,7 @@
             "team": "MIA",
             "status": "Active",
             "active": true,
-            "injury_status": null,
+            "injury_status": "Questionable",
             "injury_notes": null,
             "depth_chart_position": "RB",
             "depth_chart_order": 1,
@@ -8181,7 +8181,7 @@
             "team": "MIA",
             "status": "Active",
             "active": true,
-            "injury_status": null,
+            "injury_status": "Questionable",
             "injury_notes": null,
             "depth_chart_position": "RB",
             "depth_chart_order": 1,
@@ -8432,7 +8432,7 @@
             "injury_status": "IR",
             "injury_notes": "Strain",
             "depth_chart_position": "RB",
-            "depth_chart_order": 5,
+            "depth_chart_order": 4,
             "search_rank": 110
           },
           "roster_id": 10,
