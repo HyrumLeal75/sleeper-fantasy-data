@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T03:40:52.655797+00:00",
-  "player_database_source": "sleeper_api",
+  "generated_at": "2026-12-09T20:45:01.995407+00:00",
+  "player_database_source": "cache",
   "schema_version": 4,
   "league_id": "1394662729981120512",
   "season": "2026",
@@ -74,7 +74,7 @@
       "trade_review_days": 0,
       "bench_lock": 1,
       "offseason_adds": 0,
-      "leg": 13,
+      "leg": 14,
       "reserve_slots": 2,
       "reserve_allow_cov": 0,
       "daily_waivers_last_ran": 28
@@ -151,7 +151,7 @@
       "ties": 0,
       "points_for": 1800.34,
       "points_against": 1553.34,
-      "waiver_position": 6
+      "waiver_position": 5
     },
     {
       "rank": 2,
@@ -163,7 +163,7 @@
       "ties": 0,
       "points_for": 1731.82,
       "points_against": 1542.9,
-      "waiver_position": 8
+      "waiver_position": 11
     },
     {
       "rank": 3,
@@ -175,7 +175,7 @@
       "ties": 0,
       "points_for": 1712.42,
       "points_against": 1570.08,
-      "waiver_position": 10
+      "waiver_position": 8
     },
     {
       "rank": 4,
@@ -187,7 +187,7 @@
       "ties": 0,
       "points_for": 1706.52,
       "points_against": 1684.42,
-      "waiver_position": 5
+      "waiver_position": 10
     },
     {
       "rank": 5,
@@ -211,7 +211,7 @@
       "ties": 0,
       "points_for": 1772.22,
       "points_against": 1618.86,
-      "waiver_position": 9
+      "waiver_position": 7
     },
     {
       "rank": 7,
@@ -223,7 +223,7 @@
       "ties": 0,
       "points_for": 1579.42,
       "points_against": 1679.86,
-      "waiver_position": 7
+      "waiver_position": 6
     },
     {
       "rank": 8,
@@ -271,7 +271,7 @@
       "ties": 0,
       "points_for": 1578.52,
       "points_against": 1731.14,
-      "waiver_position": 11
+      "waiver_position": 9
     },
     {
       "rank": 12,
@@ -309,38 +309,38 @@
     },
     {
       "waiver_position": 5,
-      "roster_id": 10,
-      "team_name": "FearNando Mendoza"
-    },
-    {
-      "waiver_position": 6,
       "roster_id": 11,
       "team_name": "Makeroth"
     },
     {
-      "waiver_position": 7,
+      "waiver_position": 6,
       "roster_id": 9,
       "team_name": "Jsgzz18"
     },
     {
-      "waiver_position": 8,
-      "roster_id": 4,
-      "team_name": "ManuBro"
-    },
-    {
-      "waiver_position": 9,
+      "waiver_position": 7,
       "roster_id": 3,
       "team_name": "Acaríciame El Lombardi"
     },
     {
-      "waiver_position": 10,
+      "waiver_position": 8,
       "roster_id": 1,
       "team_name": "El Guajolote Macias"
     },
     {
-      "waiver_position": 11,
+      "waiver_position": 9,
       "roster_id": 5,
       "team_name": "Burros Negros"
+    },
+    {
+      "waiver_position": 10,
+      "roster_id": 10,
+      "team_name": "FearNando Mendoza"
+    },
+    {
+      "waiver_position": 11,
+      "roster_id": 4,
+      "team_name": "ManuBro"
     },
     {
       "waiver_position": 12,
@@ -361,7 +361,7 @@
         "points_for": 1712.42,
         "points_against": 1570.08
       },
-      "waiver_position": 10,
+      "waiver_position": 8,
       "lineup": [
         {
           "slot": "QB",
@@ -917,26 +917,26 @@
         {
           "slot": "K",
           "player": {
-            "player_id": "7839",
-            "name": "Evan McPherson",
+            "player_id": "5119",
+            "name": "Jason Sanders",
             "position": "K",
-            "team": "CIN",
+            "team": "NYJ",
             "status": "Active",
             "active": true,
             "injury_status": null,
             "injury_notes": null,
             "depth_chart_position": "K",
             "depth_chart_order": 1,
-            "search_rank": 153
+            "search_rank": 582
           }
         },
         {
           "slot": "DEF",
           "player": {
-            "player_id": "GB",
-            "name": "Packers",
+            "player_id": "CLE",
+            "name": "Browns",
             "position": "DEF",
-            "team": "GB",
+            "team": "CLE",
             "status": null,
             "active": true,
             "injury_status": null,
@@ -948,6 +948,19 @@
         }
       ],
       "bench": [
+        {
+          "player_id": "11729",
+          "name": "Sione Vaki",
+          "position": "RB",
+          "team": "DET",
+          "status": "Active",
+          "active": true,
+          "injury_status": null,
+          "injury_notes": null,
+          "depth_chart_position": "RB",
+          "depth_chart_order": 2,
+          "search_rank": 527
+        },
         {
           "player_id": "12533",
           "name": "Jacory Croskey-Merritt",
@@ -999,19 +1012,6 @@
           "depth_chart_position": "SWR",
           "depth_chart_order": 2,
           "search_rank": 130
-        },
-        {
-          "player_id": "6130",
-          "name": "Devin Singletary",
-          "position": "RB",
-          "team": "NYG",
-          "status": "Active",
-          "active": true,
-          "injury_status": null,
-          "injury_notes": null,
-          "depth_chart_position": "RB",
-          "depth_chart_order": 2,
-          "search_rank": 660
         },
         {
           "player_id": "8150",
@@ -1068,6 +1068,19 @@
           "depth_chart_position": "RB",
           "depth_chart_order": 1,
           "search_rank": 68
+        },
+        {
+          "player_id": "11729",
+          "name": "Sione Vaki",
+          "position": "RB",
+          "team": "DET",
+          "status": "Active",
+          "active": true,
+          "injury_status": null,
+          "injury_notes": null,
+          "depth_chart_position": "RB",
+          "depth_chart_order": 2,
+          "search_rank": 527
         },
         {
           "player_id": "12533",
@@ -1135,6 +1148,19 @@
           "search_rank": 85
         },
         {
+          "player_id": "5119",
+          "name": "Jason Sanders",
+          "position": "K",
+          "team": "NYJ",
+          "status": "Active",
+          "active": true,
+          "injury_status": null,
+          "injury_notes": null,
+          "depth_chart_position": "K",
+          "depth_chart_order": 1,
+          "search_rank": 582
+        },
+        {
           "player_id": "5872",
           "name": "Deebo Samuel Sr.",
           "position": "WR",
@@ -1148,19 +1174,6 @@
           "search_rank": 130
         },
         {
-          "player_id": "6130",
-          "name": "Devin Singletary",
-          "position": "RB",
-          "team": "NYG",
-          "status": "Active",
-          "active": true,
-          "injury_status": null,
-          "injury_notes": null,
-          "depth_chart_position": "RB",
-          "depth_chart_order": 2,
-          "search_rank": 660
-        },
-        {
           "player_id": "7543",
           "name": "Travis Etienne Jr.",
           "position": "RB",
@@ -1172,19 +1185,6 @@
           "depth_chart_position": "RB",
           "depth_chart_order": 1,
           "search_rank": 34
-        },
-        {
-          "player_id": "7839",
-          "name": "Evan McPherson",
-          "position": "K",
-          "team": "CIN",
-          "status": "Active",
-          "active": true,
-          "injury_status": null,
-          "injury_notes": null,
-          "depth_chart_position": "K",
-          "depth_chart_order": 1,
-          "search_rank": 153
         },
         {
           "player_id": "8150",
@@ -1213,10 +1213,10 @@
           "search_rank": 6
         },
         {
-          "player_id": "GB",
-          "name": "Packers",
+          "player_id": "CLE",
+          "name": "Browns",
           "position": "DEF",
-          "team": "GB",
+          "team": "CLE",
           "status": null,
           "active": true,
           "injury_status": null,
@@ -1239,7 +1239,7 @@
         "points_for": 1772.22,
         "points_against": 1618.86
       },
-      "waiver_position": 9,
+      "waiver_position": 7,
       "lineup": [
         {
           "slot": "QB",
@@ -1731,22 +1731,22 @@
         "points_for": 1731.82,
         "points_against": 1542.9
       },
-      "waiver_position": 8,
+      "waiver_position": 11,
       "lineup": [
         {
           "slot": "QB",
           "player": {
-            "player_id": "3294",
-            "name": "Dak Prescott",
+            "player_id": "1166",
+            "name": "Kirk Cousins",
             "position": "QB",
-            "team": "DAL",
+            "team": "MIN",
             "status": "Active",
             "active": true,
             "injury_status": null,
             "injury_notes": null,
             "depth_chart_position": "QB",
             "depth_chart_order": 1,
-            "search_rank": 37
+            "search_rank": 260
           }
         },
         {
@@ -1919,17 +1919,30 @@
           "search_rank": 105
         },
         {
-          "player_id": "13394",
-          "name": "Josh Cameron",
-          "position": "WR",
-          "team": "JAX",
+          "player_id": "12481",
+          "name": "Cam Skattebo",
+          "position": "RB",
+          "team": "NYG",
+          "status": "Active",
+          "active": true,
+          "injury_status": "Out",
+          "injury_notes": null,
+          "depth_chart_position": "RB",
+          "depth_chart_order": 1,
+          "search_rank": 37
+        },
+        {
+          "player_id": "3294",
+          "name": "Dak Prescott",
+          "position": "QB",
+          "team": "DAL",
           "status": "Active",
           "active": true,
           "injury_status": null,
           "injury_notes": null,
-          "depth_chart_position": "SWR",
-          "depth_chart_order": 3,
-          "search_rank": 656
+          "depth_chart_position": "QB",
+          "depth_chart_order": 1,
+          "search_rank": 37
         },
         {
           "player_id": "8121",
@@ -1946,19 +1959,6 @@
         }
       ],
       "reserve": [
-        {
-          "player_id": "12481",
-          "name": "Cam Skattebo",
-          "position": "RB",
-          "team": "NYG",
-          "status": "Active",
-          "active": true,
-          "injury_status": "Out",
-          "injury_notes": null,
-          "depth_chart_position": "RB",
-          "depth_chart_order": 1,
-          "search_rank": 37
-        },
         {
           "player_id": "12517",
           "name": "Colston Loveland",
@@ -1987,6 +1987,19 @@
           "depth_chart_position": "RB",
           "depth_chart_order": 2,
           "search_rank": 135
+        },
+        {
+          "player_id": "1166",
+          "name": "Kirk Cousins",
+          "position": "QB",
+          "team": "MIN",
+          "status": "Active",
+          "active": true,
+          "injury_status": null,
+          "injury_notes": null,
+          "depth_chart_position": "QB",
+          "depth_chart_order": 1,
+          "search_rank": 260
         },
         {
           "player_id": "12185",
@@ -2052,19 +2065,6 @@
           "depth_chart_position": "TE",
           "depth_chart_order": 6,
           "search_rank": 37
-        },
-        {
-          "player_id": "13394",
-          "name": "Josh Cameron",
-          "position": "WR",
-          "team": "JAX",
-          "status": "Active",
-          "active": true,
-          "injury_status": null,
-          "injury_notes": null,
-          "depth_chart_position": "SWR",
-          "depth_chart_order": 3,
-          "search_rank": 656
         },
         {
           "player_id": "13545",
@@ -2197,7 +2197,7 @@
         "points_for": 1578.52,
         "points_against": 1731.14
       },
-      "waiver_position": 11,
+      "waiver_position": 9,
       "lineup": [
         {
           "slot": "QB",
@@ -4061,7 +4061,7 @@
         "points_for": 1579.42,
         "points_against": 1679.86
       },
-      "waiver_position": 7,
+      "waiver_position": 6,
       "lineup": [
         {
           "slot": "QB",
@@ -4527,7 +4527,7 @@
         "points_for": 1706.52,
         "points_against": 1684.42
       },
-      "waiver_position": 5,
+      "waiver_position": 10,
       "lineup": [
         {
           "slot": "QB",
@@ -4580,17 +4580,17 @@
         {
           "slot": "WR1",
           "player": {
-            "player_id": "13296",
-            "name": "Caleb Douglas",
+            "player_id": "12492",
+            "name": "Pat Bryant",
             "position": "WR",
-            "team": "MIA",
+            "team": "DEN",
             "status": "Active",
             "active": true,
             "injury_status": null,
             "injury_notes": null,
-            "depth_chart_position": "RWR",
-            "depth_chart_order": 1,
-            "search_rank": 199
+            "depth_chart_position": "SWR",
+            "depth_chart_order": 2,
+            "search_rank": 172
           }
         },
         {
@@ -4689,17 +4689,17 @@
           "search_rank": 20
         },
         {
-          "player_id": "13346",
-          "name": "Denzel Boston",
+          "player_id": "13296",
+          "name": "Caleb Douglas",
           "position": "WR",
-          "team": "CLE",
+          "team": "MIA",
           "status": "Active",
           "active": true,
           "injury_status": null,
           "injury_notes": null,
-          "depth_chart_position": "LWR",
+          "depth_chart_position": "RWR",
           "depth_chart_order": 1,
-          "search_rank": 153
+          "search_rank": 199
         },
         {
           "player_id": "5001",
@@ -4824,6 +4824,19 @@
           "search_rank": 171
         },
         {
+          "player_id": "12492",
+          "name": "Pat Bryant",
+          "position": "WR",
+          "team": "DEN",
+          "status": "Active",
+          "active": true,
+          "injury_status": null,
+          "injury_notes": null,
+          "depth_chart_position": "SWR",
+          "depth_chart_order": 2,
+          "search_rank": 172
+        },
+        {
           "player_id": "12495",
           "name": "Ollie Gordon II",
           "position": "RB",
@@ -4874,19 +4887,6 @@
           "depth_chart_position": "RWR",
           "depth_chart_order": 1,
           "search_rank": 199
-        },
-        {
-          "player_id": "13346",
-          "name": "Denzel Boston",
-          "position": "WR",
-          "team": "CLE",
-          "status": "Active",
-          "active": true,
-          "injury_status": null,
-          "injury_notes": null,
-          "depth_chart_position": "LWR",
-          "depth_chart_order": 1,
-          "search_rank": 153
         },
         {
           "player_id": "5001",
@@ -4993,7 +4993,7 @@
         "points_for": 1800.34,
         "points_against": 1553.34
       },
-      "waiver_position": 6,
+      "waiver_position": 5,
       "lineup": [
         {
           "slot": "QB",
@@ -69959,6 +69959,22 @@
                 },
                 {
                   "player": {
+                    "player_id": "5119",
+                    "name": "Jason Sanders",
+                    "position": "K",
+                    "team": "NYJ",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "K",
+                    "depth_chart_order": 1,
+                    "search_rank": 582
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
                     "player_id": "5872",
                     "name": "Deebo Samuel Sr.",
                     "position": "WR",
@@ -72539,6 +72555,388 @@
       ],
       "transactions": [
         {
+          "transaction_id": "1436179419977781248",
+          "week": 13,
+          "type": "waiver",
+          "status": "failed",
+          "created": 1796774365948,
+          "roster_ids": [
+            4
+          ],
+          "adds": [
+            {
+              "player": {
+                "player_id": "4892",
+                "name": "Baker Mayfield",
+                "position": "QB",
+                "team": "TB",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "QB",
+                "depth_chart_order": 1,
+                "search_rank": 77
+              },
+              "roster_id": 4,
+              "team_name": "ManuBro"
+            }
+          ],
+          "drops": [],
+          "waiver_bid": null
+        },
+        {
+          "transaction_id": "1436178900865515520",
+          "week": 13,
+          "type": "waiver",
+          "status": "failed",
+          "created": 1796774242182,
+          "roster_ids": [
+            4
+          ],
+          "adds": [
+            {
+              "player": {
+                "player_id": "1166",
+                "name": "Kirk Cousins",
+                "position": "QB",
+                "team": "MIN",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "QB",
+                "depth_chart_order": 1,
+                "search_rank": 260
+              },
+              "roster_id": 4,
+              "team_name": "ManuBro"
+            }
+          ],
+          "drops": [],
+          "waiver_bid": null
+        },
+        {
+          "transaction_id": "1436173900990930944",
+          "week": 13,
+          "type": "waiver",
+          "status": "complete",
+          "created": 1796773050119,
+          "roster_ids": [
+            10
+          ],
+          "adds": [
+            {
+              "player": {
+                "player_id": "12492",
+                "name": "Pat Bryant",
+                "position": "WR",
+                "team": "DEN",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "SWR",
+                "depth_chart_order": 2,
+                "search_rank": 172
+              },
+              "roster_id": 10,
+              "team_name": "FearNando Mendoza"
+            }
+          ],
+          "drops": [
+            {
+              "player": {
+                "player_id": "13346",
+                "name": "Denzel Boston",
+                "position": "WR",
+                "team": "CLE",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "LWR",
+                "depth_chart_order": 1,
+                "search_rank": 153
+              },
+              "roster_id": 10,
+              "team_name": "FearNando Mendoza"
+            }
+          ],
+          "waiver_bid": null
+        },
+        {
+          "transaction_id": "1436062656095068160",
+          "week": 13,
+          "type": "waiver",
+          "status": "complete",
+          "created": 1796746527269,
+          "roster_ids": [
+            2
+          ],
+          "adds": [
+            {
+              "player": {
+                "player_id": "5119",
+                "name": "Jason Sanders",
+                "position": "K",
+                "team": "NYJ",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "K",
+                "depth_chart_order": 1,
+                "search_rank": 582
+              },
+              "roster_id": 2,
+              "team_name": "Horsepower"
+            }
+          ],
+          "drops": [
+            {
+              "player": {
+                "player_id": "7839",
+                "name": "Evan McPherson",
+                "position": "K",
+                "team": "CIN",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "K",
+                "depth_chart_order": 1,
+                "search_rank": 153
+              },
+              "roster_id": 2,
+              "team_name": "Horsepower"
+            }
+          ],
+          "waiver_bid": null
+        },
+        {
+          "transaction_id": "1436061918660956160",
+          "week": 13,
+          "type": "waiver",
+          "status": "failed",
+          "created": 1796746351450,
+          "roster_ids": [
+            2
+          ],
+          "adds": [
+            {
+              "player": {
+                "player_id": "1166",
+                "name": "Kirk Cousins",
+                "position": "QB",
+                "team": "MIN",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "QB",
+                "depth_chart_order": 1,
+                "search_rank": 260
+              },
+              "roster_id": 2,
+              "team_name": "Horsepower"
+            }
+          ],
+          "drops": [],
+          "waiver_bid": null
+        },
+        {
+          "transaction_id": "1436061057184448512",
+          "week": 13,
+          "type": "waiver",
+          "status": "failed",
+          "created": 1796746146058,
+          "roster_ids": [
+            2
+          ],
+          "adds": [
+            {
+              "player": {
+                "player_id": "12492",
+                "name": "Pat Bryant",
+                "position": "WR",
+                "team": "DEN",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "SWR",
+                "depth_chart_order": 2,
+                "search_rank": 172
+              },
+              "roster_id": 2,
+              "team_name": "Horsepower"
+            }
+          ],
+          "drops": [],
+          "waiver_bid": null
+        },
+        {
+          "transaction_id": "1436060892289589248",
+          "week": 13,
+          "type": "waiver",
+          "status": "complete",
+          "created": 1796746106745,
+          "roster_ids": [
+            2
+          ],
+          "adds": [
+            {
+              "player": {
+                "player_id": "CLE",
+                "name": "Browns",
+                "position": "DEF",
+                "team": "CLE",
+                "status": null,
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": null,
+                "depth_chart_order": null,
+                "search_rank": null
+              },
+              "roster_id": 2,
+              "team_name": "Horsepower"
+            }
+          ],
+          "drops": [
+            {
+              "player": {
+                "player_id": "GB",
+                "name": "Packers",
+                "position": "DEF",
+                "team": "GB",
+                "status": null,
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": null,
+                "depth_chart_order": null,
+                "search_rank": null
+              },
+              "roster_id": 2,
+              "team_name": "Horsepower"
+            }
+          ],
+          "waiver_bid": null
+        },
+        {
+          "transaction_id": "1436060821980479488",
+          "week": 13,
+          "type": "waiver",
+          "status": "complete",
+          "created": 1796746089982,
+          "roster_ids": [
+            2
+          ],
+          "adds": [
+            {
+              "player": {
+                "player_id": "11729",
+                "name": "Sione Vaki",
+                "position": "RB",
+                "team": "DET",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "RB",
+                "depth_chart_order": 2,
+                "search_rank": 527
+              },
+              "roster_id": 2,
+              "team_name": "Horsepower"
+            }
+          ],
+          "drops": [
+            {
+              "player": {
+                "player_id": "6130",
+                "name": "Devin Singletary",
+                "position": "RB",
+                "team": "NYG",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "RB",
+                "depth_chart_order": 2,
+                "search_rank": 660
+              },
+              "roster_id": 2,
+              "team_name": "Horsepower"
+            }
+          ],
+          "waiver_bid": null
+        },
+        {
+          "transaction_id": "1436002687991693312",
+          "week": 13,
+          "type": "waiver",
+          "status": "complete",
+          "created": 1796732229758,
+          "roster_ids": [
+            4
+          ],
+          "adds": [
+            {
+              "player": {
+                "player_id": "1166",
+                "name": "Kirk Cousins",
+                "position": "QB",
+                "team": "MIN",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "QB",
+                "depth_chart_order": 1,
+                "search_rank": 260
+              },
+              "roster_id": 4,
+              "team_name": "ManuBro"
+            }
+          ],
+          "drops": [],
+          "waiver_bid": null
+        },
+        {
+          "transaction_id": "1435723635229741056",
+          "week": 13,
+          "type": "waiver",
+          "status": "failed",
+          "created": 1796665698395,
+          "roster_ids": [
+            3
+          ],
+          "adds": [
+            {
+              "player": {
+                "player_id": "12492",
+                "name": "Pat Bryant",
+                "position": "WR",
+                "team": "DEN",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "SWR",
+                "depth_chart_order": 2,
+                "search_rank": 172
+              },
+              "roster_id": 3,
+              "team_name": "Acaríciame El Lombardi"
+            }
+          ],
+          "drops": [],
+          "waiver_bid": null
+        },
+        {
           "transaction_id": "1435345438394814464",
           "week": 13,
           "type": "free_agent",
@@ -73344,17 +73742,17 @@
           {
             "slot": "WR",
             "player": {
-              "player_id": "13296",
-              "name": "Caleb Douglas",
+              "player_id": "12492",
+              "name": "Pat Bryant",
               "position": "WR",
-              "team": "MIA",
+              "team": "DEN",
               "status": "Active",
               "active": true,
               "injury_status": null,
               "injury_notes": null,
-              "depth_chart_position": "RWR",
-              "depth_chart_order": 1,
-              "search_rank": 199
+              "depth_chart_position": "SWR",
+              "depth_chart_order": 2,
+              "search_rank": 172
             },
             "points": 0.0
           },
@@ -73479,17 +73877,17 @@
           },
           {
             "player": {
-              "player_id": "13346",
-              "name": "Denzel Boston",
+              "player_id": "13296",
+              "name": "Caleb Douglas",
               "position": "WR",
-              "team": "CLE",
+              "team": "MIA",
               "status": "Active",
               "active": true,
               "injury_status": null,
               "injury_notes": null,
-              "depth_chart_position": "LWR",
+              "depth_chart_position": "RWR",
               "depth_chart_order": 1,
-              "search_rank": 153
+              "search_rank": 199
             },
             "points": 0.0
           },
@@ -74537,27 +74935,27 @@
                 {
                   "slot": "K",
                   "player": {
-                    "player_id": "7839",
-                    "name": "Evan McPherson",
+                    "player_id": "5119",
+                    "name": "Jason Sanders",
                     "position": "K",
-                    "team": "CIN",
+                    "team": "NYJ",
                     "status": "Active",
                     "active": true,
                     "injury_status": null,
                     "injury_notes": null,
                     "depth_chart_position": "K",
                     "depth_chart_order": 1,
-                    "search_rank": 153
+                    "search_rank": 582
                   },
                   "points": 0.0
                 },
                 {
                   "slot": "DEF",
                   "player": {
-                    "player_id": "GB",
-                    "name": "Packers",
+                    "player_id": "CLE",
+                    "name": "Browns",
                     "position": "DEF",
-                    "team": "GB",
+                    "team": "CLE",
                     "status": null,
                     "active": true,
                     "injury_status": null,
@@ -74570,6 +74968,22 @@
                 }
               ],
               "bench": [
+                {
+                  "player": {
+                    "player_id": "11729",
+                    "name": "Sione Vaki",
+                    "position": "RB",
+                    "team": "DET",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 2,
+                    "search_rank": 527
+                  },
+                  "points": 0.0
+                },
                 {
                   "player": {
                     "player_id": "12533",
@@ -74631,22 +75045,6 @@
                     "depth_chart_position": "SWR",
                     "depth_chart_order": 2,
                     "search_rank": 130
-                  },
-                  "points": 0.0
-                },
-                {
-                  "player": {
-                    "player_id": "6130",
-                    "name": "Devin Singletary",
-                    "position": "RB",
-                    "team": "NYG",
-                    "status": "Active",
-                    "active": true,
-                    "injury_status": null,
-                    "injury_notes": null,
-                    "depth_chart_position": "RB",
-                    "depth_chart_order": 2,
-                    "search_rank": 660
                   },
                   "points": 0.0
                 },
@@ -74973,17 +75371,17 @@
                 {
                   "slot": "QB",
                   "player": {
-                    "player_id": "3294",
-                    "name": "Dak Prescott",
+                    "player_id": "1166",
+                    "name": "Kirk Cousins",
                     "position": "QB",
-                    "team": "DAL",
+                    "team": "MIN",
                     "status": "Active",
                     "active": true,
                     "injury_status": null,
                     "injury_notes": null,
                     "depth_chart_position": "QB",
                     "depth_chart_order": 1,
-                    "search_rank": 37
+                    "search_rank": 260
                   },
                   "points": 0.0
                 },
@@ -75207,17 +75605,17 @@
                 },
                 {
                   "player": {
-                    "player_id": "13394",
-                    "name": "Josh Cameron",
-                    "position": "WR",
-                    "team": "JAX",
+                    "player_id": "3294",
+                    "name": "Dak Prescott",
+                    "position": "QB",
+                    "team": "DAL",
                     "status": "Active",
                     "active": true,
                     "injury_status": null,
                     "injury_notes": null,
-                    "depth_chart_position": "SWR",
-                    "depth_chart_order": 3,
-                    "search_rank": 656
+                    "depth_chart_position": "QB",
+                    "depth_chart_order": 1,
+                    "search_rank": 37
                   },
                   "points": 0.0
                 },
@@ -76657,17 +77055,17 @@
                 {
                   "slot": "WR",
                   "player": {
-                    "player_id": "13296",
-                    "name": "Caleb Douglas",
+                    "player_id": "12492",
+                    "name": "Pat Bryant",
                     "position": "WR",
-                    "team": "MIA",
+                    "team": "DEN",
                     "status": "Active",
                     "active": true,
                     "injury_status": null,
                     "injury_notes": null,
-                    "depth_chart_position": "RWR",
-                    "depth_chart_order": 1,
-                    "search_rank": 199
+                    "depth_chart_position": "SWR",
+                    "depth_chart_order": 2,
+                    "search_rank": 172
                   },
                   "points": 0.0
                 },
@@ -76792,17 +77190,17 @@
                 },
                 {
                   "player": {
-                    "player_id": "13346",
-                    "name": "Denzel Boston",
+                    "player_id": "13296",
+                    "name": "Caleb Douglas",
                     "position": "WR",
-                    "team": "CLE",
+                    "team": "MIA",
                     "status": "Active",
                     "active": true,
                     "injury_status": null,
                     "injury_notes": null,
-                    "depth_chart_position": "LWR",
+                    "depth_chart_position": "RWR",
                     "depth_chart_order": 1,
-                    "search_rank": 153
+                    "search_rank": 199
                   },
                   "points": 0.0
                 },
@@ -77166,7 +77564,39 @@
           ]
         }
       ],
-      "transactions": []
+      "transactions": [
+        {
+          "transaction_id": "1436348551675269120",
+          "week": 14,
+          "type": "free_agent",
+          "status": "complete",
+          "created": 1796814690086,
+          "roster_ids": [
+            4
+          ],
+          "adds": [],
+          "drops": [
+            {
+              "player": {
+                "player_id": "13394",
+                "name": "Josh Cameron",
+                "position": "WR",
+                "team": "JAX",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "SWR",
+                "depth_chart_order": 3,
+                "search_rank": 656
+              },
+              "roster_id": 4,
+              "team_name": "ManuBro"
+            }
+          ],
+          "waiver_bid": null
+        }
+      ]
     }
   ]
 }
