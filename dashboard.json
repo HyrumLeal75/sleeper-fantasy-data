@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T18:10:36.541146+00:00",
-  "player_database_source": "cache",
+  "generated_at": "2026-12-09T03:40:52.655797+00:00",
+  "player_database_source": "sleeper_api",
   "schema_version": 4,
   "league_id": "1394662729981120512",
   "season": "2026",
@@ -73,33 +73,33 @@
     {
       "slot": "RB2",
       "player": {
-        "player_id": "8132",
-        "name": "Tyler Allgeier",
+        "player_id": "8155",
+        "name": "Breece Hall",
         "position": "RB",
-        "team": "ARI",
+        "team": "NYJ",
         "status": "Active",
         "active": true,
         "injury_status": null,
         "injury_notes": null,
         "depth_chart_position": "RB",
         "depth_chart_order": 1,
-        "search_rank": 89
+        "search_rank": 27
       }
     },
     {
       "slot": "WR1",
       "player": {
-        "player_id": "6786",
-        "name": "CeeDee Lamb",
+        "player_id": "13296",
+        "name": "Caleb Douglas",
         "position": "WR",
-        "team": "DAL",
+        "team": "MIA",
         "status": "Active",
         "active": true,
         "injury_status": null,
         "injury_notes": null,
-        "depth_chart_position": "LWR",
+        "depth_chart_position": "RWR",
         "depth_chart_order": 1,
-        "search_rank": 10
+        "search_rank": 199
       }
     },
     {
@@ -114,7 +114,7 @@
         "injury_status": null,
         "injury_notes": null,
         "depth_chart_position": "LWR",
-        "depth_chart_order": 2,
+        "depth_chart_order": 1,
         "search_rank": 65
       }
     },
@@ -198,19 +198,6 @@
       "search_rank": 20
     },
     {
-      "player_id": "13296",
-      "name": "Caleb Douglas",
-      "position": "WR",
-      "team": "MIA",
-      "status": "Active",
-      "active": true,
-      "injury_status": null,
-      "injury_notes": null,
-      "depth_chart_position": "RWR",
-      "depth_chart_order": 1,
-      "search_rank": 199
-    },
-    {
       "player_id": "13346",
       "name": "Denzel Boston",
       "position": "WR",
@@ -220,7 +207,7 @@
       "injury_status": null,
       "injury_notes": null,
       "depth_chart_position": "LWR",
-      "depth_chart_order": 2,
+      "depth_chart_order": 1,
       "search_rank": 153
     },
     {
@@ -237,6 +224,19 @@
       "search_rank": 98
     },
     {
+      "player_id": "6786",
+      "name": "CeeDee Lamb",
+      "position": "WR",
+      "team": "DAL",
+      "status": "Active",
+      "active": true,
+      "injury_status": "Questionable",
+      "injury_notes": null,
+      "depth_chart_position": "LWR",
+      "depth_chart_order": 1,
+      "search_rank": 10
+    },
+    {
       "player_id": "6801",
       "name": "Tee Higgins",
       "position": "WR",
@@ -246,21 +246,21 @@
       "injury_status": "Out",
       "injury_notes": null,
       "depth_chart_position": "RWR",
-      "depth_chart_order": 6,
+      "depth_chart_order": 2,
       "search_rank": 36
     },
     {
-      "player_id": "8155",
-      "name": "Breece Hall",
+      "player_id": "8132",
+      "name": "Tyler Allgeier",
       "position": "RB",
-      "team": "NYJ",
+      "team": "ARI",
       "status": "Active",
       "active": true,
       "injury_status": null,
       "injury_notes": null,
       "depth_chart_position": "RB",
       "depth_chart_order": 1,
-      "search_rank": 27
+      "search_rank": 89
     }
   ],
   "reserve": [
@@ -274,7 +274,7 @@
       "injury_status": "IR",
       "injury_notes": "Strain",
       "depth_chart_position": "RB",
-      "depth_chart_order": 4,
+      "depth_chart_order": 5,
       "search_rank": 110
     }
   ],
@@ -318,33 +318,33 @@
       {
         "slot": "RB2",
         "player": {
-          "player_id": "8132",
-          "name": "Tyler Allgeier",
+          "player_id": "8155",
+          "name": "Breece Hall",
           "position": "RB",
-          "team": "ARI",
+          "team": "NYJ",
           "status": "Active",
           "active": true,
           "injury_status": null,
           "injury_notes": null,
           "depth_chart_position": "RB",
           "depth_chart_order": 1,
-          "search_rank": 89
+          "search_rank": 27
         }
       },
       {
         "slot": "WR1",
         "player": {
-          "player_id": "6786",
-          "name": "CeeDee Lamb",
+          "player_id": "13296",
+          "name": "Caleb Douglas",
           "position": "WR",
-          "team": "DAL",
+          "team": "MIA",
           "status": "Active",
           "active": true,
           "injury_status": null,
           "injury_notes": null,
-          "depth_chart_position": "LWR",
+          "depth_chart_position": "RWR",
           "depth_chart_order": 1,
-          "search_rank": 10
+          "search_rank": 199
         }
       },
       {
@@ -359,7 +359,7 @@
           "injury_status": null,
           "injury_notes": null,
           "depth_chart_position": "LWR",
-          "depth_chart_order": 2,
+          "depth_chart_order": 1,
           "search_rank": 65
         }
       },
@@ -800,7 +800,7 @@
             "injury_status": null,
             "injury_notes": null,
             "depth_chart_position": "SWR",
-            "depth_chart_order": 1,
+            "depth_chart_order": 2,
             "search_rank": 111
           },
           "roster_id": 10,
@@ -942,7 +942,7 @@
             "injury_status": null,
             "injury_notes": null,
             "depth_chart_position": "SWR",
-            "depth_chart_order": 2,
+            "depth_chart_order": 3,
             "search_rank": 91
           },
           "roster_id": 10,
@@ -1192,7 +1192,7 @@
         "injury_status": "Out",
         "injury_notes": null,
         "depth_chart_position": "RB",
-        "depth_chart_order": 4,
+        "depth_chart_order": 3,
         "search_rank": 98
       },
       {
@@ -1259,7 +1259,7 @@
         "injury_status": null,
         "injury_notes": null,
         "depth_chart_position": "LWR",
-        "depth_chart_order": 4,
+        "depth_chart_order": 3,
         "search_rank": 73
       },
       {
@@ -1272,7 +1272,7 @@
         "injury_status": null,
         "injury_notes": null,
         "depth_chart_position": "LWR",
-        "depth_chart_order": 3,
+        "depth_chart_order": 4,
         "search_rank": 75
       },
       {
@@ -1391,7 +1391,7 @@
         "injury_status": null,
         "injury_notes": null,
         "depth_chart_position": "TE",
-        "depth_chart_order": 1,
+        "depth_chart_order": 2,
         "search_rank": 83
       },
       {
@@ -1430,7 +1430,7 @@
         "injury_status": null,
         "injury_notes": null,
         "depth_chart_position": "TE",
-        "depth_chart_order": 2,
+        "depth_chart_order": 1,
         "search_rank": 131
       },
       {
@@ -1469,7 +1469,7 @@
         "injury_status": null,
         "injury_notes": null,
         "depth_chart_position": "TE",
-        "depth_chart_order": 1,
+        "depth_chart_order": 3,
         "search_rank": 140
       },
       {
@@ -1495,7 +1495,7 @@
         "injury_status": "Out",
         "injury_notes": null,
         "depth_chart_position": "TE",
-        "depth_chart_order": 4,
+        "depth_chart_order": 2,
         "search_rank": 144
       },
       {
