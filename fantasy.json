@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T14:21:17.206982+00:00",
-  "player_database_source": "sleeper_api",
+  "generated_at": "2026-12-11T09:10:08.289084+00:00",
+  "player_database_source": "cache",
   "schema_version": 4,
   "league_id": "1394662729981120512",
   "season": "2026",
@@ -2202,17 +2202,17 @@
         {
           "slot": "QB",
           "player": {
-            "player_id": "4943",
-            "name": "Sam Darnold",
+            "player_id": "9228",
+            "name": "Bryce Young",
             "position": "QB",
-            "team": "SEA",
+            "team": "CAR",
             "status": "Active",
             "active": true,
             "injury_status": null,
             "injury_notes": null,
             "depth_chart_position": "QB",
             "depth_chart_order": 1,
-            "search_rank": 92
+            "search_rank": 130
           }
         },
         {
@@ -2282,33 +2282,33 @@
         {
           "slot": "TE",
           "player": {
-            "player_id": "8130",
-            "name": "Trey McBride",
+            "player_id": "11604",
+            "name": "Brock Bowers",
             "position": "TE",
-            "team": "ARI",
+            "team": "LV",
             "status": "Active",
             "active": true,
-            "injury_status": null,
+            "injury_status": "Questionable",
             "injury_notes": null,
             "depth_chart_position": "TE",
             "depth_chart_order": 1,
-            "search_rank": 22
+            "search_rank": 19
           }
         },
         {
           "slot": "FLEX",
           "player": {
-            "player_id": "4035",
-            "name": "Alvin Kamara",
-            "position": "RB",
-            "team": "NO",
+            "player_id": "8146",
+            "name": "Garrett Wilson",
+            "position": "WR",
+            "team": "NYJ",
             "status": "Active",
             "active": true,
             "injury_status": null,
             "injury_notes": null,
-            "depth_chart_position": "RB",
-            "depth_chart_order": 3,
-            "search_rank": 119
+            "depth_chart_position": "LWR",
+            "depth_chart_order": 1,
+            "search_rank": 38
           }
         },
         {
@@ -2346,19 +2346,6 @@
       ],
       "bench": [
         {
-          "player_id": "11604",
-          "name": "Brock Bowers",
-          "position": "TE",
-          "team": "LV",
-          "status": "Active",
-          "active": true,
-          "injury_status": "Questionable",
-          "injury_notes": null,
-          "depth_chart_position": "TE",
-          "depth_chart_order": 1,
-          "search_rank": 19
-        },
-        {
           "player_id": "13286",
           "name": "Jadarian Price",
           "position": "RB",
@@ -2385,30 +2372,43 @@
           "search_rank": 679
         },
         {
-          "player_id": "8146",
-          "name": "Garrett Wilson",
-          "position": "WR",
-          "team": "NYJ",
+          "player_id": "4035",
+          "name": "Alvin Kamara",
+          "position": "RB",
+          "team": "NO",
           "status": "Active",
           "active": true,
           "injury_status": null,
           "injury_notes": null,
-          "depth_chart_position": "LWR",
-          "depth_chart_order": 1,
-          "search_rank": 38
+          "depth_chart_position": "RB",
+          "depth_chart_order": 3,
+          "search_rank": 119
         },
         {
-          "player_id": "9228",
-          "name": "Bryce Young",
+          "player_id": "4943",
+          "name": "Sam Darnold",
           "position": "QB",
-          "team": "CAR",
+          "team": "SEA",
           "status": "Active",
           "active": true,
           "injury_status": null,
           "injury_notes": null,
           "depth_chart_position": "QB",
           "depth_chart_order": 1,
-          "search_rank": 130
+          "search_rank": 92
+        },
+        {
+          "player_id": "8130",
+          "name": "Trey McBride",
+          "position": "TE",
+          "team": "ARI",
+          "status": "Active",
+          "active": true,
+          "injury_status": null,
+          "injury_notes": null,
+          "depth_chart_position": "TE",
+          "depth_chart_order": 1,
+          "search_rank": 22
         },
         {
           "player_id": "CIN",
@@ -3198,17 +3198,17 @@
         {
           "slot": "WR2",
           "player": {
-            "player_id": "8137",
-            "name": "George Pickens",
+            "player_id": "5846",
+            "name": "DK Metcalf",
             "position": "WR",
-            "team": "DAL",
+            "team": "PIT",
             "status": "Active",
             "active": true,
             "injury_status": null,
             "injury_notes": null,
-            "depth_chart_position": "RWR",
-            "depth_chart_order": 2,
-            "search_rank": 23
+            "depth_chart_position": "LWR",
+            "depth_chart_order": 1,
+            "search_rank": 73
           }
         },
         {
@@ -3291,19 +3291,6 @@
           "search_rank": 22
         },
         {
-          "player_id": "5846",
-          "name": "DK Metcalf",
-          "position": "WR",
-          "team": "PIT",
-          "status": "Active",
-          "active": true,
-          "injury_status": null,
-          "injury_notes": null,
-          "depth_chart_position": "LWR",
-          "depth_chart_order": 1,
-          "search_rank": 73
-        },
-        {
           "player_id": "6806",
           "name": "J.K. Dobbins",
           "position": "RB",
@@ -3328,6 +3315,19 @@
           "depth_chart_position": "RB",
           "depth_chart_order": 3,
           "search_rank": 125
+        },
+        {
+          "player_id": "8137",
+          "name": "George Pickens",
+          "position": "WR",
+          "team": "DAL",
+          "status": "Active",
+          "active": true,
+          "injury_status": null,
+          "injury_notes": null,
+          "depth_chart_position": "RWR",
+          "depth_chart_order": 2,
+          "search_rank": 23
         }
       ],
       "reserve": [
@@ -73685,8 +73685,8 @@
       "week": 14,
       "my_result": {
         "week": 14,
-        "result": "T",
-        "points": 0.0,
+        "result": "L",
+        "points": 6.0,
         "lineup": [
           {
             "slot": "QB",
@@ -73822,7 +73822,7 @@
               "depth_chart_order": 1,
               "search_rank": 171
             },
-            "points": 0.0
+            "points": 6.0
           },
           {
             "slot": "DEF",
@@ -73960,7 +73960,7 @@
           "roster_id": 11,
           "team_name": "Makeroth",
           "username": "Makeroth",
-          "points": 0.0,
+          "points": 9.8,
           "lineup": [
             {
               "slot": "QB",
@@ -74062,7 +74062,7 @@
                 "depth_chart_order": 1,
                 "search_rank": 128
               },
-              "points": 0.0
+              "points": 9.8
             },
             {
               "slot": "FLEX",
@@ -74515,7 +74515,7 @@
               "roster_id": 3,
               "team_name": "Acaríciame El Lombardi",
               "username": "FCD123",
-              "points": 0.0,
+              "points": 11.0,
               "lineup": [
                 {
                   "slot": "QB",
@@ -74668,7 +74668,7 @@
                     "depth_chart_order": null,
                     "search_rank": null
                   },
-                  "points": 0.0
+                  "points": 11.0
                 }
               ],
               "bench": [
@@ -74811,7 +74811,7 @@
               "roster_id": 2,
               "team_name": "Horsepower",
               "username": "MD1AZ",
-              "points": 0.0,
+              "points": 9.7,
               "lineup": [
                 {
                   "slot": "QB",
@@ -74930,7 +74930,7 @@
                     "depth_chart_order": 2,
                     "search_rank": 85
                   },
-                  "points": 0.0
+                  "points": 9.7
                 },
                 {
                   "slot": "K",
@@ -75062,7 +75062,7 @@
                     "depth_chart_order": 2,
                     "search_rank": 99
                   },
-                  "points": 0.0
+                  "points": 10.0
                 }
               ]
             },
@@ -75366,7 +75366,7 @@
               "roster_id": 4,
               "team_name": "ManuBro",
               "username": "ManuBro",
-              "points": 0.0,
+              "points": 6.54,
               "lineup": [
                 {
                   "slot": "QB",
@@ -75383,7 +75383,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 260
                   },
-                  "points": 0.0
+                  "points": 6.54
                 },
                 {
                   "slot": "RB",
@@ -75633,7 +75633,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 117
                   },
-                  "points": 0.0
+                  "points": 9.4
                 }
               ]
             },
@@ -75714,17 +75714,17 @@
                 {
                   "slot": "WR",
                   "player": {
-                    "player_id": "8137",
-                    "name": "George Pickens",
+                    "player_id": "5846",
+                    "name": "DK Metcalf",
                     "position": "WR",
-                    "team": "DAL",
+                    "team": "PIT",
                     "status": "Active",
                     "active": true,
                     "injury_status": null,
                     "injury_notes": null,
-                    "depth_chart_position": "RWR",
-                    "depth_chart_order": 2,
-                    "search_rank": 23
+                    "depth_chart_position": "LWR",
+                    "depth_chart_order": 1,
+                    "search_rank": 73
                   },
                   "points": 0.0
                 },
@@ -75832,22 +75832,6 @@
                 },
                 {
                   "player": {
-                    "player_id": "5846",
-                    "name": "DK Metcalf",
-                    "position": "WR",
-                    "team": "PIT",
-                    "status": "Active",
-                    "active": true,
-                    "injury_status": null,
-                    "injury_notes": null,
-                    "depth_chart_position": "LWR",
-                    "depth_chart_order": 1,
-                    "search_rank": 73
-                  },
-                  "points": 0.0
-                },
-                {
-                  "player": {
                     "player_id": "6806",
                     "name": "J.K. Dobbins",
                     "position": "RB",
@@ -75893,6 +75877,22 @@
                     "search_rank": 125
                   },
                   "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "8137",
+                    "name": "George Pickens",
+                    "position": "WR",
+                    "team": "DAL",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RWR",
+                    "depth_chart_order": 2,
+                    "search_rank": 23
+                  },
+                  "points": 0.0
                 }
               ]
             }
@@ -75905,22 +75905,22 @@
               "roster_id": 5,
               "team_name": "Burros Negros",
               "username": "Duarfo02",
-              "points": 0.0,
+              "points": 11.0,
               "lineup": [
                 {
                   "slot": "QB",
                   "player": {
-                    "player_id": "4943",
-                    "name": "Sam Darnold",
+                    "player_id": "9228",
+                    "name": "Bryce Young",
                     "position": "QB",
-                    "team": "SEA",
+                    "team": "CAR",
                     "status": "Active",
                     "active": true,
                     "injury_status": null,
                     "injury_notes": null,
                     "depth_chart_position": "QB",
                     "depth_chart_order": 1,
-                    "search_rank": 92
+                    "search_rank": 130
                   },
                   "points": 0.0
                 },
@@ -75939,7 +75939,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 91
                   },
-                  "points": 0.0
+                  "points": 11.0
                 },
                 {
                   "slot": "RB",
@@ -75995,34 +75995,34 @@
                 {
                   "slot": "TE",
                   "player": {
-                    "player_id": "8130",
-                    "name": "Trey McBride",
+                    "player_id": "11604",
+                    "name": "Brock Bowers",
                     "position": "TE",
-                    "team": "ARI",
+                    "team": "LV",
                     "status": "Active",
                     "active": true,
-                    "injury_status": null,
+                    "injury_status": "Questionable",
                     "injury_notes": null,
                     "depth_chart_position": "TE",
                     "depth_chart_order": 1,
-                    "search_rank": 22
+                    "search_rank": 19
                   },
                   "points": 0.0
                 },
                 {
                   "slot": "FLEX",
                   "player": {
-                    "player_id": "4035",
-                    "name": "Alvin Kamara",
-                    "position": "RB",
-                    "team": "NO",
+                    "player_id": "8146",
+                    "name": "Garrett Wilson",
+                    "position": "WR",
+                    "team": "NYJ",
                     "status": "Active",
                     "active": true,
                     "injury_status": null,
                     "injury_notes": null,
-                    "depth_chart_position": "RB",
-                    "depth_chart_order": 3,
-                    "search_rank": 119
+                    "depth_chart_position": "LWR",
+                    "depth_chart_order": 1,
+                    "search_rank": 38
                   },
                   "points": 0.0
                 },
@@ -76064,22 +76064,6 @@
               "bench": [
                 {
                   "player": {
-                    "player_id": "11604",
-                    "name": "Brock Bowers",
-                    "position": "TE",
-                    "team": "LV",
-                    "status": "Active",
-                    "active": true,
-                    "injury_status": "Questionable",
-                    "injury_notes": null,
-                    "depth_chart_position": "TE",
-                    "depth_chart_order": 1,
-                    "search_rank": 19
-                  },
-                  "points": 0.0
-                },
-                {
-                  "player": {
                     "player_id": "13286",
                     "name": "Jadarian Price",
                     "position": "RB",
@@ -76112,33 +76096,49 @@
                 },
                 {
                   "player": {
-                    "player_id": "8146",
-                    "name": "Garrett Wilson",
-                    "position": "WR",
-                    "team": "NYJ",
+                    "player_id": "4035",
+                    "name": "Alvin Kamara",
+                    "position": "RB",
+                    "team": "NO",
                     "status": "Active",
                     "active": true,
                     "injury_status": null,
                     "injury_notes": null,
-                    "depth_chart_position": "LWR",
-                    "depth_chart_order": 1,
-                    "search_rank": 38
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 3,
+                    "search_rank": 119
                   },
                   "points": 0.0
                 },
                 {
                   "player": {
-                    "player_id": "9228",
-                    "name": "Bryce Young",
+                    "player_id": "4943",
+                    "name": "Sam Darnold",
                     "position": "QB",
-                    "team": "CAR",
+                    "team": "SEA",
                     "status": "Active",
                     "active": true,
                     "injury_status": null,
                     "injury_notes": null,
                     "depth_chart_position": "QB",
                     "depth_chart_order": 1,
-                    "search_rank": 130
+                    "search_rank": 92
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "8130",
+                    "name": "Trey McBride",
+                    "position": "TE",
+                    "team": "ARI",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "TE",
+                    "depth_chart_order": 1,
+                    "search_rank": 22
                   },
                   "points": 0.0
                 },
@@ -76719,7 +76719,7 @@
               "roster_id": 9,
               "team_name": "Jsgzz18",
               "username": "Jsgzz18",
-              "points": 0.0,
+              "points": 30.1,
               "lineup": [
                 {
                   "slot": "QB",
@@ -76770,7 +76770,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 58
                   },
-                  "points": 0.0
+                  "points": 7.5
                 },
                 {
                   "slot": "WR",
@@ -76787,7 +76787,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 12
                   },
-                  "points": 0.0
+                  "points": 15.3
                 },
                 {
                   "slot": "WR",
@@ -76821,7 +76821,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 92
                   },
-                  "points": 0.0
+                  "points": 7.3
                 },
                 {
                   "slot": "FLEX",
@@ -76986,7 +76986,7 @@
                     "depth_chart_order": 3,
                     "search_rank": 484
                   },
-                  "points": 0.0
+                  "points": 8.1
                 }
               ]
             }
@@ -76999,7 +76999,7 @@
               "roster_id": 10,
               "team_name": "FearNando Mendoza",
               "username": "Hyrum75",
-              "points": 0.0,
+              "points": 6.0,
               "lineup": [
                 {
                   "slot": "QB",
@@ -77135,7 +77135,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 171
                   },
-                  "points": 0.0
+                  "points": 6.0
                 },
                 {
                   "slot": "DEF",
@@ -77274,7 +77274,7 @@
               "roster_id": 11,
               "team_name": "Makeroth",
               "username": "Makeroth",
-              "points": 0.0,
+              "points": 9.8,
               "lineup": [
                 {
                   "slot": "QB",
@@ -77376,7 +77376,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 128
                   },
-                  "points": 0.0
+                  "points": 9.8
                 },
                 {
                   "slot": "FLEX",
