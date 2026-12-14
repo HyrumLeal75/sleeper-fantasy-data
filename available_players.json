@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T13:17:21.992900+00:00",
-  "player_database_source": "sleeper_api",
+  "generated_at": "2026-12-14T07:46:38.634827+00:00",
+  "player_database_source": "cache",
   "schema_version": 4,
   "league_id": "1394662729981120512",
   "season": "2026",
@@ -972,19 +972,6 @@
         "search_rank": 182
       },
       {
-        "player_id": "11579",
-        "name": "Audric Estime",
-        "position": "RB",
-        "team": "NO",
-        "status": "Active",
-        "active": true,
-        "injury_status": null,
-        "injury_notes": null,
-        "depth_chart_position": "RB",
-        "depth_chart_order": 2,
-        "search_rank": 190
-      },
-      {
         "player_id": "5995",
         "name": "Justice Hill",
         "position": "RB",
@@ -1321,6 +1308,19 @@
         "depth_chart_position": "RB",
         "depth_chart_order": 2,
         "search_rank": 503
+      },
+      {
+        "player_id": "12969",
+        "name": "Lan Larison",
+        "position": "RB",
+        "team": "NE",
+        "status": "Active",
+        "active": true,
+        "injury_status": null,
+        "injury_notes": null,
+        "depth_chart_position": "RB",
+        "depth_chart_order": 3,
+        "search_rank": 506
       }
     ],
     "WR": [
@@ -1401,6 +1401,19 @@
         "depth_chart_position": "LWR",
         "depth_chart_order": 2,
         "search_rank": 104
+      },
+      {
+        "player_id": "8126",
+        "name": "Wan'Dale Robinson",
+        "position": "WR",
+        "team": "TEN",
+        "status": "Inactive",
+        "active": true,
+        "injury_status": "IR",
+        "injury_notes": null,
+        "depth_chart_position": null,
+        "depth_chart_order": 7,
+        "search_rank": 105
       },
       {
         "player_id": "6819",
@@ -1621,19 +1634,6 @@
         "injury_notes": null,
         "depth_chart_position": "LWR",
         "depth_chart_order": 3,
-        "search_rank": 184
-      },
-      {
-        "player_id": "10213",
-        "name": "Tre Tucker",
-        "position": "WR",
-        "team": "LV",
-        "status": "Active",
-        "active": true,
-        "injury_status": null,
-        "injury_notes": null,
-        "depth_chart_position": "RWR",
-        "depth_chart_order": 1,
         "search_rank": 184
       },
       {
@@ -2655,6 +2655,19 @@
         "search_rank": 119
       },
       {
+        "player_id": "2747",
+        "name": "Jason Myers",
+        "position": "K",
+        "team": "SEA",
+        "status": "Active",
+        "active": true,
+        "injury_status": null,
+        "injury_notes": null,
+        "depth_chart_position": "K",
+        "depth_chart_order": 1,
+        "search_rank": 124
+      },
+      {
         "player_id": "12711",
         "name": "Tyler Loop",
         "position": "K",
@@ -2679,19 +2692,6 @@
         "depth_chart_position": "K",
         "depth_chart_order": 1,
         "search_rank": 151
-      },
-      {
-        "player_id": "7839",
-        "name": "Evan McPherson",
-        "position": "K",
-        "team": "CIN",
-        "status": "Active",
-        "active": true,
-        "injury_status": null,
-        "injury_notes": null,
-        "depth_chart_position": "K",
-        "depth_chart_order": 1,
-        "search_rank": 153
       },
       {
         "player_id": "4227",
@@ -2744,19 +2744,6 @@
         "depth_chart_position": "K",
         "depth_chart_order": 1,
         "search_rank": 177
-      },
-      {
-        "player_id": "2020",
-        "name": "Cairo Santos",
-        "position": "K",
-        "team": "CHI",
-        "status": "Active",
-        "active": true,
-        "injury_status": null,
-        "injury_notes": null,
-        "depth_chart_position": "K",
-        "depth_chart_order": 1,
-        "search_rank": 190
       },
       {
         "player_id": "4195",
@@ -2874,6 +2861,19 @@
         "depth_chart_position": "K",
         "depth_chart_order": 1,
         "search_rank": 327
+      },
+      {
+        "player_id": "13833",
+        "name": "Dominic Zvada",
+        "position": "K",
+        "team": "NYG",
+        "status": "Active",
+        "active": true,
+        "injury_status": null,
+        "injury_notes": null,
+        "depth_chart_position": "K",
+        "depth_chart_order": 1,
+        "search_rank": 330
       },
       {
         "player_id": "11145",

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T13:17:21.992900+00:00",
-  "player_database_source": "sleeper_api",
+  "generated_at": "2026-12-14T07:46:38.634827+00:00",
+  "player_database_source": "cache",
   "schema_version": 4,
   "league_id": "1394662729981120512",
   "season": "2026",
@@ -137,17 +137,17 @@
     {
       "slot": "FLEX",
       "player": {
-        "player_id": "12495",
-        "name": "Ollie Gordon II",
-        "position": "RB",
-        "team": "MIA",
+        "player_id": "6801",
+        "name": "Tee Higgins",
+        "position": "WR",
+        "team": "CIN",
         "status": "Active",
         "active": true,
-        "injury_status": "Doubtful",
-        "injury_notes": "Soreness",
-        "depth_chart_position": "RB",
-        "depth_chart_order": 1,
-        "search_rank": 385
+        "injury_status": null,
+        "injury_notes": null,
+        "depth_chart_position": "RWR",
+        "depth_chart_order": 2,
+        "search_rank": 36
       }
     },
     {
@@ -198,6 +198,19 @@
       "search_rank": 20
     },
     {
+      "player_id": "11655",
+      "name": "Tyrone Tracy Jr.",
+      "position": "RB",
+      "team": "NYG",
+      "status": "Active",
+      "active": true,
+      "injury_status": "Questionable",
+      "injury_notes": "Strain",
+      "depth_chart_position": "RB",
+      "depth_chart_order": 4,
+      "search_rank": 110
+    },
+    {
       "player_id": "13296",
       "name": "Caleb Douglas",
       "position": "WR",
@@ -237,19 +250,6 @@
       "search_rank": 10
     },
     {
-      "player_id": "6801",
-      "name": "Tee Higgins",
-      "position": "WR",
-      "team": "CIN",
-      "status": "Active",
-      "active": true,
-      "injury_status": null,
-      "injury_notes": null,
-      "depth_chart_position": "RWR",
-      "depth_chart_order": 2,
-      "search_rank": 36
-    },
-    {
       "player_id": "8132",
       "name": "Tyler Allgeier",
       "position": "RB",
@@ -265,23 +265,23 @@
   ],
   "reserve": [
     {
-      "player_id": "11655",
-      "name": "Tyrone Tracy Jr.",
+      "player_id": "12495",
+      "name": "Ollie Gordon II",
       "position": "RB",
-      "team": "NYG",
+      "team": "MIA",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
-      "injury_notes": "Strain",
+      "injury_status": "Doubtful",
+      "injury_notes": "Soreness",
       "depth_chart_position": "RB",
-      "depth_chart_order": 4,
-      "search_rank": 110
+      "depth_chart_order": 1,
+      "search_rank": 385
     }
   ],
   "current_matchup": {
     "week": 14,
     "matchup_id": 3,
-    "my_points": 6.0,
+    "my_points": 114.06,
     "my_lineup": [
       {
         "slot": "QB",
@@ -382,17 +382,17 @@
       {
         "slot": "FLEX",
         "player": {
-          "player_id": "12495",
-          "name": "Ollie Gordon II",
-          "position": "RB",
-          "team": "MIA",
+          "player_id": "6801",
+          "name": "Tee Higgins",
+          "position": "WR",
+          "team": "CIN",
           "status": "Active",
           "active": true,
-          "injury_status": "Doubtful",
-          "injury_notes": "Soreness",
-          "depth_chart_position": "RB",
-          "depth_chart_order": 1,
-          "search_rank": 385
+          "injury_status": null,
+          "injury_notes": null,
+          "depth_chart_position": "RWR",
+          "depth_chart_order": 2,
+          "search_rank": 36
         }
       },
       {
@@ -432,7 +432,7 @@
       "roster_id": 11,
       "team_name": "Makeroth",
       "username": "Makeroth",
-      "points": 9.8,
+      "points": 129.54,
       "lineup": [
         {
           "slot": "QB",
@@ -1346,6 +1346,19 @@
         "search_rank": 104
       },
       {
+        "player_id": "8126",
+        "name": "Wan'Dale Robinson",
+        "position": "WR",
+        "team": "TEN",
+        "status": "Inactive",
+        "active": true,
+        "injury_status": "IR",
+        "injury_notes": null,
+        "depth_chart_position": null,
+        "depth_chart_order": 7,
+        "search_rank": 105
+      },
+      {
         "player_id": "6819",
         "name": "Michael Pittman Jr.",
         "position": "WR",
@@ -1383,19 +1396,6 @@
         "depth_chart_position": null,
         "depth_chart_order": 10,
         "search_rank": 126
-      },
-      {
-        "player_id": "13293",
-        "name": "Ja'Kobi Lane",
-        "position": "WR",
-        "team": "BAL",
-        "status": "Active",
-        "active": true,
-        "injury_status": null,
-        "injury_notes": null,
-        "depth_chart_position": "RWR",
-        "depth_chart_order": 3,
-        "search_rank": 147
       }
     ],
     "TE": [
@@ -1558,6 +1558,19 @@
         "search_rank": 119
       },
       {
+        "player_id": "2747",
+        "name": "Jason Myers",
+        "position": "K",
+        "team": "SEA",
+        "status": "Active",
+        "active": true,
+        "injury_status": null,
+        "injury_notes": null,
+        "depth_chart_position": "K",
+        "depth_chart_order": 1,
+        "search_rank": 124
+      },
+      {
         "player_id": "12711",
         "name": "Tyler Loop",
         "position": "K",
@@ -1582,19 +1595,6 @@
         "depth_chart_position": "K",
         "depth_chart_order": 1,
         "search_rank": 151
-      },
-      {
-        "player_id": "7839",
-        "name": "Evan McPherson",
-        "position": "K",
-        "team": "CIN",
-        "status": "Active",
-        "active": true,
-        "injury_status": null,
-        "injury_notes": null,
-        "depth_chart_position": "K",
-        "depth_chart_order": 1,
-        "search_rank": 153
       },
       {
         "player_id": "4227",
@@ -1649,17 +1649,17 @@
         "search_rank": 177
       },
       {
-        "player_id": "2020",
-        "name": "Cairo Santos",
+        "player_id": "4195",
+        "name": "Jake Elliott",
         "position": "K",
-        "team": "CHI",
+        "team": "PHI",
         "status": "Active",
         "active": true,
         "injury_status": null,
         "injury_notes": null,
         "depth_chart_position": "K",
         "depth_chart_order": 1,
-        "search_rank": 190
+        "search_rank": 214
       }
     ],
     "DEF": [
