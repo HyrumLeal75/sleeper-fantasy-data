@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T10:00:05.886214+00:00",
-  "player_database_source": "sleeper_api",
+  "generated_at": "2026-12-16T05:53:43.211468+00:00",
+  "player_database_source": "cache",
   "schema_version": 4,
   "league_id": "1394662729981120512",
   "season": "2026",
@@ -23,17 +23,17 @@
       {
         "slot": "QB",
         "player": {
-          "player_id": "9758",
-          "name": "C.J. Stroud",
+          "player_id": "11566",
+          "name": "Jayden Daniels",
           "position": "QB",
-          "team": "HOU",
+          "team": "WAS",
           "status": "Active",
           "active": true,
           "injury_status": null,
           "injury_notes": null,
           "depth_chart_position": "QB",
           "depth_chart_order": 1,
-          "search_rank": 102
+          "search_rank": 20
         }
       },
       {
@@ -71,17 +71,17 @@
       {
         "slot": "WR1",
         "player": {
-          "player_id": "12492",
-          "name": "Pat Bryant",
+          "player_id": "6786",
+          "name": "CeeDee Lamb",
           "position": "WR",
-          "team": "DEN",
+          "team": "DAL",
           "status": "Active",
           "active": true,
-          "injury_status": null,
+          "injury_status": "Questionable",
           "injury_notes": null,
-          "depth_chart_position": "SWR",
-          "depth_chart_order": 2,
-          "search_rank": 172
+          "depth_chart_position": "LWR",
+          "depth_chart_order": 1,
+          "search_rank": 10
         }
       },
       {
@@ -167,19 +167,6 @@
     ],
     "bench": [
       {
-        "player_id": "11566",
-        "name": "Jayden Daniels",
-        "position": "QB",
-        "team": "WAS",
-        "status": "Active",
-        "active": true,
-        "injury_status": null,
-        "injury_notes": null,
-        "depth_chart_position": "QB",
-        "depth_chart_order": 1,
-        "search_rank": 20
-      },
-      {
         "player_id": "11655",
         "name": "Tyrone Tracy Jr.",
         "position": "RB",
@@ -191,6 +178,19 @@
         "depth_chart_position": "RB",
         "depth_chart_order": 4,
         "search_rank": 110
+      },
+      {
+        "player_id": "12492",
+        "name": "Pat Bryant",
+        "position": "WR",
+        "team": "DEN",
+        "status": "Active",
+        "active": true,
+        "injury_status": null,
+        "injury_notes": null,
+        "depth_chart_position": "SWR",
+        "depth_chart_order": 2,
+        "search_rank": 172
       },
       {
         "player_id": "13296",
@@ -219,19 +219,6 @@
         "search_rank": 98
       },
       {
-        "player_id": "6786",
-        "name": "CeeDee Lamb",
-        "position": "WR",
-        "team": "DAL",
-        "status": "Active",
-        "active": true,
-        "injury_status": "Questionable",
-        "injury_notes": null,
-        "depth_chart_position": "LWR",
-        "depth_chart_order": 1,
-        "search_rank": 10
-      },
-      {
         "player_id": "8132",
         "name": "Tyler Allgeier",
         "position": "RB",
@@ -243,6 +230,19 @@
         "depth_chart_position": "RB",
         "depth_chart_order": 1,
         "search_rank": 89
+      },
+      {
+        "player_id": "9758",
+        "name": "C.J. Stroud",
+        "position": "QB",
+        "team": "HOU",
+        "status": "Active",
+        "active": true,
+        "injury_status": null,
+        "injury_notes": null,
+        "depth_chart_position": "QB",
+        "depth_chart_order": 1,
+        "search_rank": 102
       }
     ],
     "reserve": [
@@ -508,17 +508,17 @@
       {
         "slot": "QB",
         "player": {
-          "player_id": "9758",
-          "name": "C.J. Stroud",
+          "player_id": "11566",
+          "name": "Jayden Daniels",
           "position": "QB",
-          "team": "HOU",
+          "team": "WAS",
           "status": "Active",
           "active": true,
           "injury_status": null,
           "injury_notes": null,
           "depth_chart_position": "QB",
           "depth_chart_order": 1,
-          "search_rank": 102
+          "search_rank": 20
         }
       },
       {
@@ -556,17 +556,17 @@
       {
         "slot": "WR1",
         "player": {
-          "player_id": "12492",
-          "name": "Pat Bryant",
+          "player_id": "6786",
+          "name": "CeeDee Lamb",
           "position": "WR",
-          "team": "DEN",
+          "team": "DAL",
           "status": "Active",
           "active": true,
-          "injury_status": null,
+          "injury_status": "Questionable",
           "injury_notes": null,
-          "depth_chart_position": "SWR",
-          "depth_chart_order": 2,
-          "search_rank": 172
+          "depth_chart_position": "LWR",
+          "depth_chart_order": 1,
+          "search_rank": 10
         }
       },
       {
@@ -8450,17 +8450,17 @@
         {
           "slot": "QB",
           "player": {
-            "player_id": "9758",
-            "name": "C.J. Stroud",
+            "player_id": "11566",
+            "name": "Jayden Daniels",
             "position": "QB",
-            "team": "HOU",
+            "team": "WAS",
             "status": "Active",
             "active": true,
             "injury_status": null,
             "injury_notes": null,
             "depth_chart_position": "QB",
             "depth_chart_order": 1,
-            "search_rank": 102
+            "search_rank": 20
           },
           "points": 0.0
         },
@@ -8501,17 +8501,17 @@
         {
           "slot": "WR",
           "player": {
-            "player_id": "12492",
-            "name": "Pat Bryant",
+            "player_id": "6786",
+            "name": "CeeDee Lamb",
             "position": "WR",
-            "team": "DEN",
+            "team": "DAL",
             "status": "Active",
             "active": true,
-            "injury_status": null,
+            "injury_status": "Questionable",
             "injury_notes": null,
-            "depth_chart_position": "SWR",
-            "depth_chart_order": 2,
-            "search_rank": 172
+            "depth_chart_position": "LWR",
+            "depth_chart_order": 1,
+            "search_rank": 10
           },
           "points": 0.0
         },
@@ -8604,22 +8604,6 @@
       "bench": [
         {
           "player": {
-            "player_id": "11566",
-            "name": "Jayden Daniels",
-            "position": "QB",
-            "team": "WAS",
-            "status": "Active",
-            "active": true,
-            "injury_status": null,
-            "injury_notes": null,
-            "depth_chart_position": "QB",
-            "depth_chart_order": 1,
-            "search_rank": 20
-          },
-          "points": 0.0
-        },
-        {
-          "player": {
             "player_id": "11655",
             "name": "Tyrone Tracy Jr.",
             "position": "RB",
@@ -8631,6 +8615,22 @@
             "depth_chart_position": "RB",
             "depth_chart_order": 4,
             "search_rank": 110
+          },
+          "points": 0.0
+        },
+        {
+          "player": {
+            "player_id": "12492",
+            "name": "Pat Bryant",
+            "position": "WR",
+            "team": "DEN",
+            "status": "Active",
+            "active": true,
+            "injury_status": null,
+            "injury_notes": null,
+            "depth_chart_position": "SWR",
+            "depth_chart_order": 2,
+            "search_rank": 172
           },
           "points": 0.0
         },
@@ -8684,22 +8684,6 @@
         },
         {
           "player": {
-            "player_id": "6786",
-            "name": "CeeDee Lamb",
-            "position": "WR",
-            "team": "DAL",
-            "status": "Active",
-            "active": true,
-            "injury_status": "Questionable",
-            "injury_notes": null,
-            "depth_chart_position": "LWR",
-            "depth_chart_order": 1,
-            "search_rank": 10
-          },
-          "points": 0.0
-        },
-        {
-          "player": {
             "player_id": "8132",
             "name": "Tyler Allgeier",
             "position": "RB",
@@ -8711,6 +8695,22 @@
             "depth_chart_position": "RB",
             "depth_chart_order": 1,
             "search_rank": 89
+          },
+          "points": 0.0
+        },
+        {
+          "player": {
+            "player_id": "9758",
+            "name": "C.J. Stroud",
+            "position": "QB",
+            "team": "HOU",
+            "status": "Active",
+            "active": true,
+            "injury_status": null,
+            "injury_notes": null,
+            "depth_chart_position": "QB",
+            "depth_chart_order": 1,
+            "search_rank": 102
           },
           "points": 0.0
         }
