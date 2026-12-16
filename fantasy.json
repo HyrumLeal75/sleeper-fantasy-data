@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T17:05:54.678569+00:00",
-  "player_database_source": "sleeper_api",
+  "generated_at": "2026-12-16T23:58:45.513197+00:00",
+  "player_database_source": "cache",
   "schema_version": 4,
   "league_id": "1394662729981120512",
   "season": "2026",
@@ -4082,17 +4082,17 @@
         {
           "slot": "RB1",
           "player": {
-            "player_id": "12469",
-            "name": "Dylan Sampson",
+            "player_id": "7588",
+            "name": "Javonte Williams",
             "position": "RB",
-            "team": "CLE",
+            "team": "DAL",
             "status": "Active",
             "active": true,
-            "injury_status": null,
+            "injury_status": "Questionable",
             "injury_notes": null,
             "depth_chart_position": "RB",
             "depth_chart_order": 1,
-            "search_rank": 129
+            "search_rank": 30
           }
         },
         {
@@ -4162,17 +4162,17 @@
         {
           "slot": "FLEX",
           "player": {
-            "player_id": "11834",
-            "name": "Devaughn Vele",
-            "position": "WR",
-            "team": "NO",
+            "player_id": "12469",
+            "name": "Dylan Sampson",
+            "position": "RB",
+            "team": "CLE",
             "status": "Active",
             "active": true,
             "injury_status": null,
             "injury_notes": null,
-            "depth_chart_position": "SWR",
-            "depth_chart_order": 2,
-            "search_rank": 209
+            "depth_chart_position": "RB",
+            "depth_chart_order": 1,
+            "search_rank": 129
           }
         },
         {
@@ -4236,17 +4236,17 @@
           "search_rank": 11
         },
         {
-          "player_id": "13269",
-          "name": "Fernando Mendoza",
-          "position": "QB",
-          "team": "LV",
+          "player_id": "11834",
+          "name": "Devaughn Vele",
+          "position": "WR",
+          "team": "NO",
           "status": "Active",
           "active": true,
           "injury_status": null,
           "injury_notes": null,
-          "depth_chart_position": "QB",
-          "depth_chart_order": 1,
-          "search_rank": 108
+          "depth_chart_position": "SWR",
+          "depth_chart_order": 2,
+          "search_rank": 209
         },
         {
           "player_id": "2449",
@@ -4260,19 +4260,6 @@
           "depth_chart_position": "SWR",
           "depth_chart_order": 1,
           "search_rank": 105
-        },
-        {
-          "player_id": "7588",
-          "name": "Javonte Williams",
-          "position": "RB",
-          "team": "DAL",
-          "status": "Active",
-          "active": true,
-          "injury_status": "Questionable",
-          "injury_notes": null,
-          "depth_chart_position": "RB",
-          "depth_chart_order": 1,
-          "search_rank": 30
         },
         {
           "player_id": "9501",
@@ -4369,19 +4356,6 @@
           "depth_chart_position": null,
           "depth_chart_order": null,
           "search_rank": 660
-        },
-        {
-          "player_id": "13269",
-          "name": "Fernando Mendoza",
-          "position": "QB",
-          "team": "LV",
-          "status": "Active",
-          "active": true,
-          "injury_status": null,
-          "injury_notes": null,
-          "depth_chart_position": "QB",
-          "depth_chart_order": 1,
-          "search_rank": 108
         },
         {
           "player_id": "13298",
@@ -80173,17 +80147,17 @@
                 {
                   "slot": "RB",
                   "player": {
-                    "player_id": "12469",
-                    "name": "Dylan Sampson",
+                    "player_id": "7588",
+                    "name": "Javonte Williams",
                     "position": "RB",
-                    "team": "CLE",
+                    "team": "DAL",
                     "status": "Active",
                     "active": true,
-                    "injury_status": null,
+                    "injury_status": "Questionable",
                     "injury_notes": null,
                     "depth_chart_position": "RB",
                     "depth_chart_order": 1,
-                    "search_rank": 129
+                    "search_rank": 30
                   },
                   "points": 0.0
                 },
@@ -80258,17 +80232,17 @@
                 {
                   "slot": "FLEX",
                   "player": {
-                    "player_id": "11834",
-                    "name": "Devaughn Vele",
-                    "position": "WR",
-                    "team": "NO",
+                    "player_id": "12469",
+                    "name": "Dylan Sampson",
+                    "position": "RB",
+                    "team": "CLE",
                     "status": "Active",
                     "active": true,
                     "injury_status": null,
                     "injury_notes": null,
-                    "depth_chart_position": "SWR",
-                    "depth_chart_order": 2,
-                    "search_rank": 209
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 1,
+                    "search_rank": 129
                   },
                   "points": 0.0
                 },
@@ -80342,17 +80316,17 @@
                 },
                 {
                   "player": {
-                    "player_id": "13269",
-                    "name": "Fernando Mendoza",
-                    "position": "QB",
-                    "team": "LV",
+                    "player_id": "11834",
+                    "name": "Devaughn Vele",
+                    "position": "WR",
+                    "team": "NO",
                     "status": "Active",
                     "active": true,
                     "injury_status": null,
                     "injury_notes": null,
-                    "depth_chart_position": "QB",
-                    "depth_chart_order": 1,
-                    "search_rank": 108
+                    "depth_chart_position": "SWR",
+                    "depth_chart_order": 2,
+                    "search_rank": 209
                   },
                   "points": 0.0
                 },
@@ -80385,22 +80359,6 @@
                     "depth_chart_position": "SWR",
                     "depth_chart_order": 1,
                     "search_rank": 105
-                  },
-                  "points": 0.0
-                },
-                {
-                  "player": {
-                    "player_id": "7588",
-                    "name": "Javonte Williams",
-                    "position": "RB",
-                    "team": "DAL",
-                    "status": "Active",
-                    "active": true,
-                    "injury_status": "Questionable",
-                    "injury_notes": null,
-                    "depth_chart_position": "RB",
-                    "depth_chart_order": 1,
-                    "search_rank": 30
                   },
                   "points": 0.0
                 },
@@ -80980,7 +80938,39 @@
           ]
         }
       ],
-      "transactions": []
+      "transactions": [
+        {
+          "transaction_id": "1439050228383649792",
+          "week": 15,
+          "type": "free_agent",
+          "status": "complete",
+          "created": 1797458820008,
+          "roster_ids": [
+            9
+          ],
+          "adds": [],
+          "drops": [
+            {
+              "player": {
+                "player_id": "13269",
+                "name": "Fernando Mendoza",
+                "position": "QB",
+                "team": "LV",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "QB",
+                "depth_chart_order": 1,
+                "search_rank": 108
+              },
+              "roster_id": 9,
+              "team_name": "Jsgzz18"
+            }
+          ],
+          "waiver_bid": null
+        }
+      ]
     }
   ]
 }
