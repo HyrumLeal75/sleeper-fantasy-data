@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T23:58:45.513197+00:00",
+  "generated_at": "2026-12-17T05:43:16.113577+00:00",
   "player_database_source": "cache",
   "schema_version": 4,
   "league_id": "1394662729981120512",
@@ -494,10 +494,10 @@
         {
           "slot": "DEF",
           "player": {
-            "player_id": "JAX",
-            "name": "Jaguars",
+            "player_id": "PIT",
+            "name": "Steelers",
             "position": "DEF",
-            "team": "JAX",
+            "team": "PIT",
             "status": null,
             "active": true,
             "injury_status": null,
@@ -521,6 +521,19 @@
           "depth_chart_position": "RB",
           "depth_chart_order": 5,
           "search_rank": 45
+        },
+        {
+          "player_id": "12787",
+          "name": "Josh Williams",
+          "position": "RB",
+          "team": "TB",
+          "status": "Active",
+          "active": true,
+          "injury_status": null,
+          "injury_notes": null,
+          "depth_chart_position": "RB",
+          "depth_chart_order": 2,
+          "search_rank": 655
         },
         {
           "player_id": "1479",
@@ -573,19 +586,6 @@
           "depth_chart_position": "LWR",
           "depth_chart_order": 1,
           "search_rank": 19
-        },
-        {
-          "player_id": "PIT",
-          "name": "Steelers",
-          "position": "DEF",
-          "team": "PIT",
-          "status": null,
-          "active": true,
-          "injury_status": null,
-          "injury_notes": null,
-          "depth_chart_position": null,
-          "depth_chart_order": null,
-          "search_rank": null
         }
       ],
       "reserve": [],
@@ -642,6 +642,19 @@
           "depth_chart_position": "QB",
           "depth_chart_order": 1,
           "search_rank": 227
+        },
+        {
+          "player_id": "12787",
+          "name": "Josh Williams",
+          "position": "RB",
+          "team": "TB",
+          "status": "Active",
+          "active": true,
+          "injury_status": null,
+          "injury_notes": null,
+          "depth_chart_position": "RB",
+          "depth_chart_order": 2,
+          "search_rank": 655
         },
         {
           "player_id": "13345",
@@ -759,19 +772,6 @@
           "depth_chart_position": "LWR",
           "depth_chart_order": 2,
           "search_rank": 64
-        },
-        {
-          "player_id": "JAX",
-          "name": "Jaguars",
-          "position": "DEF",
-          "team": "JAX",
-          "status": null,
-          "active": true,
-          "injury_status": null,
-          "injury_notes": null,
-          "depth_chart_position": null,
-          "depth_chart_order": null,
-          "search_rank": null
         },
         {
           "player_id": "PIT",
@@ -1838,10 +1838,10 @@
         {
           "slot": "DEF",
           "player": {
-            "player_id": "DET",
-            "name": "Lions",
+            "player_id": "KC",
+            "name": "Chiefs",
             "position": "DEF",
-            "team": "DET",
+            "team": "KC",
             "status": null,
             "active": true,
             "injury_status": null,
@@ -1865,19 +1865,6 @@
           "depth_chart_position": "RB",
           "depth_chart_order": 2,
           "search_rank": 135
-        },
-        {
-          "player_id": "1166",
-          "name": "Kirk Cousins",
-          "position": "QB",
-          "team": "MIN",
-          "status": "Active",
-          "active": true,
-          "injury_status": null,
-          "injury_notes": null,
-          "depth_chart_position": "QB",
-          "depth_chart_order": 1,
-          "search_rank": 260
         },
         {
           "player_id": "12474",
@@ -1930,6 +1917,19 @@
           "depth_chart_position": "RWR",
           "depth_chart_order": 1,
           "search_rank": 117
+        },
+        {
+          "player_id": "DET",
+          "name": "Lions",
+          "position": "DEF",
+          "team": "DET",
+          "status": null,
+          "active": true,
+          "injury_status": null,
+          "injury_notes": null,
+          "depth_chart_position": null,
+          "depth_chart_order": null,
+          "search_rank": null
         }
       ],
       "reserve": [
@@ -1961,19 +1961,6 @@
           "depth_chart_position": "RB",
           "depth_chart_order": 2,
           "search_rank": 135
-        },
-        {
-          "player_id": "1166",
-          "name": "Kirk Cousins",
-          "position": "QB",
-          "team": "MIN",
-          "status": "Active",
-          "active": true,
-          "injury_status": null,
-          "injury_notes": null,
-          "depth_chart_position": "QB",
-          "depth_chart_order": 1,
-          "search_rank": 260
         },
         {
           "player_id": "12185",
@@ -2149,6 +2136,19 @@
           "name": "Lions",
           "position": "DEF",
           "team": "DET",
+          "status": null,
+          "active": true,
+          "injury_status": null,
+          "injury_notes": null,
+          "depth_chart_position": null,
+          "depth_chart_order": null,
+          "search_rank": null
+        },
+        {
+          "player_id": "KC",
+          "name": "Chiefs",
+          "position": "DEF",
+          "team": "KC",
           "status": null,
           "active": true,
           "injury_status": null,
@@ -4194,10 +4194,10 @@
         {
           "slot": "DEF",
           "player": {
-            "player_id": "HOU",
-            "name": "Texans",
+            "player_id": "NYJ",
+            "name": "Jets",
             "position": "DEF",
-            "team": "HOU",
+            "team": "NYJ",
             "status": null,
             "active": true,
             "injury_status": null,
@@ -4247,6 +4247,19 @@
           "depth_chart_position": "SWR",
           "depth_chart_order": 2,
           "search_rank": 209
+        },
+        {
+          "player_id": "12472",
+          "name": "Raheim Sanders",
+          "position": "RB",
+          "team": "CLE",
+          "status": "Active",
+          "active": true,
+          "injury_status": null,
+          "injury_notes": null,
+          "depth_chart_position": "RB",
+          "depth_chart_order": 2,
+          "search_rank": 690
         },
         {
           "player_id": "2449",
@@ -4343,6 +4356,19 @@
           "depth_chart_position": "RB",
           "depth_chart_order": 1,
           "search_rank": 129
+        },
+        {
+          "player_id": "12472",
+          "name": "Raheim Sanders",
+          "position": "RB",
+          "team": "CLE",
+          "status": "Active",
+          "active": true,
+          "injury_status": null,
+          "injury_notes": null,
+          "depth_chart_position": "RB",
+          "depth_chart_order": 2,
+          "search_rank": 690
         },
         {
           "player_id": "1264",
@@ -4475,10 +4501,10 @@
           "search_rank": 484
         },
         {
-          "player_id": "HOU",
-          "name": "Texans",
+          "player_id": "NYJ",
+          "name": "Jets",
           "position": "DEF",
-          "team": "HOU",
+          "team": "NYJ",
           "status": null,
           "active": true,
           "injury_status": null,
@@ -79991,10 +80017,10 @@
                 {
                   "slot": "DEF",
                   "player": {
-                    "player_id": "DET",
-                    "name": "Lions",
+                    "player_id": "KC",
+                    "name": "Chiefs",
                     "position": "DEF",
-                    "team": "DET",
+                    "team": "KC",
                     "status": null,
                     "active": true,
                     "injury_status": null,
@@ -80020,22 +80046,6 @@
                     "depth_chart_position": "RB",
                     "depth_chart_order": 2,
                     "search_rank": 135
-                  },
-                  "points": 0.0
-                },
-                {
-                  "player": {
-                    "player_id": "1166",
-                    "name": "Kirk Cousins",
-                    "position": "QB",
-                    "team": "MIN",
-                    "status": "Active",
-                    "active": true,
-                    "injury_status": null,
-                    "injury_notes": null,
-                    "depth_chart_position": "QB",
-                    "depth_chart_order": 1,
-                    "search_rank": 260
                   },
                   "points": 0.0
                 },
@@ -80116,6 +80126,22 @@
                     "depth_chart_position": "RWR",
                     "depth_chart_order": 1,
                     "search_rank": 117
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "DET",
+                    "name": "Lions",
+                    "position": "DEF",
+                    "team": "DET",
+                    "status": null,
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": null,
+                    "depth_chart_order": null,
+                    "search_rank": null
                   },
                   "points": 0.0
                 }
@@ -80266,10 +80292,10 @@
                 {
                   "slot": "DEF",
                   "player": {
-                    "player_id": "HOU",
-                    "name": "Texans",
+                    "player_id": "NYJ",
+                    "name": "Jets",
                     "position": "DEF",
-                    "team": "HOU",
+                    "team": "NYJ",
                     "status": null,
                     "active": true,
                     "injury_status": null,
@@ -80327,6 +80353,22 @@
                     "depth_chart_position": "SWR",
                     "depth_chart_order": 2,
                     "search_rank": 209
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "12472",
+                    "name": "Raheim Sanders",
+                    "position": "RB",
+                    "team": "CLE",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 2,
+                    "search_rank": 690
                   },
                   "points": 0.0
                 },
@@ -80939,6 +80981,184 @@
         }
       ],
       "transactions": [
+        {
+          "transaction_id": "1439144825998819328",
+          "week": 15,
+          "type": "free_agent",
+          "status": "complete",
+          "created": 1797481373838,
+          "roster_ids": [
+            9
+          ],
+          "adds": [
+            {
+              "player": {
+                "player_id": "NYJ",
+                "name": "Jets",
+                "position": "DEF",
+                "team": "NYJ",
+                "status": null,
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": null,
+                "depth_chart_order": null,
+                "search_rank": null
+              },
+              "roster_id": 9,
+              "team_name": "Jsgzz18"
+            }
+          ],
+          "drops": [
+            {
+              "player": {
+                "player_id": "HOU",
+                "name": "Texans",
+                "position": "DEF",
+                "team": "HOU",
+                "status": null,
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": null,
+                "depth_chart_order": null,
+                "search_rank": null
+              },
+              "roster_id": 9,
+              "team_name": "Jsgzz18"
+            }
+          ],
+          "waiver_bid": null
+        },
+        {
+          "transaction_id": "1439144437291696128",
+          "week": 15,
+          "type": "free_agent",
+          "status": "complete",
+          "created": 1797481281162,
+          "roster_ids": [
+            9
+          ],
+          "adds": [
+            {
+              "player": {
+                "player_id": "12472",
+                "name": "Raheim Sanders",
+                "position": "RB",
+                "team": "CLE",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "RB",
+                "depth_chart_order": 2,
+                "search_rank": 690
+              },
+              "roster_id": 9,
+              "team_name": "Jsgzz18"
+            }
+          ],
+          "drops": [],
+          "waiver_bid": null
+        },
+        {
+          "transaction_id": "1439140738041409536",
+          "week": 15,
+          "type": "free_agent",
+          "status": "complete",
+          "created": 1797480399193,
+          "roster_ids": [
+            4
+          ],
+          "adds": [
+            {
+              "player": {
+                "player_id": "KC",
+                "name": "Chiefs",
+                "position": "DEF",
+                "team": "KC",
+                "status": null,
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": null,
+                "depth_chart_order": null,
+                "search_rank": null
+              },
+              "roster_id": 4,
+              "team_name": "ManuBro"
+            }
+          ],
+          "drops": [
+            {
+              "player": {
+                "player_id": "1166",
+                "name": "Kirk Cousins",
+                "position": "QB",
+                "team": "MIN",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "QB",
+                "depth_chart_order": 1,
+                "search_rank": 260
+              },
+              "roster_id": 4,
+              "team_name": "ManuBro"
+            }
+          ],
+          "waiver_bid": null
+        },
+        {
+          "transaction_id": "1439094791508885504",
+          "week": 15,
+          "type": "free_agent",
+          "status": "complete",
+          "created": 1797469444685,
+          "roster_ids": [
+            1
+          ],
+          "adds": [
+            {
+              "player": {
+                "player_id": "12787",
+                "name": "Josh Williams",
+                "position": "RB",
+                "team": "TB",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "RB",
+                "depth_chart_order": 2,
+                "search_rank": 655
+              },
+              "roster_id": 1,
+              "team_name": "El Guajolote Macias"
+            }
+          ],
+          "drops": [
+            {
+              "player": {
+                "player_id": "JAX",
+                "name": "Jaguars",
+                "position": "DEF",
+                "team": "JAX",
+                "status": null,
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": null,
+                "depth_chart_order": null,
+                "search_rank": null
+              },
+              "roster_id": 1,
+              "team_name": "El Guajolote Macias"
+            }
+          ],
+          "waiver_bid": null
+        },
         {
           "transaction_id": "1439050228383649792",
           "week": 15,
