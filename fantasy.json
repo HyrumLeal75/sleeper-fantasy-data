@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T05:43:16.113577+00:00",
+  "generated_at": "2026-12-17T12:54:01.717906+00:00",
   "player_database_source": "cache",
   "schema_version": 4,
   "league_id": "1394662729981120512",
@@ -1308,17 +1308,17 @@
         {
           "slot": "WR2",
           "player": {
-            "player_id": "8148",
-            "name": "Jameson Williams",
+            "player_id": "11632",
+            "name": "Malik Nabers",
             "position": "WR",
-            "team": "DET",
+            "team": "NYG",
             "status": "Active",
             "active": true,
             "injury_status": null,
             "injury_notes": null,
-            "depth_chart_position": "RWR",
-            "depth_chart_order": 2,
-            "search_rank": 53
+            "depth_chart_position": "LWR",
+            "depth_chart_order": 1,
+            "search_rank": 27
           }
         },
         {
@@ -1401,17 +1401,17 @@
           "search_rank": 679
         },
         {
-          "player_id": "11632",
-          "name": "Malik Nabers",
+          "player_id": "8148",
+          "name": "Jameson Williams",
           "position": "WR",
-          "team": "NYG",
+          "team": "DET",
           "status": "Active",
           "active": true,
           "injury_status": null,
           "injury_notes": null,
-          "depth_chart_position": "LWR",
-          "depth_chart_order": 1,
-          "search_rank": 27
+          "depth_chart_position": "RWR",
+          "depth_chart_order": 2,
+          "search_rank": 53
         },
         {
           "player_id": "8205",
@@ -79378,17 +79378,17 @@
                 {
                   "slot": "WR",
                   "player": {
-                    "player_id": "8148",
-                    "name": "Jameson Williams",
+                    "player_id": "11632",
+                    "name": "Malik Nabers",
                     "position": "WR",
-                    "team": "DET",
+                    "team": "NYG",
                     "status": "Active",
                     "active": true,
                     "injury_status": null,
                     "injury_notes": null,
-                    "depth_chart_position": "RWR",
-                    "depth_chart_order": 2,
-                    "search_rank": 53
+                    "depth_chart_position": "LWR",
+                    "depth_chart_order": 1,
+                    "search_rank": 27
                   },
                   "points": 0.0
                 },
@@ -79480,22 +79480,6 @@
                 },
                 {
                   "player": {
-                    "player_id": "11632",
-                    "name": "Malik Nabers",
-                    "position": "WR",
-                    "team": "NYG",
-                    "status": "Active",
-                    "active": true,
-                    "injury_status": null,
-                    "injury_notes": null,
-                    "depth_chart_position": "LWR",
-                    "depth_chart_order": 1,
-                    "search_rank": 27
-                  },
-                  "points": 0.0
-                },
-                {
-                  "player": {
                     "player_id": "13417",
                     "name": "De'Zhaun Stribling",
                     "position": "WR",
@@ -79507,6 +79491,22 @@
                     "depth_chart_position": "SWR",
                     "depth_chart_order": 11,
                     "search_rank": 112
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "8148",
+                    "name": "Jameson Williams",
+                    "position": "WR",
+                    "team": "DET",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RWR",
+                    "depth_chart_order": 2,
+                    "search_rank": 53
                   },
                   "points": 0.0
                 },
