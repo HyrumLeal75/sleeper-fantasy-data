@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T21:59:25.431530+00:00",
-  "player_database_source": "sleeper_api",
+  "generated_at": "2026-12-18T05:11:20.547806+00:00",
+  "player_database_source": "cache",
   "schema_version": 4,
   "league_id": "1394662729981120512",
   "season": "2026",
@@ -901,17 +901,17 @@
         {
           "slot": "FLEX",
           "player": {
-            "player_id": "4199",
-            "name": "Aaron Jones Sr.",
-            "position": "RB",
-            "team": "MIN",
+            "player_id": "5872",
+            "name": "Deebo Samuel Sr.",
+            "position": "WR",
+            "team": "SF",
             "status": "Active",
             "active": true,
-            "injury_status": null,
+            "injury_status": "Questionable",
             "injury_notes": null,
-            "depth_chart_position": "RB",
+            "depth_chart_position": "SWR",
             "depth_chart_order": 2,
-            "search_rank": 85
+            "search_rank": 130
           }
         },
         {
@@ -962,17 +962,17 @@
           "search_rank": 527
         },
         {
-          "player_id": "5872",
-          "name": "Deebo Samuel Sr.",
-          "position": "WR",
-          "team": "SF",
+          "player_id": "4199",
+          "name": "Aaron Jones Sr.",
+          "position": "RB",
+          "team": "MIN",
           "status": "Active",
           "active": true,
-          "injury_status": "Questionable",
+          "injury_status": null,
           "injury_notes": null,
-          "depth_chart_position": "SWR",
+          "depth_chart_position": "RB",
           "depth_chart_order": 2,
-          "search_rank": 130
+          "search_rank": 85
         },
         {
           "player_id": "7543",
@@ -78227,8 +78227,8 @@
       "week": 15,
       "my_result": {
         "week": 15,
-        "result": "T",
-        "points": 0.0,
+        "result": "L",
+        "points": 8.6,
         "lineup": [
           {
             "slot": "QB",
@@ -78262,7 +78262,7 @@
               "depth_chart_order": 1,
               "search_rank": 12
             },
-            "points": 0.0
+            "points": 8.6
           },
           {
             "slot": "RB",
@@ -78502,7 +78502,7 @@
           "roster_id": 2,
           "team_name": "Horsepower",
           "username": "MD1AZ",
-          "points": 0.0,
+          "points": 9.5,
           "lineup": [
             {
               "slot": "QB",
@@ -78609,19 +78609,19 @@
             {
               "slot": "FLEX",
               "player": {
-                "player_id": "4199",
-                "name": "Aaron Jones Sr.",
-                "position": "RB",
-                "team": "MIN",
+                "player_id": "5872",
+                "name": "Deebo Samuel Sr.",
+                "position": "WR",
+                "team": "SF",
                 "status": "Active",
                 "active": true,
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "injury_notes": null,
-                "depth_chart_position": "RB",
+                "depth_chart_position": "SWR",
                 "depth_chart_order": 2,
-                "search_rank": 85
+                "search_rank": 130
               },
-              "points": 0.0
+              "points": 9.5
             },
             {
               "slot": "K",
@@ -78677,17 +78677,17 @@
             },
             {
               "player": {
-                "player_id": "5872",
-                "name": "Deebo Samuel Sr.",
-                "position": "WR",
-                "team": "SF",
+                "player_id": "4199",
+                "name": "Aaron Jones Sr.",
+                "position": "RB",
+                "team": "MIN",
                 "status": "Active",
                 "active": true,
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "injury_notes": null,
-                "depth_chart_position": "SWR",
+                "depth_chart_position": "RB",
                 "depth_chart_order": 2,
-                "search_rank": 130
+                "search_rank": 85
               },
               "points": 0.0
             },
@@ -78766,7 +78766,7 @@
               "roster_id": 2,
               "team_name": "Horsepower",
               "username": "MD1AZ",
-              "points": 0.0,
+              "points": 9.5,
               "lineup": [
                 {
                   "slot": "QB",
@@ -78873,19 +78873,19 @@
                 {
                   "slot": "FLEX",
                   "player": {
-                    "player_id": "4199",
-                    "name": "Aaron Jones Sr.",
-                    "position": "RB",
-                    "team": "MIN",
+                    "player_id": "5872",
+                    "name": "Deebo Samuel Sr.",
+                    "position": "WR",
+                    "team": "SF",
                     "status": "Active",
                     "active": true,
-                    "injury_status": null,
+                    "injury_status": "Questionable",
                     "injury_notes": null,
-                    "depth_chart_position": "RB",
+                    "depth_chart_position": "SWR",
                     "depth_chart_order": 2,
-                    "search_rank": 85
+                    "search_rank": 130
                   },
-                  "points": 0.0
+                  "points": 9.5
                 },
                 {
                   "slot": "K",
@@ -78941,17 +78941,17 @@
                 },
                 {
                   "player": {
-                    "player_id": "5872",
-                    "name": "Deebo Samuel Sr.",
-                    "position": "WR",
-                    "team": "SF",
+                    "player_id": "4199",
+                    "name": "Aaron Jones Sr.",
+                    "position": "RB",
+                    "team": "MIN",
                     "status": "Active",
                     "active": true,
-                    "injury_status": "Questionable",
+                    "injury_status": null,
                     "injury_notes": null,
-                    "depth_chart_position": "SWR",
+                    "depth_chart_position": "RB",
                     "depth_chart_order": 2,
-                    "search_rank": 130
+                    "search_rank": 85
                   },
                   "points": 0.0
                 },
@@ -79025,7 +79025,7 @@
               "roster_id": 10,
               "team_name": "FearNando Mendoza",
               "username": "Hyrum75",
-              "points": 0.0,
+              "points": 8.6,
               "lineup": [
                 {
                   "slot": "QB",
@@ -79059,7 +79059,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 12
                   },
-                  "points": 0.0
+                  "points": 8.6
                 },
                 {
                   "slot": "RB",
@@ -79305,7 +79305,7 @@
               "roster_id": 3,
               "team_name": "Acaríciame El Lombardi",
               "username": "FCD123",
-              "points": 0.0,
+              "points": 13.8,
               "lineup": [
                 {
                   "slot": "QB",
@@ -79407,7 +79407,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 80
                   },
-                  "points": 0.0
+                  "points": 13.8
                 },
                 {
                   "slot": "FLEX",
@@ -79580,7 +79580,7 @@
               "roster_id": 8,
               "team_name": "This Is Our Year",
               "username": "juandelagarza",
-              "points": 0.0,
+              "points": 10.0,
               "lineup": [
                 {
                   "slot": "QB",
@@ -79733,7 +79733,7 @@
                     "depth_chart_order": null,
                     "search_rank": null
                   },
-                  "points": 0.0
+                  "points": 10.0
                 }
               ],
               "bench": [
@@ -80151,7 +80151,7 @@
               "roster_id": 9,
               "team_name": "Jsgzz18",
               "username": "Jsgzz18",
-              "points": 0.0,
+              "points": 42.58,
               "lineup": [
                 {
                   "slot": "QB",
@@ -80168,7 +80168,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 56
                   },
-                  "points": 0.0
+                  "points": 42.58
                 },
                 {
                   "slot": "RB",
@@ -80706,7 +80706,7 @@
               "roster_id": 7,
               "team_name": "Don Bitij",
               "username": "JorgeFdz",
-              "points": 0.0,
+              "points": 51.8,
               "lineup": [
                 {
                   "slot": "QB",
@@ -80740,7 +80740,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 4
                   },
-                  "points": 0.0
+                  "points": 34.2
                 },
                 {
                   "slot": "RB",
@@ -80774,7 +80774,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 60
                   },
-                  "points": 0.0
+                  "points": 17.6
                 },
                 {
                   "slot": "WR",

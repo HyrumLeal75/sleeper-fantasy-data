@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T21:59:25.431530+00:00",
-  "player_database_source": "sleeper_api",
+  "generated_at": "2026-12-18T05:11:20.547806+00:00",
+  "player_database_source": "cache",
   "schema_version": 4,
   "league_id": "1394662729981120512",
   "season": "2026",
@@ -503,7 +503,7 @@
   "current_matchup": {
     "week": 15,
     "matchup_id": 1,
-    "my_points": 0.0,
+    "my_points": 8.6,
     "my_lineup": [
       {
         "slot": "QB",
@@ -654,7 +654,7 @@
       "roster_id": 2,
       "team_name": "Horsepower",
       "username": "MD1AZ",
-      "points": 0.0,
+      "points": 9.5,
       "lineup": [
         {
           "slot": "QB",
@@ -755,17 +755,17 @@
         {
           "slot": "FLEX",
           "player": {
-            "player_id": "4199",
-            "name": "Aaron Jones Sr.",
-            "position": "RB",
-            "team": "MIN",
+            "player_id": "5872",
+            "name": "Deebo Samuel Sr.",
+            "position": "WR",
+            "team": "SF",
             "status": "Active",
             "active": true,
-            "injury_status": null,
+            "injury_status": "Questionable",
             "injury_notes": null,
-            "depth_chart_position": "RB",
+            "depth_chart_position": "SWR",
             "depth_chart_order": 2,
-            "search_rank": 85
+            "search_rank": 130
           }
         },
         {
@@ -8444,8 +8444,8 @@
     },
     {
       "week": 15,
-      "result": "T",
-      "points": 0.0,
+      "result": "L",
+      "points": 8.6,
       "lineup": [
         {
           "slot": "QB",
@@ -8479,7 +8479,7 @@
             "depth_chart_order": 1,
             "search_rank": 12
           },
-          "points": 0.0
+          "points": 8.6
         },
         {
           "slot": "RB",
@@ -8719,7 +8719,7 @@
         "roster_id": 2,
         "team_name": "Horsepower",
         "username": "MD1AZ",
-        "points": 0.0,
+        "points": 9.5,
         "lineup": [
           {
             "slot": "QB",
@@ -8826,19 +8826,19 @@
           {
             "slot": "FLEX",
             "player": {
-              "player_id": "4199",
-              "name": "Aaron Jones Sr.",
-              "position": "RB",
-              "team": "MIN",
+              "player_id": "5872",
+              "name": "Deebo Samuel Sr.",
+              "position": "WR",
+              "team": "SF",
               "status": "Active",
               "active": true,
-              "injury_status": null,
+              "injury_status": "Questionable",
               "injury_notes": null,
-              "depth_chart_position": "RB",
+              "depth_chart_position": "SWR",
               "depth_chart_order": 2,
-              "search_rank": 85
+              "search_rank": 130
             },
-            "points": 0.0
+            "points": 9.5
           },
           {
             "slot": "K",
@@ -8894,17 +8894,17 @@
           },
           {
             "player": {
-              "player_id": "5872",
-              "name": "Deebo Samuel Sr.",
-              "position": "WR",
-              "team": "SF",
+              "player_id": "4199",
+              "name": "Aaron Jones Sr.",
+              "position": "RB",
+              "team": "MIN",
               "status": "Active",
               "active": true,
-              "injury_status": "Questionable",
+              "injury_status": null,
               "injury_notes": null,
-              "depth_chart_position": "SWR",
+              "depth_chart_position": "RB",
               "depth_chart_order": 2,
-              "search_rank": 130
+              "search_rank": 85
             },
             "points": 0.0
           },
