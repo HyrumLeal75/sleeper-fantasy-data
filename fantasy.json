@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T04:51:31.999597+00:00",
-  "player_database_source": "cache",
+  "generated_at": "2026-12-20T12:01:50.798753+00:00",
+  "player_database_source": "sleeper_api",
   "schema_version": 4,
   "league_id": "1394662729981120512",
   "season": "2026",
@@ -1282,7 +1282,7 @@
             "team": "SEA",
             "status": "Active",
             "active": true,
-            "injury_status": "Questionable",
+            "injury_status": "Out",
             "injury_notes": null,
             "depth_chart_position": "RB",
             "depth_chart_order": 1,
@@ -1672,7 +1672,7 @@
           "team": "SEA",
           "status": "Active",
           "active": true,
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "injury_notes": null,
           "depth_chart_position": "RB",
           "depth_chart_order": 1,
@@ -1943,7 +1943,7 @@
           "injury_status": "Out",
           "injury_notes": null,
           "depth_chart_position": "TE",
-          "depth_chart_order": 6,
+          "depth_chart_order": 7,
           "search_rank": 37
         }
       ],
@@ -2024,7 +2024,7 @@
           "injury_status": "Out",
           "injury_notes": null,
           "depth_chart_position": "TE",
-          "depth_chart_order": 6,
+          "depth_chart_order": 7,
           "search_rank": 37
         },
         {
@@ -2683,7 +2683,7 @@
             "injury_status": "IR",
             "injury_notes": null,
             "depth_chart_position": "RB",
-            "depth_chart_order": 3,
+            "depth_chart_order": 4,
             "search_rank": 42
           }
         },
@@ -3021,7 +3021,7 @@
           "injury_status": "IR",
           "injury_notes": null,
           "depth_chart_position": "RB",
-          "depth_chart_order": 3,
+          "depth_chart_order": 4,
           "search_rank": 42
         },
         {
@@ -3612,8 +3612,8 @@
             "team": "PHI",
             "status": "Active",
             "active": true,
-            "injury_status": null,
-            "injury_notes": null,
+            "injury_status": "Out",
+            "injury_notes": "Stinger",
             "depth_chart_position": "RB",
             "depth_chart_order": 1,
             "search_rank": 10
@@ -3628,7 +3628,7 @@
             "team": "PHI",
             "status": "Active",
             "active": true,
-            "injury_status": null,
+            "injury_status": "Questionable",
             "injury_notes": null,
             "depth_chart_position": "LWR",
             "depth_chart_order": 1,
@@ -3911,8 +3911,8 @@
           "team": "PHI",
           "status": "Active",
           "active": true,
-          "injury_status": null,
-          "injury_notes": null,
+          "injury_status": "Out",
+          "injury_notes": "Stinger",
           "depth_chart_position": "RB",
           "depth_chart_order": 1,
           "search_rank": 10
@@ -3976,7 +3976,7 @@
           "team": "PHI",
           "status": "Active",
           "active": true,
-          "injury_status": null,
+          "injury_status": "Questionable",
           "injury_notes": null,
           "depth_chart_position": "LWR",
           "depth_chart_order": 1,
@@ -4104,7 +4104,7 @@
             "team": "NE",
             "status": "Active",
             "active": true,
-            "injury_status": "Questionable",
+            "injury_status": null,
             "injury_notes": null,
             "depth_chart_position": "RB",
             "depth_chart_order": 1,
@@ -4468,7 +4468,7 @@
           "team": "NE",
           "status": "Active",
           "active": true,
-          "injury_status": "Questionable",
+          "injury_status": null,
           "injury_notes": null,
           "depth_chart_position": "RB",
           "depth_chart_order": 1,
@@ -5142,19 +5142,6 @@
       ],
       "bench": [
         {
-          "player_id": "10219",
-          "name": "Chris Rodriguez Jr.",
-          "position": "RB",
-          "team": "JAX",
-          "status": "Active",
-          "active": true,
-          "injury_status": null,
-          "injury_notes": null,
-          "depth_chart_position": "RB",
-          "depth_chart_order": 3,
-          "search_rank": 125
-        },
-        {
           "player_id": "11783",
           "name": "Ryan Flournoy",
           "position": "WR",
@@ -5218,6 +5205,19 @@
           "depth_chart_position": "TE",
           "depth_chart_order": 1,
           "search_rank": 230
+        },
+        {
+          "player_id": "7694",
+          "name": "Tommy Tremble",
+          "position": "TE",
+          "team": "CAR",
+          "status": "Active",
+          "active": true,
+          "injury_status": null,
+          "injury_notes": null,
+          "depth_chart_position": "TE",
+          "depth_chart_order": 1,
+          "search_rank": 597
         }
       ],
       "reserve": [
@@ -5231,7 +5231,7 @@
           "injury_status": "IR",
           "injury_notes": "Surgery",
           "depth_chart_position": null,
-          "depth_chart_order": 5,
+          "depth_chart_order": 6,
           "search_rank": 55
         },
         {
@@ -5250,19 +5250,6 @@
       ],
       "taxi": [],
       "all_players": [
-        {
-          "player_id": "10219",
-          "name": "Chris Rodriguez Jr.",
-          "position": "RB",
-          "team": "JAX",
-          "status": "Active",
-          "active": true,
-          "injury_status": null,
-          "injury_notes": null,
-          "depth_chart_position": "RB",
-          "depth_chart_order": 3,
-          "search_rank": 125
-        },
         {
           "player_id": "11783",
           "name": "Ryan Flournoy",
@@ -5377,7 +5364,7 @@
           "injury_status": "IR",
           "injury_notes": "Surgery",
           "depth_chart_position": null,
-          "depth_chart_order": 5,
+          "depth_chart_order": 6,
           "search_rank": 55
         },
         {
@@ -5418,6 +5405,19 @@
           "depth_chart_position": "TE",
           "depth_chart_order": 1,
           "search_rank": 230
+        },
+        {
+          "player_id": "7694",
+          "name": "Tommy Tremble",
+          "position": "TE",
+          "team": "CAR",
+          "status": "Active",
+          "active": true,
+          "injury_status": null,
+          "injury_notes": null,
+          "depth_chart_position": "TE",
+          "depth_chart_order": 1,
+          "search_rank": 597
         },
         {
           "player_id": "8142",
@@ -6162,12 +6162,12 @@
               "name": "Brian Robinson Jr.",
               "position": "RB",
               "team": "ATL",
-              "status": "Inactive",
+              "status": "Active",
               "active": true,
-              "injury_status": "IR",
+              "injury_status": null,
               "injury_notes": null,
               "depth_chart_position": "RB",
-              "depth_chart_order": 5,
+              "depth_chart_order": 2,
               "search_rank": 80
             },
             "points": 3.1
@@ -6799,7 +6799,7 @@
                     "injury_status": "Out",
                     "injury_notes": null,
                     "depth_chart_position": "TE",
-                    "depth_chart_order": 6,
+                    "depth_chart_order": 7,
                     "search_rank": 37
                   },
                   "points": 0.0
@@ -7466,12 +7466,12 @@
                     "name": "Brian Robinson Jr.",
                     "position": "RB",
                     "team": "ATL",
-                    "status": "Inactive",
+                    "status": "Active",
                     "active": true,
-                    "injury_status": "IR",
+                    "injury_status": null,
                     "injury_notes": null,
                     "depth_chart_position": "RB",
-                    "depth_chart_order": 5,
+                    "depth_chart_order": 2,
                     "search_rank": 80
                   },
                   "points": 3.1
@@ -8398,7 +8398,7 @@
                     "team": "NE",
                     "status": "Active",
                     "active": true,
-                    "injury_status": "Questionable",
+                    "injury_status": null,
                     "injury_notes": null,
                     "depth_chart_position": "RB",
                     "depth_chart_order": 1,
@@ -8597,7 +8597,7 @@
                     "injury_status": "IR",
                     "injury_notes": null,
                     "depth_chart_position": "RB",
-                    "depth_chart_order": 3,
+                    "depth_chart_order": 4,
                     "search_rank": 42
                   },
                   "points": 28.9
@@ -8906,7 +8906,7 @@
                     "injury_status": "IR",
                     "injury_notes": "Surgery",
                     "depth_chart_position": null,
-                    "depth_chart_order": 5,
+                    "depth_chart_order": 6,
                     "search_rank": 55
                   },
                   "points": 3.4
@@ -8957,7 +8957,7 @@
                     "injury_status": "Questionable",
                     "injury_notes": null,
                     "depth_chart_position": "K",
-                    "depth_chart_order": 1,
+                    "depth_chart_order": 2,
                     "search_rank": 151
                   },
                   "points": 8.0
@@ -9392,8 +9392,8 @@
                     "team": "PHI",
                     "status": "Active",
                     "active": true,
-                    "injury_status": null,
-                    "injury_notes": null,
+                    "injury_status": "Out",
+                    "injury_notes": "Stinger",
                     "depth_chart_position": "RB",
                     "depth_chart_order": 1,
                     "search_rank": 10
@@ -9409,7 +9409,7 @@
                     "team": "PHI",
                     "status": "Active",
                     "active": true,
-                    "injury_status": null,
+                    "injury_status": "Questionable",
                     "injury_notes": null,
                     "depth_chart_position": "LWR",
                     "depth_chart_order": 1,
@@ -10454,9 +10454,9 @@
                 "name": "Tyler Loop",
                 "position": "K",
                 "team": "BAL",
-                "status": "Inactive",
+                "status": "Active",
                 "active": true,
-                "injury_status": "IR",
+                "injury_status": "Questionable",
                 "injury_notes": null,
                 "depth_chart_position": "K",
                 "depth_chart_order": 1,
@@ -10484,9 +10484,9 @@
                 "name": "Tyler Loop",
                 "position": "K",
                 "team": "BAL",
-                "status": "Inactive",
+                "status": "Active",
                 "active": true,
-                "injury_status": "IR",
+                "injury_status": "Questionable",
                 "injury_notes": null,
                 "depth_chart_position": "K",
                 "depth_chart_order": 1,
@@ -10554,7 +10554,7 @@
                 "team": "SEA",
                 "status": "Active",
                 "active": true,
-                "injury_status": "Questionable",
+                "injury_status": "Out",
                 "injury_notes": null,
                 "depth_chart_position": "RB",
                 "depth_chart_order": 1,
@@ -10816,12 +10816,12 @@
               "name": "Brian Robinson Jr.",
               "position": "RB",
               "team": "ATL",
-              "status": "Inactive",
+              "status": "Active",
               "active": true,
-              "injury_status": "IR",
+              "injury_status": null,
               "injury_notes": null,
               "depth_chart_position": "RB",
-              "depth_chart_order": 5,
+              "depth_chart_order": 2,
               "search_rank": 80
             },
             "points": 8.7
@@ -12477,8 +12477,8 @@
                     "team": "PHI",
                     "status": "Active",
                     "active": true,
-                    "injury_status": null,
-                    "injury_notes": null,
+                    "injury_status": "Out",
+                    "injury_notes": "Stinger",
                     "depth_chart_position": "RB",
                     "depth_chart_order": 1,
                     "search_rank": 10
@@ -12494,7 +12494,7 @@
                     "team": "PHI",
                     "status": "Active",
                     "active": true,
-                    "injury_status": null,
+                    "injury_status": "Questionable",
                     "injury_notes": null,
                     "depth_chart_position": "LWR",
                     "depth_chart_order": 1,
@@ -12795,7 +12795,7 @@
                     "injury_status": "Out",
                     "injury_notes": null,
                     "depth_chart_position": "TE",
-                    "depth_chart_order": 6,
+                    "depth_chart_order": 7,
                     "search_rank": 37
                   },
                   "points": 1.3
@@ -13035,7 +13035,7 @@
                     "injury_status": "IR",
                     "injury_notes": null,
                     "depth_chart_position": "RB",
-                    "depth_chart_order": 3,
+                    "depth_chart_order": 4,
                     "search_rank": 42
                   },
                   "points": 4.4
@@ -13769,12 +13769,12 @@
                     "name": "Brian Robinson Jr.",
                     "position": "RB",
                     "team": "ATL",
-                    "status": "Inactive",
+                    "status": "Active",
                     "active": true,
-                    "injury_status": "IR",
+                    "injury_status": null,
                     "injury_notes": null,
                     "depth_chart_position": "RB",
-                    "depth_chart_order": 5,
+                    "depth_chart_order": 2,
                     "search_rank": 80
                   },
                   "points": 8.7
@@ -13903,7 +13903,7 @@
                     "team": "NE",
                     "status": "Active",
                     "active": true,
-                    "injury_status": "Questionable",
+                    "injury_status": null,
                     "injury_notes": null,
                     "depth_chart_position": "RB",
                     "depth_chart_order": 1,
@@ -13918,9 +13918,9 @@
                     "name": "Tyler Loop",
                     "position": "K",
                     "team": "BAL",
-                    "status": "Inactive",
+                    "status": "Active",
                     "active": true,
-                    "injury_status": "IR",
+                    "injury_status": "Questionable",
                     "injury_notes": null,
                     "depth_chart_position": "K",
                     "depth_chart_order": 1,
@@ -14131,7 +14131,7 @@
                     "injury_status": "IR",
                     "injury_notes": "Surgery",
                     "depth_chart_position": null,
-                    "depth_chart_order": 5,
+                    "depth_chart_order": 6,
                     "search_rank": 55
                   },
                   "points": 7.0
@@ -14182,7 +14182,7 @@
                     "injury_status": "Questionable",
                     "injury_notes": null,
                     "depth_chart_position": "K",
-                    "depth_chart_order": 1,
+                    "depth_chart_order": 2,
                     "search_rank": 151
                   },
                   "points": 4.0
@@ -15937,9 +15937,9 @@
                 "name": "Tyler Loop",
                 "position": "K",
                 "team": "BAL",
-                "status": "Inactive",
+                "status": "Active",
                 "active": true,
-                "injury_status": "IR",
+                "injury_status": "Questionable",
                 "injury_notes": null,
                 "depth_chart_position": "K",
                 "depth_chart_order": 1,
@@ -16349,12 +16349,12 @@
               "name": "Brian Robinson Jr.",
               "position": "RB",
               "team": "ATL",
-              "status": "Inactive",
+              "status": "Active",
               "active": true,
-              "injury_status": "IR",
+              "injury_status": null,
               "injury_notes": null,
               "depth_chart_position": "RB",
-              "depth_chart_order": 5,
+              "depth_chart_order": 2,
               "search_rank": 80
             },
             "points": 11.0
@@ -16446,7 +16446,7 @@
                 "injury_status": "IR",
                 "injury_notes": "Surgery",
                 "depth_chart_position": null,
-                "depth_chart_order": 5,
+                "depth_chart_order": 6,
                 "search_rank": 55
               },
               "points": 19.7
@@ -16497,7 +16497,7 @@
                 "injury_status": "Questionable",
                 "injury_notes": null,
                 "depth_chart_position": "K",
-                "depth_chart_order": 1,
+                "depth_chart_order": 2,
                 "search_rank": 151
               },
               "points": 13.0
@@ -17551,8 +17551,8 @@
                     "team": "PHI",
                     "status": "Active",
                     "active": true,
-                    "injury_status": null,
-                    "injury_notes": null,
+                    "injury_status": "Out",
+                    "injury_notes": "Stinger",
                     "depth_chart_position": "RB",
                     "depth_chart_order": 1,
                     "search_rank": 10
@@ -17568,7 +17568,7 @@
                     "team": "PHI",
                     "status": "Active",
                     "active": true,
-                    "injury_status": null,
+                    "injury_status": "Questionable",
                     "injury_notes": null,
                     "depth_chart_position": "LWR",
                     "depth_chart_order": 1,
@@ -17986,7 +17986,7 @@
                     "injury_status": "Out",
                     "injury_notes": null,
                     "depth_chart_position": "TE",
-                    "depth_chart_order": 6,
+                    "depth_chart_order": 7,
                     "search_rank": 37
                   },
                   "points": 7.1
@@ -18784,7 +18784,7 @@
                     "injury_status": "IR",
                     "injury_notes": null,
                     "depth_chart_position": "RWR",
-                    "depth_chart_order": 8,
+                    "depth_chart_order": 7,
                     "search_rank": 624
                   },
                   "points": 0.0
@@ -18879,7 +18879,7 @@
                     "injury_status": "IR",
                     "injury_notes": null,
                     "depth_chart_position": "RB",
-                    "depth_chart_order": 3,
+                    "depth_chart_order": 4,
                     "search_rank": 42
                   },
                   "points": 6.8
@@ -19267,9 +19267,9 @@
                     "name": "Tyler Loop",
                     "position": "K",
                     "team": "BAL",
-                    "status": "Inactive",
+                    "status": "Active",
                     "active": true,
-                    "injury_status": "IR",
+                    "injury_status": "Questionable",
                     "injury_notes": null,
                     "depth_chart_position": "K",
                     "depth_chart_order": 1,
@@ -19368,7 +19368,7 @@
                     "team": "NE",
                     "status": "Active",
                     "active": true,
-                    "injury_status": "Questionable",
+                    "injury_status": null,
                     "injury_notes": null,
                     "depth_chart_position": "RB",
                     "depth_chart_order": 1,
@@ -19646,12 +19646,12 @@
                     "name": "Brian Robinson Jr.",
                     "position": "RB",
                     "team": "ATL",
-                    "status": "Inactive",
+                    "status": "Active",
                     "active": true,
-                    "injury_status": "IR",
+                    "injury_status": null,
                     "injury_notes": null,
                     "depth_chart_position": "RB",
-                    "depth_chart_order": 5,
+                    "depth_chart_order": 2,
                     "search_rank": 80
                   },
                   "points": 11.0
@@ -19744,7 +19744,7 @@
                     "injury_status": "IR",
                     "injury_notes": "Surgery",
                     "depth_chart_position": null,
-                    "depth_chart_order": 5,
+                    "depth_chart_order": 6,
                     "search_rank": 55
                   },
                   "points": 19.7
@@ -19795,7 +19795,7 @@
                     "injury_status": "Questionable",
                     "injury_notes": null,
                     "depth_chart_position": "K",
-                    "depth_chart_order": 1,
+                    "depth_chart_order": 2,
                     "search_rank": 151
                   },
                   "points": 13.0
@@ -21399,7 +21399,7 @@
                 "injury_status": "IR",
                 "injury_notes": null,
                 "depth_chart_position": "RWR",
-                "depth_chart_order": 8,
+                "depth_chart_order": 7,
                 "search_rank": 624
               },
               "roster_id": 12,
@@ -21857,12 +21857,12 @@
               "name": "Brian Robinson Jr.",
               "position": "RB",
               "team": "ATL",
-              "status": "Inactive",
+              "status": "Active",
               "active": true,
-              "injury_status": "IR",
+              "injury_status": null,
               "injury_notes": null,
               "depth_chart_position": "RB",
-              "depth_chart_order": 5,
+              "depth_chart_order": 2,
               "search_rank": 80
             },
             "points": 25.7
@@ -21916,7 +21916,7 @@
                 "team": "NE",
                 "status": "Active",
                 "active": true,
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "injury_notes": null,
                 "depth_chart_position": "RB",
                 "depth_chart_order": 1,
@@ -22016,9 +22016,9 @@
                 "name": "Tyler Loop",
                 "position": "K",
                 "team": "BAL",
-                "status": "Inactive",
+                "status": "Active",
                 "active": true,
-                "injury_status": "IR",
+                "injury_status": "Questionable",
                 "injury_notes": null,
                 "depth_chart_position": "K",
                 "depth_chart_order": 1,
@@ -23000,7 +23000,7 @@
                     "team": "SEA",
                     "status": "Active",
                     "active": true,
-                    "injury_status": "Questionable",
+                    "injury_status": "Out",
                     "injury_notes": null,
                     "depth_chart_position": "RB",
                     "depth_chart_order": 1,
@@ -23262,7 +23262,7 @@
                     "injury_status": "Out",
                     "injury_notes": null,
                     "depth_chart_position": "TE",
-                    "depth_chart_order": 6,
+                    "depth_chart_order": 7,
                     "search_rank": 37
                   },
                   "points": 11.7
@@ -23598,8 +23598,8 @@
                     "team": "PHI",
                     "status": "Active",
                     "active": true,
-                    "injury_status": null,
-                    "injury_notes": null,
+                    "injury_status": "Out",
+                    "injury_notes": "Stinger",
                     "depth_chart_position": "RB",
                     "depth_chart_order": 1,
                     "search_rank": 10
@@ -23766,7 +23766,7 @@
                     "team": "PHI",
                     "status": "Active",
                     "active": true,
-                    "injury_status": null,
+                    "injury_status": "Questionable",
                     "injury_notes": null,
                     "depth_chart_position": "LWR",
                     "depth_chart_order": 1,
@@ -23848,7 +23848,7 @@
                     "injury_status": "IR",
                     "injury_notes": null,
                     "depth_chart_position": "RB",
-                    "depth_chart_order": 3,
+                    "depth_chart_order": 4,
                     "search_rank": 42
                   },
                   "points": 4.3
@@ -24400,7 +24400,7 @@
                     "team": "NE",
                     "status": "Active",
                     "active": true,
-                    "injury_status": "Questionable",
+                    "injury_status": null,
                     "injury_notes": null,
                     "depth_chart_position": "RB",
                     "depth_chart_order": 1,
@@ -24500,9 +24500,9 @@
                     "name": "Tyler Loop",
                     "position": "K",
                     "team": "BAL",
-                    "status": "Inactive",
+                    "status": "Active",
                     "active": true,
-                    "injury_status": "IR",
+                    "injury_status": "Questionable",
                     "injury_notes": null,
                     "depth_chart_position": "K",
                     "depth_chart_order": 1,
@@ -24874,12 +24874,12 @@
                     "name": "Brian Robinson Jr.",
                     "position": "RB",
                     "team": "ATL",
-                    "status": "Inactive",
+                    "status": "Active",
                     "active": true,
-                    "injury_status": "IR",
+                    "injury_status": null,
                     "injury_notes": null,
                     "depth_chart_position": "RB",
-                    "depth_chart_order": 5,
+                    "depth_chart_order": 2,
                     "search_rank": 80
                   },
                   "points": 25.7
@@ -25044,7 +25044,7 @@
                     "injury_status": "Questionable",
                     "injury_notes": null,
                     "depth_chart_position": "K",
-                    "depth_chart_order": 1,
+                    "depth_chart_order": 2,
                     "search_rank": 151
                   },
                   "points": 3.0
@@ -25111,7 +25111,7 @@
                     "injury_status": "IR",
                     "injury_notes": "Surgery",
                     "depth_chart_position": null,
-                    "depth_chart_order": 5,
+                    "depth_chart_order": 6,
                     "search_rank": 55
                   },
                   "points": 0.0
@@ -25402,7 +25402,7 @@
                     "injury_status": "IR",
                     "injury_notes": null,
                     "depth_chart_position": "RWR",
-                    "depth_chart_order": 8,
+                    "depth_chart_order": 7,
                     "search_rank": 624
                   },
                   "points": 1.3
@@ -25543,7 +25543,7 @@
                 "team": "PHI",
                 "status": "Active",
                 "active": true,
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "injury_notes": null,
                 "depth_chart_position": "RB",
                 "depth_chart_order": 2,
@@ -25574,7 +25574,7 @@
                 "team": "PHI",
                 "status": "Active",
                 "active": true,
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "injury_notes": null,
                 "depth_chart_position": "RB",
                 "depth_chart_order": 2,
@@ -25907,7 +25907,7 @@
                 "team": "PHI",
                 "status": "Active",
                 "active": true,
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "injury_notes": null,
                 "depth_chart_position": "RB",
                 "depth_chart_order": 2,
@@ -26330,7 +26330,7 @@
                 "team": "SEA",
                 "status": "Active",
                 "active": true,
-                "injury_status": "Questionable",
+                "injury_status": "Out",
                 "injury_notes": null,
                 "depth_chart_position": "RB",
                 "depth_chart_order": 1,
@@ -27238,12 +27238,12 @@
               "name": "Brian Robinson Jr.",
               "position": "RB",
               "team": "ATL",
-              "status": "Inactive",
+              "status": "Active",
               "active": true,
-              "injury_status": "IR",
+              "injury_status": null,
               "injury_notes": null,
               "depth_chart_position": "RB",
-              "depth_chart_order": 5,
+              "depth_chart_order": 2,
               "search_rank": 80
             },
             "points": 1.6
@@ -27300,7 +27300,7 @@
                 "injury_status": "IR",
                 "injury_notes": null,
                 "depth_chart_position": "RB",
-                "depth_chart_order": 3,
+                "depth_chart_order": 4,
                 "search_rank": 42
               },
               "points": 1.1
@@ -27317,7 +27317,7 @@
                 "injury_status": null,
                 "injury_notes": null,
                 "depth_chart_position": "RB",
-                "depth_chart_order": 4,
+                "depth_chart_order": 3,
                 "search_rank": 681
               },
               "points": 9.0
@@ -28659,7 +28659,7 @@
                     "injury_status": "Out",
                     "injury_notes": null,
                     "depth_chart_position": "TE",
-                    "depth_chart_order": 6,
+                    "depth_chart_order": 7,
                     "search_rank": 37
                   },
                   "points": 3.9
@@ -28984,7 +28984,7 @@
                     "team": "SEA",
                     "status": "Active",
                     "active": true,
-                    "injury_status": "Questionable",
+                    "injury_status": "Out",
                     "injury_notes": null,
                     "depth_chart_position": "RB",
                     "depth_chart_order": 1,
@@ -29293,7 +29293,7 @@
                     "injury_status": "IR",
                     "injury_notes": null,
                     "depth_chart_position": "RB",
-                    "depth_chart_order": 3,
+                    "depth_chart_order": 4,
                     "search_rank": 42
                   },
                   "points": 1.1
@@ -29310,7 +29310,7 @@
                     "injury_status": null,
                     "injury_notes": null,
                     "depth_chart_position": "RB",
-                    "depth_chart_order": 4,
+                    "depth_chart_order": 3,
                     "search_rank": 681
                   },
                   "points": 9.0
@@ -29812,12 +29812,12 @@
                     "name": "Brian Robinson Jr.",
                     "position": "RB",
                     "team": "ATL",
-                    "status": "Inactive",
+                    "status": "Active",
                     "active": true,
-                    "injury_status": "IR",
+                    "injury_status": null,
                     "injury_notes": null,
                     "depth_chart_position": "RB",
-                    "depth_chart_order": 5,
+                    "depth_chart_order": 2,
                     "search_rank": 80
                   },
                   "points": 1.6
@@ -30014,8 +30014,8 @@
                     "team": "PHI",
                     "status": "Active",
                     "active": true,
-                    "injury_status": null,
-                    "injury_notes": null,
+                    "injury_status": "Out",
+                    "injury_notes": "Stinger",
                     "depth_chart_position": "RB",
                     "depth_chart_order": 1,
                     "search_rank": 10
@@ -30062,7 +30062,7 @@
                     "team": "PHI",
                     "status": "Active",
                     "active": true,
-                    "injury_status": null,
+                    "injury_status": "Questionable",
                     "injury_notes": null,
                     "depth_chart_position": "LWR",
                     "depth_chart_order": 1,
@@ -30257,7 +30257,7 @@
                     "injury_status": "Questionable",
                     "injury_notes": null,
                     "depth_chart_position": "K",
-                    "depth_chart_order": 1,
+                    "depth_chart_order": 2,
                     "search_rank": 151
                   },
                   "points": 13.0
@@ -30324,7 +30324,7 @@
                     "injury_status": "IR",
                     "injury_notes": "Surgery",
                     "depth_chart_position": null,
-                    "depth_chart_order": 5,
+                    "depth_chart_order": 6,
                     "search_rank": 55
                   },
                   "points": 12.2
@@ -30432,7 +30432,7 @@
                     "team": "NE",
                     "status": "Active",
                     "active": true,
-                    "injury_status": "Questionable",
+                    "injury_status": null,
                     "injury_notes": null,
                     "depth_chart_position": "RB",
                     "depth_chart_order": 1,
@@ -30532,9 +30532,9 @@
                     "name": "Tyler Loop",
                     "position": "K",
                     "team": "BAL",
-                    "status": "Inactive",
+                    "status": "Active",
                     "active": true,
-                    "injury_status": "IR",
+                    "injury_status": "Questionable",
                     "injury_notes": null,
                     "depth_chart_position": "K",
                     "depth_chart_order": 1,
@@ -30879,7 +30879,7 @@
                     "injury_status": "IR",
                     "injury_notes": null,
                     "depth_chart_position": "RWR",
-                    "depth_chart_order": 8,
+                    "depth_chart_order": 7,
                     "search_rank": 624
                   },
                   "points": 0.0
@@ -31560,7 +31560,7 @@
                 "injury_status": "Out",
                 "injury_notes": "Sprain",
                 "depth_chart_position": "RB",
-                "depth_chart_order": 6,
+                "depth_chart_order": 7,
                 "search_rank": 141
               },
               "roster_id": 11,
@@ -31689,7 +31689,7 @@
                 "injury_status": null,
                 "injury_notes": null,
                 "depth_chart_position": "RB",
-                "depth_chart_order": 4,
+                "depth_chart_order": 3,
                 "search_rank": 681
               },
               "roster_id": 6,
@@ -31865,7 +31865,7 @@
                 "team": "PHI",
                 "status": "Active",
                 "active": true,
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "injury_notes": null,
                 "depth_chart_position": "RB",
                 "depth_chart_order": 2,
@@ -33351,7 +33351,7 @@
                     "injury_status": "Questionable",
                     "injury_notes": null,
                     "depth_chart_position": "K",
-                    "depth_chart_order": 1,
+                    "depth_chart_order": 2,
                     "search_rank": 151
                   },
                   "points": 17.0
@@ -33386,7 +33386,7 @@
                     "injury_status": "Out",
                     "injury_notes": "Sprain",
                     "depth_chart_position": "RB",
-                    "depth_chart_order": 6,
+                    "depth_chart_order": 7,
                     "search_rank": 141
                   },
                   "points": 7.0
@@ -33450,7 +33450,7 @@
                     "injury_status": "IR",
                     "injury_notes": "Surgery",
                     "depth_chart_position": null,
-                    "depth_chart_order": 5,
+                    "depth_chart_order": 6,
                     "search_rank": 55
                   },
                   "points": 3.7
@@ -33692,7 +33692,7 @@
                     "player_id": "11439",
                     "name": "Jaleel McLaughlin",
                     "position": "RB",
-                    "team": null,
+                    "team": "LAC",
                     "status": "Active",
                     "active": true,
                     "injury_status": null,
@@ -34330,7 +34330,7 @@
                     "team": "SEA",
                     "status": "Active",
                     "active": true,
-                    "injury_status": "Questionable",
+                    "injury_status": "Out",
                     "injury_notes": null,
                     "depth_chart_position": "RB",
                     "depth_chart_order": 1,
@@ -34391,7 +34391,7 @@
                     "injury_status": null,
                     "injury_notes": null,
                     "depth_chart_position": "RB",
-                    "depth_chart_order": 4,
+                    "depth_chart_order": 3,
                     "search_rank": 681
                   },
                   "points": 14.5
@@ -34608,7 +34608,7 @@
                     "injury_status": "IR",
                     "injury_notes": null,
                     "depth_chart_position": "RB",
-                    "depth_chart_order": 3,
+                    "depth_chart_order": 4,
                     "search_rank": 42
                   },
                   "points": 0.0
@@ -34888,7 +34888,7 @@
                     "injury_status": "Out",
                     "injury_notes": null,
                     "depth_chart_position": "TE",
-                    "depth_chart_order": 6,
+                    "depth_chart_order": 7,
                     "search_rank": 37
                   },
                   "points": 18.5
@@ -35376,8 +35376,8 @@
                     "team": "PHI",
                     "status": "Active",
                     "active": true,
-                    "injury_status": null,
-                    "injury_notes": null,
+                    "injury_status": "Out",
+                    "injury_notes": "Stinger",
                     "depth_chart_position": "RB",
                     "depth_chart_order": 1,
                     "search_rank": 10
@@ -35424,7 +35424,7 @@
                     "team": "PHI",
                     "status": "Active",
                     "active": true,
-                    "injury_status": null,
+                    "injury_status": "Questionable",
                     "injury_notes": null,
                     "depth_chart_position": "LWR",
                     "depth_chart_order": 1,
@@ -35498,7 +35498,7 @@
                     "team": "NE",
                     "status": "Active",
                     "active": true,
-                    "injury_status": "Questionable",
+                    "injury_status": null,
                     "injury_notes": null,
                     "depth_chart_position": "RB",
                     "depth_chart_order": 1,
@@ -35598,9 +35598,9 @@
                     "name": "Tyler Loop",
                     "position": "K",
                     "team": "BAL",
-                    "status": "Inactive",
+                    "status": "Active",
                     "active": true,
-                    "injury_status": "IR",
+                    "injury_status": "Questionable",
                     "injury_notes": null,
                     "depth_chart_position": "K",
                     "depth_chart_order": 1,
@@ -36581,7 +36581,7 @@
                 "injury_status": null,
                 "injury_notes": null,
                 "depth_chart_position": "RB",
-                "depth_chart_order": 4,
+                "depth_chart_order": 3,
                 "search_rank": 681
               },
               "roster_id": 6,
@@ -37272,7 +37272,7 @@
                 "injury_status": null,
                 "injury_notes": null,
                 "depth_chart_position": "RB",
-                "depth_chart_order": 4,
+                "depth_chart_order": 3,
                 "search_rank": 681
               },
               "roster_id": 6,
@@ -37446,12 +37446,12 @@
                 "name": "Brian Robinson Jr.",
                 "position": "RB",
                 "team": "ATL",
-                "status": "Inactive",
+                "status": "Active",
                 "active": true,
-                "injury_status": "IR",
+                "injury_status": null,
                 "injury_notes": null,
                 "depth_chart_position": "RB",
-                "depth_chart_order": 5,
+                "depth_chart_order": 2,
                 "search_rank": 80
               },
               "roster_id": 10,
@@ -37629,7 +37629,7 @@
                 "injury_status": null,
                 "injury_notes": null,
                 "depth_chart_position": "RB",
-                "depth_chart_order": 4,
+                "depth_chart_order": 3,
                 "search_rank": 681
               },
               "roster_id": 6,
@@ -37727,7 +37727,7 @@
                 "injury_status": "IR",
                 "injury_notes": null,
                 "depth_chart_position": "RWR",
-                "depth_chart_order": 8,
+                "depth_chart_order": 7,
                 "search_rank": 624
               },
               "roster_id": 12,
@@ -37960,7 +37960,7 @@
                 "player_id": "11439",
                 "name": "Jaleel McLaughlin",
                 "position": "RB",
-                "team": null,
+                "team": "LAC",
                 "status": "Active",
                 "active": true,
                 "injury_status": null,
@@ -38489,8 +38489,8 @@
                 "team": "PHI",
                 "status": "Active",
                 "active": true,
-                "injury_status": null,
-                "injury_notes": null,
+                "injury_status": "Out",
+                "injury_notes": "Stinger",
                 "depth_chart_position": "RB",
                 "depth_chart_order": 1,
                 "search_rank": 10
@@ -38537,7 +38537,7 @@
                 "team": "PHI",
                 "status": "Active",
                 "active": true,
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "injury_notes": null,
                 "depth_chart_position": "LWR",
                 "depth_chart_order": 1,
@@ -39023,9 +39023,9 @@
                     "name": "Tyler Loop",
                     "position": "K",
                     "team": "BAL",
-                    "status": "Inactive",
+                    "status": "Active",
                     "active": true,
-                    "injury_status": "IR",
+                    "injury_status": "Questionable",
                     "injury_notes": null,
                     "depth_chart_position": "K",
                     "depth_chart_order": 1,
@@ -39124,7 +39124,7 @@
                     "team": "NE",
                     "status": "Active",
                     "active": true,
-                    "injury_status": "Questionable",
+                    "injury_status": null,
                     "injury_notes": null,
                     "depth_chart_position": "RB",
                     "depth_chart_order": 1,
@@ -39359,7 +39359,7 @@
                     "injury_status": null,
                     "injury_notes": null,
                     "depth_chart_position": "RB",
-                    "depth_chart_order": 4,
+                    "depth_chart_order": 3,
                     "search_rank": 681
                   },
                   "points": 1.3
@@ -39711,7 +39711,7 @@
                     "team": "SEA",
                     "status": "Active",
                     "active": true,
-                    "injury_status": "Questionable",
+                    "injury_status": "Out",
                     "injury_notes": null,
                     "depth_chart_position": "RB",
                     "depth_chart_order": 1,
@@ -39994,7 +39994,7 @@
                     "injury_status": "Out",
                     "injury_notes": null,
                     "depth_chart_position": "TE",
-                    "depth_chart_order": 6,
+                    "depth_chart_order": 7,
                     "search_rank": 37
                   },
                   "points": 19.9
@@ -40170,7 +40170,7 @@
                     "injury_status": "Questionable",
                     "injury_notes": null,
                     "depth_chart_position": "K",
-                    "depth_chart_order": 1,
+                    "depth_chart_order": 2,
                     "search_rank": 151
                   },
                   "points": 11.0
@@ -40205,7 +40205,7 @@
                     "injury_status": "Out",
                     "injury_notes": "Sprain",
                     "depth_chart_position": "RB",
-                    "depth_chart_order": 6,
+                    "depth_chart_order": 7,
                     "search_rank": 141
                   },
                   "points": 0.0
@@ -40269,7 +40269,7 @@
                     "injury_status": "IR",
                     "injury_notes": "Surgery",
                     "depth_chart_position": null,
-                    "depth_chart_order": 5,
+                    "depth_chart_order": 6,
                     "search_rank": 55
                   },
                   "points": 0.0
@@ -41152,7 +41152,7 @@
                     "injury_status": "IR",
                     "injury_notes": null,
                     "depth_chart_position": "RB",
-                    "depth_chart_order": 3,
+                    "depth_chart_order": 4,
                     "search_rank": 42
                   },
                   "points": 0.0
@@ -41592,8 +41592,8 @@
                     "team": "PHI",
                     "status": "Active",
                     "active": true,
-                    "injury_status": null,
-                    "injury_notes": null,
+                    "injury_status": "Out",
+                    "injury_notes": "Stinger",
                     "depth_chart_position": "RB",
                     "depth_chart_order": 1,
                     "search_rank": 10
@@ -41640,7 +41640,7 @@
                     "team": "PHI",
                     "status": "Active",
                     "active": true,
-                    "injury_status": null,
+                    "injury_status": "Questionable",
                     "injury_notes": null,
                     "depth_chart_position": "LWR",
                     "depth_chart_order": 1,
@@ -42527,7 +42527,7 @@
                 "injury_status": null,
                 "injury_notes": null,
                 "depth_chart_position": "RB",
-                "depth_chart_order": 4,
+                "depth_chart_order": 3,
                 "search_rank": 681
               },
               "roster_id": 2,
@@ -42540,7 +42540,7 @@
                 "player_id": "11439",
                 "name": "Jaleel McLaughlin",
                 "position": "RB",
-                "team": null,
+                "team": "LAC",
                 "status": "Active",
                 "active": true,
                 "injury_status": null,
@@ -44528,7 +44528,7 @@
                     "injury_status": "IR",
                     "injury_notes": null,
                     "depth_chart_position": "RB",
-                    "depth_chart_order": 3,
+                    "depth_chart_order": 4,
                     "search_rank": 42
                   },
                   "points": 0.0
@@ -44689,7 +44689,7 @@
                     "team": "SEA",
                     "status": "Active",
                     "active": true,
-                    "injury_status": "Questionable",
+                    "injury_status": "Out",
                     "injury_notes": null,
                     "depth_chart_position": "RB",
                     "depth_chart_order": 1,
@@ -45230,7 +45230,7 @@
                     "injury_status": "Out",
                     "injury_notes": null,
                     "depth_chart_position": "TE",
-                    "depth_chart_order": 6,
+                    "depth_chart_order": 7,
                     "search_rank": 37
                   },
                   "points": 11.5
@@ -45450,7 +45450,7 @@
                     "team": "NE",
                     "status": "Active",
                     "active": true,
-                    "injury_status": "Questionable",
+                    "injury_status": null,
                     "injury_notes": null,
                     "depth_chart_position": "RB",
                     "depth_chart_order": 1,
@@ -45550,9 +45550,9 @@
                     "name": "Tyler Loop",
                     "position": "K",
                     "team": "BAL",
-                    "status": "Inactive",
+                    "status": "Active",
                     "active": true,
-                    "injury_status": "IR",
+                    "injury_status": "Questionable",
                     "injury_notes": null,
                     "depth_chart_position": "K",
                     "depth_chart_order": 1,
@@ -46094,7 +46094,7 @@
                     "injury_status": "Questionable",
                     "injury_notes": null,
                     "depth_chart_position": "K",
-                    "depth_chart_order": 1,
+                    "depth_chart_order": 2,
                     "search_rank": 151
                   },
                   "points": 8.0
@@ -46129,7 +46129,7 @@
                     "injury_status": "Out",
                     "injury_notes": "Sprain",
                     "depth_chart_position": "RB",
-                    "depth_chart_order": 6,
+                    "depth_chart_order": 7,
                     "search_rank": 141
                   },
                   "points": 5.0
@@ -46177,7 +46177,7 @@
                     "injury_status": "IR",
                     "injury_notes": "Surgery",
                     "depth_chart_position": null,
-                    "depth_chart_order": 5,
+                    "depth_chart_order": 6,
                     "search_rank": 55
                   },
                   "points": 0.0
@@ -46438,8 +46438,8 @@
                     "team": "PHI",
                     "status": "Active",
                     "active": true,
-                    "injury_status": null,
-                    "injury_notes": null,
+                    "injury_status": "Out",
+                    "injury_notes": "Stinger",
                     "depth_chart_position": "RB",
                     "depth_chart_order": 1,
                     "search_rank": 10
@@ -46486,7 +46486,7 @@
                     "team": "PHI",
                     "status": "Active",
                     "active": true,
-                    "injury_status": null,
+                    "injury_status": "Questionable",
                     "injury_notes": null,
                     "depth_chart_position": "LWR",
                     "depth_chart_order": 1,
@@ -47004,9 +47004,9 @@
                 "name": "Tyler Loop",
                 "position": "K",
                 "team": "BAL",
-                "status": "Inactive",
+                "status": "Active",
                 "active": true,
-                "injury_status": "IR",
+                "injury_status": "Questionable",
                 "injury_notes": null,
                 "depth_chart_position": "K",
                 "depth_chart_order": 1,
@@ -48000,7 +48000,7 @@
                 "injury_status": null,
                 "injury_notes": null,
                 "depth_chart_position": "RB",
-                "depth_chart_order": 4,
+                "depth_chart_order": 3,
                 "search_rank": 681
               },
               "roster_id": 2,
@@ -48634,7 +48634,7 @@
                 "injury_status": "Out",
                 "injury_notes": null,
                 "depth_chart_position": "TE",
-                "depth_chart_order": 6,
+                "depth_chart_order": 7,
                 "search_rank": 37
               },
               "points": 9.4
@@ -49654,12 +49654,12 @@
                     "name": "Malik Willis",
                     "position": "QB",
                     "team": "MIA",
-                    "status": "Inactive",
+                    "status": "Active",
                     "active": true,
-                    "injury_status": "IR",
+                    "injury_status": "Questionable",
                     "injury_notes": null,
                     "depth_chart_position": "QB",
-                    "depth_chart_order": 2,
+                    "depth_chart_order": 1,
                     "search_rank": 122
                   },
                   "points": 4.82
@@ -50202,7 +50202,7 @@
                     "team": "SEA",
                     "status": "Active",
                     "active": true,
-                    "injury_status": "Questionable",
+                    "injury_status": "Out",
                     "injury_notes": null,
                     "depth_chart_position": "RB",
                     "depth_chart_order": 1,
@@ -50384,7 +50384,7 @@
                     "injury_status": "Out",
                     "injury_notes": "Sprain",
                     "depth_chart_position": "RB",
-                    "depth_chart_order": 6,
+                    "depth_chart_order": 7,
                     "search_rank": 141
                   },
                   "points": 4.6
@@ -50448,7 +50448,7 @@
                     "injury_status": "IR",
                     "injury_notes": "Surgery",
                     "depth_chart_position": null,
-                    "depth_chart_order": 5,
+                    "depth_chart_order": 6,
                     "search_rank": 55
                   },
                   "points": 0.0
@@ -50595,7 +50595,7 @@
                     "injury_status": "Out",
                     "injury_notes": null,
                     "depth_chart_position": "TE",
-                    "depth_chart_order": 6,
+                    "depth_chart_order": 7,
                     "search_rank": 37
                   },
                   "points": 9.4
@@ -51315,7 +51315,7 @@
                     "injury_status": "IR",
                     "injury_notes": null,
                     "depth_chart_position": "RB",
-                    "depth_chart_order": 3,
+                    "depth_chart_order": 4,
                     "search_rank": 42
                   },
                   "points": 0.0
@@ -51539,8 +51539,8 @@
                     "team": "PHI",
                     "status": "Active",
                     "active": true,
-                    "injury_status": null,
-                    "injury_notes": null,
+                    "injury_status": "Out",
+                    "injury_notes": "Stinger",
                     "depth_chart_position": "RB",
                     "depth_chart_order": 1,
                     "search_rank": 10
@@ -51587,7 +51587,7 @@
                     "team": "PHI",
                     "status": "Active",
                     "active": true,
-                    "injury_status": null,
+                    "injury_status": "Questionable",
                     "injury_notes": null,
                     "depth_chart_position": "LWR",
                     "depth_chart_order": 1,
@@ -51925,7 +51925,7 @@
                     "team": "NE",
                     "status": "Active",
                     "active": true,
-                    "injury_status": "Questionable",
+                    "injury_status": null,
                     "injury_notes": null,
                     "depth_chart_position": "RB",
                     "depth_chart_order": 1,
@@ -52418,12 +52418,12 @@
                 "name": "Malik Willis",
                 "position": "QB",
                 "team": "MIA",
-                "status": "Inactive",
+                "status": "Active",
                 "active": true,
-                "injury_status": "IR",
+                "injury_status": "Questionable",
                 "injury_notes": null,
                 "depth_chart_position": "QB",
-                "depth_chart_order": 2,
+                "depth_chart_order": 1,
                 "search_rank": 122
               },
               "roster_id": 5,
@@ -52743,7 +52743,7 @@
                 "injury_status": "Out",
                 "injury_notes": "Sprain",
                 "depth_chart_position": "RB",
-                "depth_chart_order": 6,
+                "depth_chart_order": 7,
                 "search_rank": 141
               },
               "roster_id": 11,
@@ -52885,7 +52885,7 @@
                 "injury_status": "Questionable",
                 "injury_notes": null,
                 "depth_chart_position": "K",
-                "depth_chart_order": 1,
+                "depth_chart_order": 2,
                 "search_rank": 151
               },
               "roster_id": 11,
@@ -53359,12 +53359,12 @@
                 "name": "Malik Willis",
                 "position": "QB",
                 "team": "MIA",
-                "status": "Inactive",
+                "status": "Active",
                 "active": true,
-                "injury_status": "IR",
+                "injury_status": "Questionable",
                 "injury_notes": null,
                 "depth_chart_position": "QB",
-                "depth_chart_order": 2,
+                "depth_chart_order": 1,
                 "search_rank": 122
               },
               "roster_id": 5,
@@ -54505,8 +54505,8 @@
                     "team": "PHI",
                     "status": "Active",
                     "active": true,
-                    "injury_status": null,
-                    "injury_notes": null,
+                    "injury_status": "Out",
+                    "injury_notes": "Stinger",
                     "depth_chart_position": "RB",
                     "depth_chart_order": 1,
                     "search_rank": 10
@@ -54553,7 +54553,7 @@
                     "team": "PHI",
                     "status": "Active",
                     "active": true,
-                    "injury_status": null,
+                    "injury_status": "Questionable",
                     "injury_notes": null,
                     "depth_chart_position": "LWR",
                     "depth_chart_order": 1,
@@ -55127,7 +55127,7 @@
                     "injury_status": "IR",
                     "injury_notes": "Surgery",
                     "depth_chart_position": null,
-                    "depth_chart_order": 5,
+                    "depth_chart_order": 6,
                     "search_rank": 55
                   },
                   "points": 0.0
@@ -55235,7 +55235,7 @@
                     "team": "SEA",
                     "status": "Active",
                     "active": true,
-                    "injury_status": "Questionable",
+                    "injury_status": "Out",
                     "injury_notes": null,
                     "depth_chart_position": "RB",
                     "depth_chart_order": 1,
@@ -55759,7 +55759,7 @@
                     "team": "NE",
                     "status": "Active",
                     "active": true,
-                    "injury_status": "Questionable",
+                    "injury_status": null,
                     "injury_notes": null,
                     "depth_chart_position": "RB",
                     "depth_chart_order": 1,
@@ -56042,7 +56042,7 @@
                     "injury_status": "Out",
                     "injury_notes": null,
                     "depth_chart_position": "TE",
-                    "depth_chart_order": 6,
+                    "depth_chart_order": 7,
                     "search_rank": 37
                   },
                   "points": 0.0
@@ -56840,7 +56840,7 @@
                     "injury_status": "IR",
                     "injury_notes": null,
                     "depth_chart_position": "RB",
-                    "depth_chart_order": 3,
+                    "depth_chart_order": 4,
                     "search_rank": 42
                   },
                   "points": 0.0
@@ -59384,7 +59384,7 @@
                 "team": "SEA",
                 "status": "Active",
                 "active": true,
-                "injury_status": "Questionable",
+                "injury_status": "Out",
                 "injury_notes": null,
                 "depth_chart_position": "RB",
                 "depth_chart_order": 1,
@@ -59726,7 +59726,7 @@
                     "injury_status": "IR",
                     "injury_notes": null,
                     "depth_chart_position": "RB",
-                    "depth_chart_order": 3,
+                    "depth_chart_order": 4,
                     "search_rank": 42
                   },
                   "points": 17.4
@@ -60494,7 +60494,7 @@
                     "team": "NE",
                     "status": "Active",
                     "active": true,
-                    "injury_status": "Questionable",
+                    "injury_status": null,
                     "injury_notes": null,
                     "depth_chart_position": "RB",
                     "depth_chart_order": 1,
@@ -60806,7 +60806,7 @@
                     "team": "SEA",
                     "status": "Active",
                     "active": true,
-                    "injury_status": "Questionable",
+                    "injury_status": "Out",
                     "injury_notes": null,
                     "depth_chart_position": "RB",
                     "depth_chart_order": 1,
@@ -61348,7 +61348,7 @@
                     "injury_status": "Out",
                     "injury_notes": null,
                     "depth_chart_position": "TE",
-                    "depth_chart_order": 6,
+                    "depth_chart_order": 7,
                     "search_rank": 37
                   },
                   "points": 11.9
@@ -61504,8 +61504,8 @@
                     "team": "PHI",
                     "status": "Active",
                     "active": true,
-                    "injury_status": null,
-                    "injury_notes": null,
+                    "injury_status": "Out",
+                    "injury_notes": "Stinger",
                     "depth_chart_position": "RB",
                     "depth_chart_order": 1,
                     "search_rank": 10
@@ -61636,7 +61636,7 @@
                     "team": "PHI",
                     "status": "Active",
                     "active": true,
-                    "injury_status": null,
+                    "injury_status": "Questionable",
                     "injury_notes": null,
                     "depth_chart_position": "LWR",
                     "depth_chart_order": 1,
@@ -62146,7 +62146,7 @@
                     "injury_status": "IR",
                     "injury_notes": "Surgery",
                     "depth_chart_position": null,
-                    "depth_chart_order": 5,
+                    "depth_chart_order": 6,
                     "search_rank": 55
                   },
                   "points": 0.0
@@ -64682,7 +64682,7 @@
                     "injury_status": "Out",
                     "injury_notes": null,
                     "depth_chart_position": "TE",
-                    "depth_chart_order": 6,
+                    "depth_chart_order": 7,
                     "search_rank": 37
                   },
                   "points": -0.5
@@ -65297,7 +65297,7 @@
                     "team": "SEA",
                     "status": "Active",
                     "active": true,
-                    "injury_status": "Questionable",
+                    "injury_status": "Out",
                     "injury_notes": null,
                     "depth_chart_position": "RB",
                     "depth_chart_order": 1,
@@ -66144,7 +66144,7 @@
                     "team": "NE",
                     "status": "Active",
                     "active": true,
-                    "injury_status": "Questionable",
+                    "injury_status": null,
                     "injury_notes": null,
                     "depth_chart_position": "RB",
                     "depth_chart_order": 1,
@@ -66427,7 +66427,7 @@
                     "injury_status": "IR",
                     "injury_notes": null,
                     "depth_chart_position": "RB",
-                    "depth_chart_order": 3,
+                    "depth_chart_order": 4,
                     "search_rank": 42
                   },
                   "points": 6.9
@@ -66886,7 +66886,7 @@
                     "injury_status": "IR",
                     "injury_notes": "Surgery",
                     "depth_chart_position": null,
-                    "depth_chart_order": 5,
+                    "depth_chart_order": 6,
                     "search_rank": 55
                   },
                   "points": 0.0
@@ -67083,7 +67083,7 @@
                     "injury_status": null,
                     "injury_notes": null,
                     "depth_chart_position": "K",
-                    "depth_chart_order": 1,
+                    "depth_chart_order": 2,
                     "search_rank": 330
                   },
                   "points": 10.0
@@ -67270,8 +67270,8 @@
                     "team": "PHI",
                     "status": "Active",
                     "active": true,
-                    "injury_status": null,
-                    "injury_notes": null,
+                    "injury_status": "Out",
+                    "injury_notes": "Stinger",
                     "depth_chart_position": "RB",
                     "depth_chart_order": 1,
                     "search_rank": 10
@@ -67287,7 +67287,7 @@
                     "team": "PHI",
                     "status": "Active",
                     "active": true,
-                    "injury_status": null,
+                    "injury_status": "Questionable",
                     "injury_notes": null,
                     "depth_chart_position": "LWR",
                     "depth_chart_order": 1,
@@ -68591,7 +68591,7 @@
                 "injury_status": null,
                 "injury_notes": null,
                 "depth_chart_position": "K",
-                "depth_chart_order": 1,
+                "depth_chart_order": 2,
                 "search_rank": 330
               },
               "roster_id": 7,
@@ -69621,7 +69621,7 @@
                     "injury_status": null,
                     "injury_notes": null,
                     "depth_chart_position": "K",
-                    "depth_chart_order": 1,
+                    "depth_chart_order": 2,
                     "search_rank": 330
                   },
                   "points": 4.0
@@ -69763,7 +69763,7 @@
                     "team": "PHI",
                     "status": "Active",
                     "active": true,
-                    "injury_status": null,
+                    "injury_status": "Questionable",
                     "injury_notes": null,
                     "depth_chart_position": "QB",
                     "depth_chart_order": 1,
@@ -70336,7 +70336,7 @@
                     "team": "SEA",
                     "status": "Active",
                     "active": true,
-                    "injury_status": "Questionable",
+                    "injury_status": "Out",
                     "injury_notes": null,
                     "depth_chart_position": "RB",
                     "depth_chart_order": 1,
@@ -70627,8 +70627,8 @@
                     "team": "PHI",
                     "status": "Active",
                     "active": true,
-                    "injury_status": null,
-                    "injury_notes": null,
+                    "injury_status": "Out",
+                    "injury_notes": "Stinger",
                     "depth_chart_position": "RB",
                     "depth_chart_order": 1,
                     "search_rank": 10
@@ -70644,7 +70644,7 @@
                     "team": "PHI",
                     "status": "Active",
                     "active": true,
-                    "injury_status": null,
+                    "injury_status": "Questionable",
                     "injury_notes": null,
                     "depth_chart_position": "LWR",
                     "depth_chart_order": 1,
@@ -71094,7 +71094,7 @@
                     "injury_status": "Out",
                     "injury_notes": null,
                     "depth_chart_position": "TE",
-                    "depth_chart_order": 6,
+                    "depth_chart_order": 7,
                     "search_rank": 37
                   },
                   "points": 0.0
@@ -71201,7 +71201,7 @@
                     "injury_status": "IR",
                     "injury_notes": null,
                     "depth_chart_position": "RB",
-                    "depth_chart_order": 3,
+                    "depth_chart_order": 4,
                     "search_rank": 42
                   },
                   "points": 7.9
@@ -72033,7 +72033,7 @@
                     "team": "NE",
                     "status": "Active",
                     "active": true,
-                    "injury_status": "Questionable",
+                    "injury_status": null,
                     "injury_notes": null,
                     "depth_chart_position": "RB",
                     "depth_chart_order": 1,
@@ -72479,7 +72479,7 @@
                     "injury_status": "IR",
                     "injury_notes": "Surgery",
                     "depth_chart_position": null,
-                    "depth_chart_order": 5,
+                    "depth_chart_order": 6,
                     "search_rank": 55
                   },
                   "points": 0.0
@@ -73083,7 +73083,7 @@
                 "team": "PHI",
                 "status": "Active",
                 "active": true,
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "injury_notes": null,
                 "depth_chart_position": "QB",
                 "depth_chart_order": 1,
@@ -74176,7 +74176,7 @@
                 "injury_status": "IR",
                 "injury_notes": "Surgery",
                 "depth_chart_position": null,
-                "depth_chart_order": 5,
+                "depth_chart_order": 6,
                 "search_rank": 55
               },
               "points": 0.0
@@ -74560,7 +74560,7 @@
                     "team": "SEA",
                     "status": "Active",
                     "active": true,
-                    "injury_status": "Questionable",
+                    "injury_status": "Out",
                     "injury_notes": null,
                     "depth_chart_position": "RB",
                     "depth_chart_order": 1,
@@ -74822,7 +74822,7 @@
                     "team": "PHI",
                     "status": "Active",
                     "active": true,
-                    "injury_status": null,
+                    "injury_status": "Questionable",
                     "injury_notes": null,
                     "depth_chart_position": "QB",
                     "depth_chart_order": 1,
@@ -75115,8 +75115,8 @@
                     "team": "PHI",
                     "status": "Active",
                     "active": true,
-                    "injury_status": null,
-                    "injury_notes": null,
+                    "injury_status": "Out",
+                    "injury_notes": "Stinger",
                     "depth_chart_position": "RB",
                     "depth_chart_order": 1,
                     "search_rank": 10
@@ -75132,7 +75132,7 @@
                     "team": "PHI",
                     "status": "Active",
                     "active": true,
-                    "injury_status": null,
+                    "injury_status": "Questionable",
                     "injury_notes": null,
                     "depth_chart_position": "LWR",
                     "depth_chart_order": 1,
@@ -75598,7 +75598,7 @@
                     "injury_status": "Out",
                     "injury_notes": null,
                     "depth_chart_position": "TE",
-                    "depth_chart_order": 6,
+                    "depth_chart_order": 7,
                     "search_rank": 37
                   },
                   "points": 0.0
@@ -76508,7 +76508,7 @@
                     "injury_status": "IR",
                     "injury_notes": null,
                     "depth_chart_position": "RB",
-                    "depth_chart_order": 3,
+                    "depth_chart_order": 4,
                     "search_rank": 42
                   },
                   "points": 0.0
@@ -76780,7 +76780,7 @@
                     "team": "NE",
                     "status": "Active",
                     "active": true,
-                    "injury_status": "Questionable",
+                    "injury_status": null,
                     "injury_notes": null,
                     "depth_chart_position": "RB",
                     "depth_chart_order": 1,
@@ -77506,7 +77506,7 @@
                     "injury_status": "IR",
                     "injury_notes": "Surgery",
                     "depth_chart_position": null,
-                    "depth_chart_order": 5,
+                    "depth_chart_order": 6,
                     "search_rank": 55
                   },
                   "points": 0.0
@@ -77858,7 +77858,7 @@
                 "team": "PHI",
                 "status": "Active",
                 "active": true,
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "injury_notes": null,
                 "depth_chart_position": "QB",
                 "depth_chart_order": 1,
@@ -78003,7 +78003,7 @@
                 "injury_status": null,
                 "injury_notes": null,
                 "depth_chart_position": "K",
-                "depth_chart_order": 1,
+                "depth_chart_order": 2,
                 "search_rank": 330
               },
               "roster_id": 7,
@@ -79350,7 +79350,7 @@
                     "team": "SEA",
                     "status": "Active",
                     "active": true,
-                    "injury_status": "Questionable",
+                    "injury_status": "Out",
                     "injury_notes": null,
                     "depth_chart_position": "RB",
                     "depth_chart_order": 1,
@@ -79625,8 +79625,8 @@
                     "team": "PHI",
                     "status": "Active",
                     "active": true,
-                    "injury_status": null,
-                    "injury_notes": null,
+                    "injury_status": "Out",
+                    "injury_notes": "Stinger",
                     "depth_chart_position": "RB",
                     "depth_chart_order": 1,
                     "search_rank": 10
@@ -79642,7 +79642,7 @@
                     "team": "PHI",
                     "status": "Active",
                     "active": true,
-                    "injury_status": null,
+                    "injury_status": "Questionable",
                     "injury_notes": null,
                     "depth_chart_position": "LWR",
                     "depth_chart_order": 1,
@@ -80092,7 +80092,7 @@
                     "injury_status": "Out",
                     "injury_notes": null,
                     "depth_chart_position": "TE",
-                    "depth_chart_order": 6,
+                    "depth_chart_order": 7,
                     "search_rank": 37
                   },
                   "points": 0.0
@@ -80196,7 +80196,7 @@
                     "team": "NE",
                     "status": "Active",
                     "active": true,
-                    "injury_status": "Questionable",
+                    "injury_status": null,
                     "injury_notes": null,
                     "depth_chart_position": "RB",
                     "depth_chart_order": 1,
@@ -80479,7 +80479,7 @@
                     "injury_status": "IR",
                     "injury_notes": null,
                     "depth_chart_position": "RB",
-                    "depth_chart_order": 3,
+                    "depth_chart_order": 4,
                     "search_rank": 42
                   },
                   "points": 0.0
@@ -80981,6 +80981,55 @@
         }
       ],
       "transactions": [
+        {
+          "transaction_id": "1440269630013726720",
+          "week": 15,
+          "type": "free_agent",
+          "status": "complete",
+          "created": 1797749548012,
+          "roster_ids": [
+            11
+          ],
+          "adds": [
+            {
+              "player": {
+                "player_id": "7694",
+                "name": "Tommy Tremble",
+                "position": "TE",
+                "team": "CAR",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "TE",
+                "depth_chart_order": 1,
+                "search_rank": 597
+              },
+              "roster_id": 11,
+              "team_name": "Makeroth"
+            }
+          ],
+          "drops": [
+            {
+              "player": {
+                "player_id": "10219",
+                "name": "Chris Rodriguez Jr.",
+                "position": "RB",
+                "team": "JAX",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "RB",
+                "depth_chart_order": 3,
+                "search_rank": 125
+              },
+              "roster_id": 11,
+              "team_name": "Makeroth"
+            }
+          ],
+          "waiver_bid": null
+        },
         {
           "transaction_id": "1439144825998819328",
           "week": 15,

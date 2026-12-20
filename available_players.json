@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T04:51:31.999597+00:00",
-  "player_database_source": "cache",
+  "generated_at": "2026-12-20T12:01:50.798753+00:00",
+  "player_database_source": "sleeper_api",
   "schema_version": 4,
   "league_id": "1394662729981120512",
   "season": "2026",
@@ -15,7 +15,7 @@
     "RB": 50,
     "WR": 50,
     "TE": 50,
-    "K": 27,
+    "K": 26,
     "DEF": 17
   },
   "players": {
@@ -142,12 +142,12 @@
         "name": "Malik Willis",
         "position": "QB",
         "team": "MIA",
-        "status": "Inactive",
+        "status": "Active",
         "active": true,
-        "injury_status": "IR",
+        "injury_status": "Questionable",
         "injury_notes": null,
         "depth_chart_position": "QB",
-        "depth_chart_order": 2,
+        "depth_chart_order": 1,
         "search_rank": 122
       },
       {
@@ -159,8 +159,8 @@
         "active": true,
         "injury_status": null,
         "injury_notes": null,
-        "depth_chart_position": null,
-        "depth_chart_order": null,
+        "depth_chart_position": "QB",
+        "depth_chart_order": 2,
         "search_rank": 132
       },
       {
@@ -263,8 +263,8 @@
         "active": true,
         "injury_status": null,
         "injury_notes": null,
-        "depth_chart_position": null,
-        "depth_chart_order": null,
+        "depth_chart_position": "QB",
+        "depth_chart_order": 3,
         "search_rank": 278
       },
       {
@@ -508,7 +508,7 @@
         "team": "PHI",
         "status": "Active",
         "active": true,
-        "injury_status": null,
+        "injury_status": "Questionable",
         "injury_notes": null,
         "depth_chart_position": "QB",
         "depth_chart_order": 1,
@@ -638,7 +638,7 @@
         "team": "CHI",
         "status": "Active",
         "active": true,
-        "injury_status": null,
+        "injury_status": "Out",
         "injury_notes": null,
         "depth_chart_position": "QB",
         "depth_chart_order": 2,
@@ -651,7 +651,7 @@
         "team": "SEA",
         "status": "Active",
         "active": true,
-        "injury_status": null,
+        "injury_status": "Out",
         "injury_notes": null,
         "depth_chart_position": "QB",
         "depth_chart_order": 2,
@@ -703,12 +703,12 @@
         "name": "Brian Robinson Jr.",
         "position": "RB",
         "team": "ATL",
-        "status": "Inactive",
+        "status": "Active",
         "active": true,
-        "injury_status": "IR",
+        "injury_status": null,
         "injury_notes": null,
         "depth_chart_position": "RB",
-        "depth_chart_order": 5,
+        "depth_chart_order": 2,
         "search_rank": 80
       },
       {
@@ -790,6 +790,19 @@
         "search_rank": 124
       },
       {
+        "player_id": "10219",
+        "name": "Chris Rodriguez Jr.",
+        "position": "RB",
+        "team": "JAX",
+        "status": "Active",
+        "active": true,
+        "injury_status": null,
+        "injury_notes": null,
+        "depth_chart_position": "RB",
+        "depth_chart_order": 3,
+        "search_rank": 125
+      },
+      {
         "player_id": "11647",
         "name": "Kimani Vidal",
         "position": "RB",
@@ -799,7 +812,7 @@
         "injury_status": "Out",
         "injury_notes": "Sprain",
         "depth_chart_position": "RB",
-        "depth_chart_order": 6,
+        "depth_chart_order": 7,
         "search_rank": 141
       },
       {
@@ -1032,8 +1045,8 @@
         "active": true,
         "injury_status": null,
         "injury_notes": null,
-        "depth_chart_position": null,
-        "depth_chart_order": null,
+        "depth_chart_position": "RB",
+        "depth_chart_order": 6,
         "search_rank": 270
       },
       {
@@ -1279,8 +1292,8 @@
         "active": true,
         "injury_status": null,
         "injury_notes": null,
-        "depth_chart_position": null,
-        "depth_chart_order": null,
+        "depth_chart_position": "RB",
+        "depth_chart_order": 5,
         "search_rank": 491
       },
       {
@@ -1306,21 +1319,8 @@
         "injury_status": null,
         "injury_notes": null,
         "depth_chart_position": "RB",
-        "depth_chart_order": 2,
-        "search_rank": 502
-      },
-      {
-        "player_id": "12471",
-        "name": "DJ Giddens",
-        "position": "RB",
-        "team": "IND",
-        "status": "Active",
-        "active": true,
-        "injury_status": null,
-        "injury_notes": null,
-        "depth_chart_position": "RB",
         "depth_chart_order": 3,
-        "search_rank": 503
+        "search_rank": 502
       }
     ],
     "WR": [
@@ -1607,7 +1607,7 @@
         "injury_status": "Out",
         "injury_notes": null,
         "depth_chart_position": "RWR",
-        "depth_chart_order": 8,
+        "depth_chart_order": 7,
         "search_rank": 179
       },
       {
@@ -2207,7 +2207,7 @@
         "injury_status": "IR",
         "injury_notes": null,
         "depth_chart_position": "TE",
-        "depth_chart_order": 5,
+        "depth_chart_order": 6,
         "search_rank": 295
       },
       {
@@ -2453,8 +2453,8 @@
         "active": true,
         "injury_status": null,
         "injury_notes": null,
-        "depth_chart_position": null,
-        "depth_chart_order": null,
+        "depth_chart_position": "TE",
+        "depth_chart_order": 7,
         "search_rank": 409
       },
       {
@@ -2571,7 +2571,7 @@
         "injury_status": null,
         "injury_notes": null,
         "depth_chart_position": "TE",
-        "depth_chart_order": 4,
+        "depth_chart_order": 3,
         "search_rank": 454
       },
       {
@@ -2672,9 +2672,9 @@
         "name": "Tyler Loop",
         "position": "K",
         "team": "BAL",
-        "status": "Inactive",
+        "status": "Active",
         "active": true,
-        "injury_status": "IR",
+        "injury_status": "Questionable",
         "injury_notes": null,
         "depth_chart_position": "K",
         "depth_chart_order": 1,
@@ -2690,7 +2690,7 @@
         "injury_status": "Questionable",
         "injury_notes": null,
         "depth_chart_position": "K",
-        "depth_chart_order": 1,
+        "depth_chart_order": 2,
         "search_rank": 151
       },
       {
@@ -2757,19 +2757,6 @@
         "depth_chart_position": "K",
         "depth_chart_order": 1,
         "search_rank": 214
-      },
-      {
-        "player_id": "7922",
-        "name": "Riley Patterson",
-        "position": "K",
-        "team": "BAL",
-        "status": "Active",
-        "active": true,
-        "injury_status": null,
-        "injury_notes": null,
-        "depth_chart_position": null,
-        "depth_chart_order": null,
-        "search_rank": 241
       },
       {
         "player_id": "11653",
@@ -2858,8 +2845,8 @@
         "active": true,
         "injury_status": null,
         "injury_notes": null,
-        "depth_chart_position": null,
-        "depth_chart_order": null,
+        "depth_chart_position": "K",
+        "depth_chart_order": 1,
         "search_rank": 326
       },
       {
@@ -2885,7 +2872,7 @@
         "injury_status": null,
         "injury_notes": null,
         "depth_chart_position": "K",
-        "depth_chart_order": 1,
+        "depth_chart_order": 2,
         "search_rank": 330
       },
       {
@@ -2910,8 +2897,8 @@
         "active": true,
         "injury_status": null,
         "injury_notes": null,
-        "depth_chart_position": null,
-        "depth_chart_order": null,
+        "depth_chart_position": "K",
+        "depth_chart_order": 1,
         "search_rank": 627
       },
       {
