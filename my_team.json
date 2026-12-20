@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:15:05.070712+00:00",
+  "generated_at": "2026-12-20T21:29:55.911236+00:00",
   "player_database_source": "cache",
   "schema_version": 4,
   "league_id": "1394662729981120512",
@@ -503,7 +503,7 @@
   "current_matchup": {
     "week": 15,
     "matchup_id": 1,
-    "my_points": 32.8,
+    "my_points": 100.58,
     "my_lineup": [
       {
         "slot": "QB",
@@ -654,7 +654,7 @@
       "roster_id": 2,
       "team_name": "Horsepower",
       "username": "MD1AZ",
-      "points": 27.0,
+      "points": 36.12,
       "lineup": [
         {
           "slot": "QB",
@@ -8445,7 +8445,7 @@
     {
       "week": 15,
       "result": "W",
-      "points": 32.8,
+      "points": 100.58,
       "lineup": [
         {
           "slot": "QB",
@@ -8462,7 +8462,7 @@
             "depth_chart_order": 1,
             "search_rank": 20
           },
-          "points": 0.0
+          "points": 19.78
         },
         {
           "slot": "RB",
@@ -8496,7 +8496,7 @@
             "depth_chart_order": 1,
             "search_rank": 27
           },
-          "points": 0.0
+          "points": 4.0
         },
         {
           "slot": "WR",
@@ -8547,7 +8547,7 @@
             "depth_chart_order": 1,
             "search_rank": 63
           },
-          "points": 0.0
+          "points": 20.4
         },
         {
           "slot": "FLEX",
@@ -8564,7 +8564,7 @@
             "depth_chart_order": 2,
             "search_rank": 36
           },
-          "points": 0.0
+          "points": 23.6
         },
         {
           "slot": "K",
@@ -8616,7 +8616,7 @@
             "depth_chart_order": 2,
             "search_rank": 110
           },
-          "points": 0.0
+          "points": 13.1
         },
         {
           "player": {
@@ -8632,7 +8632,7 @@
             "depth_chart_order": 1,
             "search_rank": 172
           },
-          "points": 0.0
+          "points": 2.9
         },
         {
           "player": {
@@ -8664,7 +8664,7 @@
             "depth_chart_order": 1,
             "search_rank": 199
           },
-          "points": 0.0
+          "points": 3.6
         },
         {
           "player": {
@@ -8680,7 +8680,7 @@
             "depth_chart_order": 1,
             "search_rank": 98
           },
-          "points": 0.0
+          "points": 8.6
         },
         {
           "player": {
@@ -8696,7 +8696,7 @@
             "depth_chart_order": 1,
             "search_rank": 89
           },
-          "points": 0.0
+          "points": 2.3
         },
         {
           "player": {
@@ -8712,14 +8712,14 @@
             "depth_chart_order": 1,
             "search_rank": 102
           },
-          "points": 0.0
+          "points": 12.9
         }
       ],
       "opponent": {
         "roster_id": 2,
         "team_name": "Horsepower",
         "username": "MD1AZ",
-        "points": 27.0,
+        "points": 36.12,
         "lineup": [
           {
             "slot": "QB",
@@ -8736,7 +8736,7 @@
               "depth_chart_order": 1,
               "search_rank": 210
             },
-            "points": 0.0
+            "points": -0.28
           },
           {
             "slot": "RB",
@@ -8770,7 +8770,7 @@
               "depth_chart_order": 1,
               "search_rank": 95
             },
-            "points": 0.0
+            "points": 1.4
           },
           {
             "slot": "WR",
@@ -8872,7 +8872,7 @@
               "depth_chart_order": null,
               "search_rank": null
             },
-            "points": 0.0
+            "points": 8.0
           }
         ],
         "bench": [
@@ -8922,7 +8922,7 @@
               "depth_chart_order": 1,
               "search_rank": 34
             },
-            "points": 0.0
+            "points": 14.4
           },
           {
             "player": {
@@ -8938,7 +8938,7 @@
               "depth_chart_order": 1,
               "search_rank": 148
             },
-            "points": 0.0
+            "points": 5.2
           },
           {
             "player": {

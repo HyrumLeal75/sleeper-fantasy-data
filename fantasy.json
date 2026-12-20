@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:15:05.070712+00:00",
+  "generated_at": "2026-12-20T21:29:55.911236+00:00",
   "player_database_source": "cache",
   "schema_version": 4,
   "league_id": "1394662729981120512",
@@ -78228,7 +78228,7 @@
       "my_result": {
         "week": 15,
         "result": "W",
-        "points": 32.8,
+        "points": 100.58,
         "lineup": [
           {
             "slot": "QB",
@@ -78245,7 +78245,7 @@
               "depth_chart_order": 1,
               "search_rank": 20
             },
-            "points": 0.0
+            "points": 19.78
           },
           {
             "slot": "RB",
@@ -78279,7 +78279,7 @@
               "depth_chart_order": 1,
               "search_rank": 27
             },
-            "points": 0.0
+            "points": 4.0
           },
           {
             "slot": "WR",
@@ -78330,7 +78330,7 @@
               "depth_chart_order": 1,
               "search_rank": 63
             },
-            "points": 0.0
+            "points": 20.4
           },
           {
             "slot": "FLEX",
@@ -78347,7 +78347,7 @@
               "depth_chart_order": 2,
               "search_rank": 36
             },
-            "points": 0.0
+            "points": 23.6
           },
           {
             "slot": "K",
@@ -78399,7 +78399,7 @@
               "depth_chart_order": 2,
               "search_rank": 110
             },
-            "points": 0.0
+            "points": 13.1
           },
           {
             "player": {
@@ -78415,7 +78415,7 @@
               "depth_chart_order": 1,
               "search_rank": 172
             },
-            "points": 0.0
+            "points": 2.9
           },
           {
             "player": {
@@ -78447,7 +78447,7 @@
               "depth_chart_order": 1,
               "search_rank": 199
             },
-            "points": 0.0
+            "points": 3.6
           },
           {
             "player": {
@@ -78463,7 +78463,7 @@
               "depth_chart_order": 1,
               "search_rank": 98
             },
-            "points": 0.0
+            "points": 8.6
           },
           {
             "player": {
@@ -78479,7 +78479,7 @@
               "depth_chart_order": 1,
               "search_rank": 89
             },
-            "points": 0.0
+            "points": 2.3
           },
           {
             "player": {
@@ -78495,14 +78495,14 @@
               "depth_chart_order": 1,
               "search_rank": 102
             },
-            "points": 0.0
+            "points": 12.9
           }
         ],
         "opponent": {
           "roster_id": 2,
           "team_name": "Horsepower",
           "username": "MD1AZ",
-          "points": 27.0,
+          "points": 36.12,
           "lineup": [
             {
               "slot": "QB",
@@ -78519,7 +78519,7 @@
                 "depth_chart_order": 1,
                 "search_rank": 210
               },
-              "points": 0.0
+              "points": -0.28
             },
             {
               "slot": "RB",
@@ -78553,7 +78553,7 @@
                 "depth_chart_order": 1,
                 "search_rank": 95
               },
-              "points": 0.0
+              "points": 1.4
             },
             {
               "slot": "WR",
@@ -78655,7 +78655,7 @@
                 "depth_chart_order": null,
                 "search_rank": null
               },
-              "points": 0.0
+              "points": 8.0
             }
           ],
           "bench": [
@@ -78705,7 +78705,7 @@
                 "depth_chart_order": 1,
                 "search_rank": 34
               },
-              "points": 0.0
+              "points": 14.4
             },
             {
               "player": {
@@ -78721,7 +78721,7 @@
                 "depth_chart_order": 1,
                 "search_rank": 148
               },
-              "points": 0.0
+              "points": 5.2
             },
             {
               "player": {
@@ -78766,7 +78766,7 @@
               "roster_id": 2,
               "team_name": "Horsepower",
               "username": "MD1AZ",
-              "points": 27.0,
+              "points": 36.12,
               "lineup": [
                 {
                   "slot": "QB",
@@ -78783,7 +78783,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 210
                   },
-                  "points": 0.0
+                  "points": -0.28
                 },
                 {
                   "slot": "RB",
@@ -78817,7 +78817,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 95
                   },
-                  "points": 0.0
+                  "points": 1.4
                 },
                 {
                   "slot": "WR",
@@ -78919,7 +78919,7 @@
                     "depth_chart_order": null,
                     "search_rank": null
                   },
-                  "points": 0.0
+                  "points": 8.0
                 }
               ],
               "bench": [
@@ -78969,7 +78969,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 34
                   },
-                  "points": 0.0
+                  "points": 14.4
                 },
                 {
                   "player": {
@@ -78985,7 +78985,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 148
                   },
-                  "points": 0.0
+                  "points": 5.2
                 },
                 {
                   "player": {
@@ -79025,7 +79025,7 @@
               "roster_id": 10,
               "team_name": "FearNando Mendoza",
               "username": "Hyrum75",
-              "points": 32.8,
+              "points": 100.58,
               "lineup": [
                 {
                   "slot": "QB",
@@ -79042,7 +79042,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 20
                   },
-                  "points": 0.0
+                  "points": 19.78
                 },
                 {
                   "slot": "RB",
@@ -79076,7 +79076,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 27
                   },
-                  "points": 0.0
+                  "points": 4.0
                 },
                 {
                   "slot": "WR",
@@ -79127,7 +79127,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 63
                   },
-                  "points": 0.0
+                  "points": 20.4
                 },
                 {
                   "slot": "FLEX",
@@ -79144,7 +79144,7 @@
                     "depth_chart_order": 2,
                     "search_rank": 36
                   },
-                  "points": 0.0
+                  "points": 23.6
                 },
                 {
                   "slot": "K",
@@ -79196,7 +79196,7 @@
                     "depth_chart_order": 2,
                     "search_rank": 110
                   },
-                  "points": 0.0
+                  "points": 13.1
                 },
                 {
                   "player": {
@@ -79212,7 +79212,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 172
                   },
-                  "points": 0.0
+                  "points": 2.9
                 },
                 {
                   "player": {
@@ -79244,7 +79244,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 199
                   },
-                  "points": 0.0
+                  "points": 3.6
                 },
                 {
                   "player": {
@@ -79260,7 +79260,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 98
                   },
-                  "points": 0.0
+                  "points": 8.6
                 },
                 {
                   "player": {
@@ -79276,7 +79276,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 89
                   },
-                  "points": 0.0
+                  "points": 2.3
                 },
                 {
                   "player": {
@@ -79292,7 +79292,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 102
                   },
-                  "points": 0.0
+                  "points": 12.9
                 }
               ]
             }
@@ -79305,7 +79305,7 @@
               "roster_id": 3,
               "team_name": "Acaríciame El Lombardi",
               "username": "FCD123",
-              "points": 21.5,
+              "points": 95.1,
               "lineup": [
                 {
                   "slot": "QB",
@@ -79373,7 +79373,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 4
                   },
-                  "points": 0.0
+                  "points": 29.1
                 },
                 {
                   "slot": "WR",
@@ -79390,7 +79390,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 27
                   },
-                  "points": 0.0
+                  "points": 21.4
                 },
                 {
                   "slot": "TE",
@@ -79424,7 +79424,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 14
                   },
-                  "points": 0.0
+                  "points": 11.1
                 },
                 {
                   "slot": "K",
@@ -79441,7 +79441,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 132
                   },
-                  "points": 0.0
+                  "points": 12.0
                 },
                 {
                   "slot": "DEF",
@@ -79476,7 +79476,7 @@
                     "depth_chart_order": 3,
                     "search_rank": 679
                   },
-                  "points": 0.0
+                  "points": 6.4
                 },
                 {
                   "player": {
@@ -79540,7 +79540,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 104
                   },
-                  "points": 0.0
+                  "points": 4.0
                 },
                 {
                   "player": {
@@ -79556,7 +79556,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 68
                   },
-                  "points": 0.0
+                  "points": 8.3
                 },
                 {
                   "player": {
@@ -79580,7 +79580,7 @@
               "roster_id": 8,
               "team_name": "This Is Our Year",
               "username": "juandelagarza",
-              "points": 62.7,
+              "points": 119.06,
               "lineup": [
                 {
                   "slot": "QB",
@@ -79597,7 +79597,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 116
                   },
-                  "points": 0.0
+                  "points": 22.76
                 },
                 {
                   "slot": "RB",
@@ -79614,7 +79614,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 66
                   },
-                  "points": 0.0
+                  "points": 28.0
                 },
                 {
                   "slot": "RB",
@@ -79699,7 +79699,7 @@
                     "depth_chart_order": 2,
                     "search_rank": 456
                   },
-                  "points": 0.0
+                  "points": 3.6
                 },
                 {
                   "slot": "K",
@@ -79716,7 +79716,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 630
                   },
-                  "points": 0.0
+                  "points": 2.0
                 },
                 {
                   "slot": "DEF",
@@ -79876,7 +79876,7 @@
               "roster_id": 4,
               "team_name": "ManuBro",
               "username": "ManuBro",
-              "points": 0.0,
+              "points": 62.9,
               "lineup": [
                 {
                   "slot": "QB",
@@ -79893,7 +79893,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 37
                   },
-                  "points": 0.0
+                  "points": 0.1
                 },
                 {
                   "slot": "RB",
@@ -79910,7 +79910,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 4
                   },
-                  "points": 0.0
+                  "points": 9.6
                 },
                 {
                   "slot": "RB",
@@ -79927,7 +79927,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 52
                   },
-                  "points": 0.0
+                  "points": 4.9
                 },
                 {
                   "slot": "WR",
@@ -79944,7 +79944,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 40
                   },
-                  "points": 0.0
+                  "points": 10.4
                 },
                 {
                   "slot": "WR",
@@ -79961,7 +79961,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 23
                   },
-                  "points": 0.0
+                  "points": 8.7
                 },
                 {
                   "slot": "TE",
@@ -79978,7 +79978,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 105
                   },
-                  "points": 0.0
+                  "points": 4.0
                 },
                 {
                   "slot": "FLEX",
@@ -79995,7 +79995,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 37
                   },
-                  "points": 0.0
+                  "points": 23.2
                 },
                 {
                   "slot": "K",
@@ -80012,7 +80012,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 355
                   },
-                  "points": 0.0
+                  "points": 2.0
                 },
                 {
                   "slot": "DEF",
@@ -80047,7 +80047,7 @@
                     "depth_chart_order": 2,
                     "search_rank": 135
                   },
-                  "points": 0.0
+                  "points": 1.2
                 },
                 {
                   "player": {
@@ -80063,7 +80063,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 105
                   },
-                  "points": 0.0
+                  "points": 4.6
                 },
                 {
                   "player": {
@@ -80079,7 +80079,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 38
                   },
-                  "points": 0.0
+                  "points": 4.1
                 },
                 {
                   "player": {
@@ -80111,7 +80111,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 194
                   },
-                  "points": 0.0
+                  "points": 4.0
                 },
                 {
                   "player": {
@@ -80151,7 +80151,7 @@
               "roster_id": 9,
               "team_name": "Jsgzz18",
               "username": "Jsgzz18",
-              "points": 42.58,
+              "points": 71.98,
               "lineup": [
                 {
                   "slot": "QB",
@@ -80185,7 +80185,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 30
                   },
-                  "points": 0.0
+                  "points": 0.6
                 },
                 {
                   "slot": "RB",
@@ -80236,7 +80236,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 111
                   },
-                  "points": 0.0
+                  "points": 5.6
                 },
                 {
                   "slot": "TE",
@@ -80270,7 +80270,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 690
                   },
-                  "points": 0.0
+                  "points": 12.2
                 },
                 {
                   "slot": "K",
@@ -80304,7 +80304,7 @@
                     "depth_chart_order": null,
                     "search_rank": null
                   },
-                  "points": 0.0
+                  "points": 11.0
                 }
               ],
               "bench": [
@@ -80370,7 +80370,7 @@
                     "depth_chart_order": 2,
                     "search_rank": 129
                   },
-                  "points": 0.0
+                  "points": 8.2
                 },
                 {
                   "player": {
@@ -80402,7 +80402,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 105
                   },
-                  "points": 0.0
+                  "points": 12.4
                 },
                 {
                   "player": {
@@ -80431,7 +80431,7 @@
               "roster_id": 6,
               "team_name": "ivasol",
               "username": "ivasol",
-              "points": 0.0,
+              "points": 107.38,
               "lineup": [
                 {
                   "slot": "QB",
@@ -80448,7 +80448,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 15
                   },
-                  "points": 0.0
+                  "points": 28.18
                 },
                 {
                   "slot": "RB",
@@ -80465,7 +80465,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 20
                   },
-                  "points": 0.0
+                  "points": 17.5
                 },
                 {
                   "slot": "RB",
@@ -80499,7 +80499,7 @@
                     "depth_chart_order": 2,
                     "search_rank": 132
                   },
-                  "points": 0.0
+                  "points": 4.8
                 },
                 {
                   "slot": "WR",
@@ -80516,7 +80516,7 @@
                     "depth_chart_order": 3,
                     "search_rank": 62
                   },
-                  "points": 0.0
+                  "points": 7.8
                 },
                 {
                   "slot": "TE",
@@ -80533,7 +80533,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 67
                   },
-                  "points": 0.0
+                  "points": 17.7
                 },
                 {
                   "slot": "FLEX",
@@ -80550,7 +80550,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 118
                   },
-                  "points": 0.0
+                  "points": 8.4
                 },
                 {
                   "slot": "K",
@@ -80567,7 +80567,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 199
                   },
-                  "points": 0.0
+                  "points": 10.0
                 },
                 {
                   "slot": "DEF",
@@ -80584,7 +80584,7 @@
                     "depth_chart_order": null,
                     "search_rank": null
                   },
-                  "points": 0.0
+                  "points": 13.0
                 }
               ],
               "bench": [
@@ -80618,7 +80618,7 @@
                     "depth_chart_order": 4,
                     "search_rank": 173
                   },
-                  "points": 0.0
+                  "points": 0.3
                 },
                 {
                   "player": {
@@ -80706,7 +80706,7 @@
               "roster_id": 7,
               "team_name": "Don Bitij",
               "username": "JorgeFdz",
-              "points": 54.8,
+              "points": 101.7,
               "lineup": [
                 {
                   "slot": "QB",
@@ -80757,7 +80757,7 @@
                     "depth_chart_order": 2,
                     "search_rank": 190
                   },
-                  "points": 0.0
+                  "points": 26.3
                 },
                 {
                   "slot": "WR",
@@ -80791,7 +80791,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 73
                   },
-                  "points": 0.0
+                  "points": 10.6
                 },
                 {
                   "slot": "TE",
@@ -80842,7 +80842,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 153
                   },
-                  "points": 0.0
+                  "points": 10.0
                 },
                 {
                   "slot": "DEF",
@@ -80925,7 +80925,7 @@
                     "depth_chart_order": 2,
                     "search_rank": 68
                   },
-                  "points": 0.0
+                  "points": 6.6
                 },
                 {
                   "player": {
@@ -80941,7 +80941,7 @@
                     "depth_chart_order": 3,
                     "search_rank": 125
                   },
-                  "points": 0.0
+                  "points": 5.4
                 },
                 {
                   "player": {
@@ -80973,7 +80973,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 137
                   },
-                  "points": 0.0
+                  "points": 1.9
                 }
               ]
             }
