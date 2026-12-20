@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T21:12:16.397057+00:00",
+  "generated_at": "2026-12-20T04:51:31.999597+00:00",
   "player_database_source": "cache",
   "schema_version": 4,
   "league_id": "1394662729981120512",
@@ -503,7 +503,7 @@
   "current_matchup": {
     "week": 15,
     "matchup_id": 1,
-    "my_points": 8.6,
+    "my_points": 32.8,
     "my_lineup": [
       {
         "slot": "QB",
@@ -654,7 +654,7 @@
       "roster_id": 2,
       "team_name": "Horsepower",
       "username": "MD1AZ",
-      "points": 9.5,
+      "points": 27.0,
       "lineup": [
         {
           "slot": "QB",
@@ -8444,8 +8444,8 @@
     },
     {
       "week": 15,
-      "result": "L",
-      "points": 8.6,
+      "result": "W",
+      "points": 32.8,
       "lineup": [
         {
           "slot": "QB",
@@ -8530,7 +8530,7 @@
             "depth_chart_order": 1,
             "search_rank": 65
           },
-          "points": 0.0
+          "points": 17.2
         },
         {
           "slot": "TE",
@@ -8598,7 +8598,7 @@
             "depth_chart_order": null,
             "search_rank": null
           },
-          "points": 0.0
+          "points": 7.0
         }
       ],
       "bench": [
@@ -8719,7 +8719,7 @@
         "roster_id": 2,
         "team_name": "Horsepower",
         "username": "MD1AZ",
-        "points": 9.5,
+        "points": 27.0,
         "lineup": [
           {
             "slot": "QB",
@@ -8787,7 +8787,7 @@
               "depth_chart_order": 1,
               "search_rank": 6
             },
-            "points": 0.0
+            "points": 17.5
           },
           {
             "slot": "WR",
