@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-22T00:27:13.541194+00:00",
+  "generated_at": "2026-12-22T13:53:28.679712+00:00",
   "player_database_source": "cache",
   "schema_version": 4,
   "league_id": "1394662729981120512",
   "season": "2026",
-  "current_week": 15,
+  "current_week": 16,
   "league": {
     "name": "Ares Fantasy est.2016",
     "status": "post_season",
@@ -45,7 +45,7 @@
       "playoff_type": 0,
       "taxi_slots": 0,
       "sub_start_time_eligibility": 0,
-      "last_scored_leg": 14,
+      "last_scored_leg": 15,
       "daily_waivers_days": 5461,
       "sub_lock_if_starter_active": 0,
       "playoff_week_start": 15,
@@ -78502,7 +78502,7 @@
           "roster_id": 2,
           "team_name": "Horsepower",
           "username": "MD1AZ",
-          "points": 92.14,
+          "points": 106.04,
           "lineup": [
             {
               "slot": "QB",
@@ -78587,7 +78587,7 @@
                 "depth_chart_order": 1,
                 "search_rank": 30
               },
-              "points": 0.0
+              "points": 2.7
             },
             {
               "slot": "TE",
@@ -78604,7 +78604,7 @@
                 "depth_chart_order": 1,
                 "search_rank": 89
               },
-              "points": 0.0
+              "points": 11.2
             },
             {
               "slot": "FLEX",
@@ -78766,7 +78766,7 @@
               "roster_id": 2,
               "team_name": "Horsepower",
               "username": "MD1AZ",
-              "points": 92.14,
+              "points": 106.04,
               "lineup": [
                 {
                   "slot": "QB",
@@ -78851,7 +78851,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 30
                   },
-                  "points": 0.0
+                  "points": 2.7
                 },
                 {
                   "slot": "TE",
@@ -78868,7 +78868,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 89
                   },
-                  "points": 0.0
+                  "points": 11.2
                 },
                 {
                   "slot": "FLEX",
@@ -79305,7 +79305,7 @@
               "roster_id": 3,
               "team_name": "Acaríciame El Lombardi",
               "username": "FCD123",
-              "points": 96.1,
+              "points": 129.36,
               "lineup": [
                 {
                   "slot": "QB",
@@ -79322,7 +79322,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 39
                   },
-                  "points": 0.0
+                  "points": 6.46
                 },
                 {
                   "slot": "RB",
@@ -79339,7 +79339,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 19
                   },
-                  "points": 0.0
+                  "points": 26.8
                 },
                 {
                   "slot": "RB",
@@ -79572,7 +79572,7 @@
                     "depth_chart_order": 2,
                     "search_rank": 111
                   },
-                  "points": 0.0
+                  "points": 1.6
                 }
               ]
             },
@@ -79876,7 +79876,7 @@
               "roster_id": 4,
               "team_name": "ManuBro",
               "username": "ManuBro",
-              "points": 92.84,
+              "points": 98.84,
               "lineup": [
                 {
                   "slot": "QB",
@@ -80029,7 +80029,7 @@
                     "depth_chart_order": null,
                     "search_rank": null
                   },
-                  "points": 0.0
+                  "points": 6.0
                 }
               ],
               "bench": [
@@ -80127,7 +80127,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 117
                   },
-                  "points": 0.0
+                  "points": 5.7
                 },
                 {
                   "player": {
@@ -80151,7 +80151,7 @@
               "roster_id": 9,
               "team_name": "Jsgzz18",
               "username": "Jsgzz18",
-              "points": 100.58,
+              "points": 139.98,
               "lineup": [
                 {
                   "slot": "QB",
@@ -80202,7 +80202,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 58
                   },
-                  "points": 0.0
+                  "points": 16.4
                 },
                 {
                   "slot": "WR",
@@ -80253,7 +80253,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 92
                   },
-                  "points": 0.0
+                  "points": 15.0
                 },
                 {
                   "slot": "FLEX",
@@ -80287,7 +80287,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 660
                   },
-                  "points": 0.0
+                  "points": 8.0
                 },
                 {
                   "slot": "DEF",
@@ -80418,7 +80418,7 @@
                     "depth_chart_order": 3,
                     "search_rank": 484
                   },
-                  "points": 0.0
+                  "points": 4.5
                 }
               ]
             }
@@ -81240,6 +81240,12 @@
           "waiver_bid": null
         }
       ]
+    },
+    {
+      "week": 16,
+      "my_result": null,
+      "matchups": [],
+      "transactions": []
     }
   ]
 }
