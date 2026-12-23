@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T05:52:58.704661+00:00",
+  "generated_at": "2026-12-23T13:37:51.089542+00:00",
   "player_database_source": "cache",
   "schema_version": 4,
   "league_id": "1394662729981120512",
@@ -123,19 +123,6 @@
         "depth_chart_position": "QB",
         "depth_chart_order": 3,
         "search_rank": 89
-      },
-      {
-        "player_id": "13269",
-        "name": "Fernando Mendoza",
-        "position": "QB",
-        "team": "LV",
-        "status": "Active",
-        "active": true,
-        "injury_status": null,
-        "injury_notes": null,
-        "depth_chart_position": "QB",
-        "depth_chart_order": 1,
-        "search_rank": 108
       },
       {
         "player_id": "8161",
@@ -669,6 +656,19 @@
         "depth_chart_position": "QB",
         "depth_chart_order": 5,
         "search_rank": 577
+      },
+      {
+        "player_id": "10983",
+        "name": "Sean Clifford",
+        "position": "QB",
+        "team": "CIN",
+        "status": "Active",
+        "active": true,
+        "injury_status": null,
+        "injury_notes": null,
+        "depth_chart_position": null,
+        "depth_chart_order": null,
+        "search_rank": 588
       }
     ],
     "RB": [
@@ -697,19 +697,6 @@
         "depth_chart_position": "RB",
         "depth_chart_order": 2,
         "search_rank": 65
-      },
-      {
-        "player_id": "8154",
-        "name": "Brian Robinson Jr.",
-        "position": "RB",
-        "team": "ATL",
-        "status": "Active",
-        "active": true,
-        "injury_status": null,
-        "injury_notes": null,
-        "depth_chart_position": "RB",
-        "depth_chart_order": 2,
-        "search_rank": 80
       },
       {
         "player_id": "7567",
@@ -855,19 +842,6 @@
         "search_rank": 157
       },
       {
-        "player_id": "11435",
-        "name": "Emanuel Wilson",
-        "position": "RB",
-        "team": "SEA",
-        "status": "Active",
-        "active": true,
-        "injury_status": null,
-        "injury_notes": null,
-        "depth_chart_position": "RB",
-        "depth_chart_order": 2,
-        "search_rank": 161
-      },
-      {
         "player_id": "13414",
         "name": "Kaelon Black",
         "position": "RB",
@@ -998,19 +972,6 @@
         "search_rank": 189
       },
       {
-        "player_id": "5995",
-        "name": "Justice Hill",
-        "position": "RB",
-        "team": "BAL",
-        "status": "Active",
-        "active": true,
-        "injury_status": "Questionable",
-        "injury_notes": null,
-        "depth_chart_position": "RB",
-        "depth_chart_order": 2,
-        "search_rank": 220
-      },
-      {
         "player_id": "12467",
         "name": "Jordan James",
         "position": "RB",
@@ -1139,6 +1100,19 @@
         "depth_chart_position": null,
         "depth_chart_order": null,
         "search_rank": 384
+      },
+      {
+        "player_id": "12495",
+        "name": "Ollie Gordon II",
+        "position": "RB",
+        "team": "MIA",
+        "status": "Active",
+        "active": true,
+        "injury_status": "Out",
+        "injury_notes": "Soreness",
+        "depth_chart_position": "RB",
+        "depth_chart_order": 1,
+        "search_rank": 385
       },
       {
         "player_id": "13302",
@@ -1321,6 +1295,32 @@
         "depth_chart_position": "RB",
         "depth_chart_order": 2,
         "search_rank": 502
+      },
+      {
+        "player_id": "12471",
+        "name": "DJ Giddens",
+        "position": "RB",
+        "team": "IND",
+        "status": "Active",
+        "active": true,
+        "injury_status": null,
+        "injury_notes": null,
+        "depth_chart_position": "RB",
+        "depth_chart_order": 3,
+        "search_rank": 503
+      },
+      {
+        "player_id": "12969",
+        "name": "Lan Larison",
+        "position": "RB",
+        "team": "NE",
+        "status": "Active",
+        "active": true,
+        "injury_status": null,
+        "injury_notes": null,
+        "depth_chart_position": "RB",
+        "depth_chart_order": 3,
+        "search_rank": 506
       }
     ],
     "WR": [
@@ -1650,19 +1650,6 @@
         "search_rank": 184
       },
       {
-        "player_id": "12499",
-        "name": "Elic Ayomanor",
-        "position": "WR",
-        "team": "TEN",
-        "status": "Active",
-        "active": true,
-        "injury_status": null,
-        "injury_notes": null,
-        "depth_chart_position": "LWR",
-        "depth_chart_order": 2,
-        "search_rank": 185
-      },
-      {
         "player_id": "13320",
         "name": "Zachariah Branch",
         "position": "WR",
@@ -1778,6 +1765,19 @@
         "depth_chart_position": "LWR",
         "depth_chart_order": 2,
         "search_rank": 197
+      },
+      {
+        "player_id": "11783",
+        "name": "Ryan Flournoy",
+        "position": "WR",
+        "team": "DAL",
+        "status": "Active",
+        "active": true,
+        "injury_status": null,
+        "injury_notes": null,
+        "depth_chart_position": "SWR",
+        "depth_chart_order": 3,
+        "search_rank": 199
       },
       {
         "player_id": "12497",
@@ -2003,6 +2003,19 @@
         "search_rank": 96
       },
       {
+        "player_id": "5001",
+        "name": "Dalton Schultz",
+        "position": "TE",
+        "team": "HOU",
+        "status": "Active",
+        "active": true,
+        "injury_status": null,
+        "injury_notes": null,
+        "depth_chart_position": "TE",
+        "depth_chart_order": 1,
+        "search_rank": 98
+      },
+      {
         "player_id": "11603",
         "name": "AJ Barner",
         "position": "TE",
@@ -2163,6 +2176,19 @@
         "name": "Greg Dulcich",
         "position": "TE",
         "team": "MIA",
+        "status": "Active",
+        "active": true,
+        "injury_status": null,
+        "injury_notes": null,
+        "depth_chart_position": "TE",
+        "depth_chart_order": 1,
+        "search_rank": 230
+      },
+      {
+        "player_id": "7600",
+        "name": "Pat Freiermuth",
+        "position": "TE",
+        "team": "PIT",
         "status": "Active",
         "active": true,
         "injury_status": null,
@@ -2599,32 +2625,6 @@
         "depth_chart_position": "TE",
         "depth_chart_order": 1,
         "search_rank": 462
-      },
-      {
-        "player_id": "11371",
-        "name": "Julian Hill",
-        "position": "TE",
-        "team": "NE",
-        "status": "Inactive",
-        "active": true,
-        "injury_status": "IR",
-        "injury_notes": null,
-        "depth_chart_position": "TE",
-        "depth_chart_order": 5,
-        "search_rank": 462
-      },
-      {
-        "player_id": "9479",
-        "name": "Darnell Washington",
-        "position": "TE",
-        "team": "PIT",
-        "status": "Active",
-        "active": true,
-        "injury_status": null,
-        "injury_notes": null,
-        "depth_chart_position": "TE",
-        "depth_chart_order": 2,
-        "search_rank": 471
       }
     ],
     "K": [
@@ -2653,19 +2653,6 @@
         "depth_chart_position": "K",
         "depth_chart_order": 1,
         "search_rank": 119
-      },
-      {
-        "player_id": "2747",
-        "name": "Jason Myers",
-        "position": "K",
-        "team": "SEA",
-        "status": "Active",
-        "active": true,
-        "injury_status": null,
-        "injury_notes": null,
-        "depth_chart_position": "K",
-        "depth_chart_order": 1,
-        "search_rank": 124
       },
       {
         "player_id": "12711",
@@ -2744,6 +2731,19 @@
         "depth_chart_position": "K",
         "depth_chart_order": 1,
         "search_rank": 177
+      },
+      {
+        "player_id": "2020",
+        "name": "Cairo Santos",
+        "position": "K",
+        "team": "CHI",
+        "status": "Active",
+        "active": true,
+        "injury_status": null,
+        "injury_notes": null,
+        "depth_chart_position": "K",
+        "depth_chart_order": 1,
+        "search_rank": 190
       },
       {
         "player_id": "4195",
@@ -3099,6 +3099,19 @@
         "search_rank": null
       },
       {
+        "player_id": "GB",
+        "name": "Packers",
+        "position": "DEF",
+        "team": "GB",
+        "status": null,
+        "active": true,
+        "injury_status": null,
+        "injury_notes": null,
+        "depth_chart_position": null,
+        "depth_chart_order": null,
+        "search_rank": null
+      },
+      {
         "player_id": "CAR",
         "name": "Panthers",
         "position": "DEF",
@@ -3164,23 +3177,10 @@
         "search_rank": null
       },
       {
-        "player_id": "NO",
-        "name": "Saints",
+        "player_id": "PIT",
+        "name": "Steelers",
         "position": "DEF",
-        "team": "NO",
-        "status": null,
-        "active": true,
-        "injury_status": null,
-        "injury_notes": null,
-        "depth_chart_position": null,
-        "depth_chart_order": null,
-        "search_rank": null
-      },
-      {
-        "player_id": "HOU",
-        "name": "Texans",
-        "position": "DEF",
-        "team": "HOU",
+        "team": "PIT",
         "status": null,
         "active": true,
         "injury_status": null,

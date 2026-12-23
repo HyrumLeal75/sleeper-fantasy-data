@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T05:52:58.704661+00:00",
+  "generated_at": "2026-12-23T13:37:51.089542+00:00",
   "player_database_source": "cache",
   "schema_version": 4,
   "league_id": "1394662729981120512",
@@ -74,7 +74,7 @@
       "trade_review_days": 0,
       "bench_lock": 1,
       "offseason_adds": 0,
-      "leg": 15,
+      "leg": 16,
       "reserve_slots": 2,
       "reserve_allow_cov": 0,
       "daily_waivers_last_ran": 28
@@ -163,7 +163,7 @@
       "ties": 0,
       "points_for": 1854.72,
       "points_against": 1700.6,
-      "waiver_position": 7
+      "waiver_position": 12
     },
     {
       "rank": 3,
@@ -175,7 +175,7 @@
       "ties": 0,
       "points_for": 1848.86,
       "points_against": 1652.64,
-      "waiver_position": 10
+      "waiver_position": 8
     },
     {
       "rank": 4,
@@ -187,7 +187,7 @@
       "ties": 0,
       "points_for": 1829.74,
       "points_against": 1766.16,
-      "waiver_position": 12
+      "waiver_position": 9
     },
     {
       "rank": 5,
@@ -199,7 +199,7 @@
       "ties": 0,
       "points_for": 1820.58,
       "points_against": 1813.96,
-      "waiver_position": 9
+      "waiver_position": 10
     },
     {
       "rank": 6,
@@ -271,7 +271,7 @@
       "ties": 0,
       "points_for": 1680.5,
       "points_against": 1887.32,
-      "waiver_position": 8
+      "waiver_position": 7
     },
     {
       "rank": 12,
@@ -319,23 +319,23 @@
     },
     {
       "waiver_position": 7,
-      "roster_id": 1,
-      "team_name": "El Guajolote Macias"
-    },
-    {
-      "waiver_position": 8,
       "roster_id": 5,
       "team_name": "Burros Negros"
     },
     {
+      "waiver_position": 8,
+      "roster_id": 4,
+      "team_name": "ManuBro"
+    },
+    {
       "waiver_position": 9,
-      "roster_id": 10,
-      "team_name": "FearNando Mendoza"
+      "roster_id": 2,
+      "team_name": "Horsepower"
     },
     {
       "waiver_position": 10,
-      "roster_id": 4,
-      "team_name": "ManuBro"
+      "roster_id": 10,
+      "team_name": "FearNando Mendoza"
     },
     {
       "waiver_position": 11,
@@ -344,8 +344,8 @@
     },
     {
       "waiver_position": 12,
-      "roster_id": 2,
-      "team_name": "Horsepower"
+      "roster_id": 1,
+      "team_name": "El Guajolote Macias"
     }
   ],
   "teams": [
@@ -361,7 +361,7 @@
         "points_for": 1854.72,
         "points_against": 1700.6
       },
-      "waiver_position": 7,
+      "waiver_position": 12,
       "lineup": [
         {
           "slot": "QB",
@@ -478,28 +478,28 @@
         {
           "slot": "K",
           "player": {
-            "player_id": "2020",
-            "name": "Cairo Santos",
-            "position": "K",
-            "team": "CHI",
-            "status": "Active",
-            "active": true,
+            "player_id": "0",
+            "name": "0",
+            "position": null,
+            "team": null,
+            "status": null,
+            "active": null,
             "injury_status": null,
             "injury_notes": null,
-            "depth_chart_position": "K",
-            "depth_chart_order": 1,
-            "search_rank": 190
+            "depth_chart_position": null,
+            "depth_chart_order": null,
+            "search_rank": null
           }
         },
         {
           "slot": "DEF",
           "player": {
-            "player_id": "PIT",
-            "name": "Steelers",
-            "position": "DEF",
-            "team": "PIT",
+            "player_id": "0",
+            "name": "0",
+            "position": null,
+            "team": null,
             "status": null,
-            "active": true,
+            "active": null,
             "injury_status": null,
             "injury_notes": null,
             "depth_chart_position": null,
@@ -523,6 +523,19 @@
           "search_rank": 32
         },
         {
+          "player_id": "12499",
+          "name": "Elic Ayomanor",
+          "position": "WR",
+          "team": "TEN",
+          "status": "Active",
+          "active": true,
+          "injury_status": null,
+          "injury_notes": null,
+          "depth_chart_position": "LWR",
+          "depth_chart_order": 2,
+          "search_rank": 185
+        },
+        {
           "player_id": "12787",
           "name": "Josh Williams",
           "position": "RB",
@@ -534,6 +547,19 @@
           "depth_chart_position": "RB",
           "depth_chart_order": 3,
           "search_rank": 655
+        },
+        {
+          "player_id": "13269",
+          "name": "Fernando Mendoza",
+          "position": "QB",
+          "team": "LV",
+          "status": "Active",
+          "active": true,
+          "injury_status": null,
+          "injury_notes": null,
+          "depth_chart_position": "QB",
+          "depth_chart_order": 1,
+          "search_rank": 108
         },
         {
           "player_id": "1479",
@@ -549,6 +575,19 @@
           "search_rank": 180
         },
         {
+          "player_id": "2747",
+          "name": "Jason Myers",
+          "position": "K",
+          "team": "SEA",
+          "status": "Active",
+          "active": true,
+          "injury_status": null,
+          "injury_notes": null,
+          "depth_chart_position": "K",
+          "depth_chart_order": 1,
+          "search_rank": 124
+        },
+        {
           "player_id": "7002",
           "name": "Juwan Johnson",
           "position": "TE",
@@ -560,6 +599,19 @@
           "depth_chart_position": "TE",
           "depth_chart_order": 1,
           "search_rank": 103
+        },
+        {
+          "player_id": "HOU",
+          "name": "Texans",
+          "position": "DEF",
+          "team": "HOU",
+          "status": null,
+          "active": true,
+          "injury_status": null,
+          "injury_notes": null,
+          "depth_chart_position": null,
+          "depth_chart_order": null,
+          "search_rank": null
         }
       ],
       "reserve": [
@@ -619,6 +671,19 @@
           "search_rank": 32
         },
         {
+          "player_id": "12499",
+          "name": "Elic Ayomanor",
+          "position": "WR",
+          "team": "TEN",
+          "status": "Active",
+          "active": true,
+          "injury_status": null,
+          "injury_notes": null,
+          "depth_chart_position": "LWR",
+          "depth_chart_order": 2,
+          "search_rank": 185
+        },
+        {
           "player_id": "12512",
           "name": "Quinshon Judkins",
           "position": "RB",
@@ -658,6 +723,19 @@
           "search_rank": 655
         },
         {
+          "player_id": "13269",
+          "name": "Fernando Mendoza",
+          "position": "QB",
+          "team": "LV",
+          "status": "Active",
+          "active": true,
+          "injury_status": null,
+          "injury_notes": null,
+          "depth_chart_position": "QB",
+          "depth_chart_order": 1,
+          "search_rank": 108
+        },
+        {
           "player_id": "13345",
           "name": "Jonah Coleman",
           "position": "RB",
@@ -684,17 +762,17 @@
           "search_rank": 180
         },
         {
-          "player_id": "2020",
-          "name": "Cairo Santos",
+          "player_id": "2747",
+          "name": "Jason Myers",
           "position": "K",
-          "team": "CHI",
+          "team": "SEA",
           "status": "Active",
           "active": true,
           "injury_status": null,
           "injury_notes": null,
           "depth_chart_position": "K",
           "depth_chart_order": 1,
-          "search_rank": 190
+          "search_rank": 124
         },
         {
           "player_id": "4983",
@@ -775,10 +853,10 @@
           "search_rank": 64
         },
         {
-          "player_id": "PIT",
-          "name": "Steelers",
+          "player_id": "HOU",
+          "name": "Texans",
           "position": "DEF",
-          "team": "PIT",
+          "team": "HOU",
           "status": null,
           "active": true,
           "injury_status": null,
@@ -801,7 +879,7 @@
         "points_for": 1829.74,
         "points_against": 1766.16
       },
-      "waiver_position": 12,
+      "waiver_position": 9,
       "lineup": [
         {
           "slot": "QB",
@@ -838,17 +916,17 @@
         {
           "slot": "RB2",
           "player": {
-            "player_id": "12533",
-            "name": "Jacory Croskey-Merritt",
+            "player_id": "7543",
+            "name": "Travis Etienne Jr.",
             "position": "RB",
-            "team": "WAS",
+            "team": "NO",
             "status": "Active",
             "active": true,
-            "injury_status": "Questionable",
+            "injury_status": null,
             "injury_notes": null,
             "depth_chart_position": "RB",
             "depth_chart_order": 1,
-            "search_rank": 95
+            "search_rank": 34
           }
         },
         {
@@ -870,17 +948,17 @@
         {
           "slot": "WR2",
           "player": {
-            "player_id": "10229",
-            "name": "Rashee Rice",
+            "player_id": "9756",
+            "name": "Jordan Addison",
             "position": "WR",
-            "team": "KC",
+            "team": "MIN",
             "status": "Active",
             "active": true,
             "injury_status": null,
             "injury_notes": null,
             "depth_chart_position": "SWR",
-            "depth_chart_order": 1,
-            "search_rank": 30
+            "depth_chart_order": 2,
+            "search_rank": 99
           }
         },
         {
@@ -902,17 +980,17 @@
         {
           "slot": "FLEX",
           "player": {
-            "player_id": "5872",
-            "name": "Deebo Samuel Sr.",
-            "position": "WR",
-            "team": "SF",
+            "player_id": "5995",
+            "name": "Justice Hill",
+            "position": "RB",
+            "team": "BAL",
             "status": "Active",
             "active": true,
             "injury_status": "Questionable",
             "injury_notes": null,
-            "depth_chart_position": "SWR",
+            "depth_chart_position": "RB",
             "depth_chart_order": 2,
-            "search_rank": 130
+            "search_rank": 220
           }
         },
         {
@@ -934,10 +1012,10 @@
         {
           "slot": "DEF",
           "player": {
-            "player_id": "GB",
-            "name": "Packers",
+            "player_id": "NO",
+            "name": "Saints",
             "position": "DEF",
-            "team": "GB",
+            "team": "NO",
             "status": null,
             "active": true,
             "injury_status": null,
@@ -950,17 +1028,30 @@
       ],
       "bench": [
         {
-          "player_id": "11729",
-          "name": "Sione Vaki",
-          "position": "RB",
-          "team": "DET",
+          "player_id": "10229",
+          "name": "Rashee Rice",
+          "position": "WR",
+          "team": "KC",
           "status": "Active",
           "active": true,
-          "injury_status": "Out",
+          "injury_status": null,
+          "injury_notes": null,
+          "depth_chart_position": "SWR",
+          "depth_chart_order": 1,
+          "search_rank": 30
+        },
+        {
+          "player_id": "12533",
+          "name": "Jacory Croskey-Merritt",
+          "position": "RB",
+          "team": "WAS",
+          "status": "Active",
+          "active": true,
+          "injury_status": "Questionable",
           "injury_notes": null,
           "depth_chart_position": "RB",
-          "depth_chart_order": 2,
-          "search_rank": 527
+          "depth_chart_order": 1,
+          "search_rank": 95
         },
         {
           "player_id": "4199",
@@ -976,17 +1067,17 @@
           "search_rank": 85
         },
         {
-          "player_id": "7543",
-          "name": "Travis Etienne Jr.",
-          "position": "RB",
-          "team": "NO",
+          "player_id": "5872",
+          "name": "Deebo Samuel Sr.",
+          "position": "WR",
+          "team": "SF",
           "status": "Active",
           "active": true,
-          "injury_status": null,
+          "injury_status": "Questionable",
           "injury_notes": null,
-          "depth_chart_position": "RB",
-          "depth_chart_order": 1,
-          "search_rank": 34
+          "depth_chart_position": "SWR",
+          "depth_chart_order": 2,
+          "search_rank": 130
         },
         {
           "player_id": "8111",
@@ -1013,19 +1104,6 @@
           "depth_chart_position": "RB",
           "depth_chart_order": 2,
           "search_rank": 13
-        },
-        {
-          "player_id": "9756",
-          "name": "Jordan Addison",
-          "position": "WR",
-          "team": "MIN",
-          "status": "Active",
-          "active": true,
-          "injury_status": null,
-          "injury_notes": null,
-          "depth_chart_position": "SWR",
-          "depth_chart_order": 2,
-          "search_rank": 99
         }
       ],
       "reserve": [],
@@ -1056,19 +1134,6 @@
           "depth_chart_position": "RB",
           "depth_chart_order": 1,
           "search_rank": 68
-        },
-        {
-          "player_id": "11729",
-          "name": "Sione Vaki",
-          "position": "RB",
-          "team": "DET",
-          "status": "Active",
-          "active": true,
-          "injury_status": "Out",
-          "injury_notes": null,
-          "depth_chart_position": "RB",
-          "depth_chart_order": 2,
-          "search_rank": 527
         },
         {
           "player_id": "12533",
@@ -1149,6 +1214,19 @@
           "search_rank": 130
         },
         {
+          "player_id": "5995",
+          "name": "Justice Hill",
+          "position": "RB",
+          "team": "BAL",
+          "status": "Active",
+          "active": true,
+          "injury_status": "Questionable",
+          "injury_notes": null,
+          "depth_chart_position": "RB",
+          "depth_chart_order": 2,
+          "search_rank": 220
+        },
+        {
           "player_id": "7543",
           "name": "Travis Etienne Jr.",
           "position": "RB",
@@ -1214,10 +1292,10 @@
           "search_rank": 99
         },
         {
-          "player_id": "GB",
-          "name": "Packers",
+          "player_id": "NO",
+          "name": "Saints",
           "position": "DEF",
-          "team": "GB",
+          "team": "NO",
           "status": null,
           "active": true,
           "injury_status": null,
@@ -1706,7 +1784,7 @@
         "points_for": 1848.86,
         "points_against": 1652.64
       },
-      "waiver_position": 10,
+      "waiver_position": 8,
       "lineup": [
         {
           "slot": "QB",
@@ -2172,7 +2250,7 @@
         "points_for": 1680.5,
         "points_against": 1887.32
       },
-      "waiver_position": 8,
+      "waiver_position": 7,
       "lineup": [
         {
           "slot": "QB",
@@ -4528,22 +4606,22 @@
         "points_for": 1820.58,
         "points_against": 1813.96
       },
-      "waiver_position": 9,
+      "waiver_position": 10,
       "lineup": [
         {
           "slot": "QB",
           "player": {
-            "player_id": "11566",
-            "name": "Jayden Daniels",
+            "player_id": "9758",
+            "name": "C.J. Stroud",
             "position": "QB",
-            "team": "WAS",
+            "team": "HOU",
             "status": "Active",
             "active": true,
-            "injury_status": "Questionable",
+            "injury_status": null,
             "injury_notes": null,
             "depth_chart_position": "QB",
             "depth_chart_order": 1,
-            "search_rank": 20
+            "search_rank": 102
           }
         },
         {
@@ -4597,17 +4675,17 @@
         {
           "slot": "WR2",
           "player": {
-            "player_id": "11620",
-            "name": "Rome Odunze",
+            "player_id": "6801",
+            "name": "Tee Higgins",
             "position": "WR",
-            "team": "CHI",
+            "team": "CIN",
             "status": "Active",
             "active": true,
             "injury_status": null,
             "injury_notes": null,
-            "depth_chart_position": "LWR",
-            "depth_chart_order": 1,
-            "search_rank": 65
+            "depth_chart_position": "RWR",
+            "depth_chart_order": 2,
+            "search_rank": 36
           }
         },
         {
@@ -4629,17 +4707,17 @@
         {
           "slot": "FLEX",
           "player": {
-            "player_id": "6801",
-            "name": "Tee Higgins",
+            "player_id": "12492",
+            "name": "Pat Bryant",
             "position": "WR",
-            "team": "CIN",
+            "team": "DEN",
             "status": "Active",
             "active": true,
             "injury_status": null,
             "injury_notes": null,
-            "depth_chart_position": "RWR",
-            "depth_chart_order": 2,
-            "search_rank": 36
+            "depth_chart_position": "SWR",
+            "depth_chart_order": 1,
+            "search_rank": 172
           }
         },
         {
@@ -4677,6 +4755,32 @@
       ],
       "bench": [
         {
+          "player_id": "11566",
+          "name": "Jayden Daniels",
+          "position": "QB",
+          "team": "WAS",
+          "status": "Active",
+          "active": true,
+          "injury_status": "Questionable",
+          "injury_notes": null,
+          "depth_chart_position": "QB",
+          "depth_chart_order": 1,
+          "search_rank": 20
+        },
+        {
+          "player_id": "11620",
+          "name": "Rome Odunze",
+          "position": "WR",
+          "team": "CHI",
+          "status": "Active",
+          "active": true,
+          "injury_status": null,
+          "injury_notes": null,
+          "depth_chart_position": "LWR",
+          "depth_chart_order": 1,
+          "search_rank": 65
+        },
+        {
           "player_id": "11655",
           "name": "Tyrone Tracy Jr.",
           "position": "RB",
@@ -4688,19 +4792,6 @@
           "depth_chart_position": "RB",
           "depth_chart_order": 2,
           "search_rank": 110
-        },
-        {
-          "player_id": "12492",
-          "name": "Pat Bryant",
-          "position": "WR",
-          "team": "DEN",
-          "status": "Active",
-          "active": true,
-          "injury_status": null,
-          "injury_notes": null,
-          "depth_chart_position": "SWR",
-          "depth_chart_order": 1,
-          "search_rank": 172
         },
         {
           "player_id": "13296",
@@ -4716,19 +4807,6 @@
           "search_rank": 199
         },
         {
-          "player_id": "5001",
-          "name": "Dalton Schultz",
-          "position": "TE",
-          "team": "HOU",
-          "status": "Active",
-          "active": true,
-          "injury_status": null,
-          "injury_notes": null,
-          "depth_chart_position": "TE",
-          "depth_chart_order": 1,
-          "search_rank": 98
-        },
-        {
           "player_id": "8132",
           "name": "Tyler Allgeier",
           "position": "RB",
@@ -4742,34 +4820,20 @@
           "search_rank": 89
         },
         {
-          "player_id": "9758",
-          "name": "C.J. Stroud",
-          "position": "QB",
-          "team": "HOU",
+          "player_id": "8154",
+          "name": "Brian Robinson Jr.",
+          "position": "RB",
+          "team": "ATL",
           "status": "Active",
           "active": true,
           "injury_status": null,
           "injury_notes": null,
-          "depth_chart_position": "QB",
-          "depth_chart_order": 1,
-          "search_rank": 102
-        }
-      ],
-      "reserve": [
-        {
-          "player_id": "12495",
-          "name": "Ollie Gordon II",
-          "position": "RB",
-          "team": "MIA",
-          "status": "Active",
-          "active": true,
-          "injury_status": "Out",
-          "injury_notes": "Soreness",
           "depth_chart_position": "RB",
-          "depth_chart_order": 1,
-          "search_rank": 385
+          "depth_chart_order": 2,
+          "search_rank": 80
         }
       ],
+      "reserve": [],
       "taxi": [],
       "all_players": [
         {
@@ -4838,19 +4902,6 @@
           "search_rank": 172
         },
         {
-          "player_id": "12495",
-          "name": "Ollie Gordon II",
-          "position": "RB",
-          "team": "MIA",
-          "status": "Active",
-          "active": true,
-          "injury_status": "Out",
-          "injury_notes": "Soreness",
-          "depth_chart_position": "RB",
-          "depth_chart_order": 1,
-          "search_rank": 385
-        },
-        {
           "player_id": "12506",
           "name": "Harold Fannin Jr.",
           "position": "TE",
@@ -4890,19 +4941,6 @@
           "search_rank": 199
         },
         {
-          "player_id": "5001",
-          "name": "Dalton Schultz",
-          "position": "TE",
-          "team": "HOU",
-          "status": "Active",
-          "active": true,
-          "injury_status": null,
-          "injury_notes": null,
-          "depth_chart_position": "TE",
-          "depth_chart_order": 1,
-          "search_rank": 98
-        },
-        {
           "player_id": "6786",
           "name": "CeeDee Lamb",
           "position": "WR",
@@ -4940,6 +4978,19 @@
           "depth_chart_position": "RB",
           "depth_chart_order": 1,
           "search_rank": 89
+        },
+        {
+          "player_id": "8154",
+          "name": "Brian Robinson Jr.",
+          "position": "RB",
+          "team": "ATL",
+          "status": "Active",
+          "active": true,
+          "injury_status": null,
+          "injury_notes": null,
+          "depth_chart_position": "RB",
+          "depth_chart_order": 2,
+          "search_rank": 80
         },
         {
           "player_id": "8155",
@@ -5143,17 +5194,17 @@
       ],
       "bench": [
         {
-          "player_id": "11783",
-          "name": "Ryan Flournoy",
-          "position": "WR",
-          "team": "DAL",
+          "player_id": "11435",
+          "name": "Emanuel Wilson",
+          "position": "RB",
+          "team": "SEA",
           "status": "Active",
           "active": true,
           "injury_status": null,
           "injury_notes": null,
-          "depth_chart_position": "SWR",
-          "depth_chart_order": 3,
-          "search_rank": 199
+          "depth_chart_position": "RB",
+          "depth_chart_order": 2,
+          "search_rank": 161
         },
         {
           "player_id": "13317",
@@ -5182,6 +5233,19 @@
           "search_rank": 113
         },
         {
+          "player_id": "13670",
+          "name": "Harrison Wallace III",
+          "position": "WR",
+          "team": "ARI",
+          "status": "Active",
+          "active": true,
+          "injury_status": null,
+          "injury_notes": null,
+          "depth_chart_position": "LWR",
+          "depth_chart_order": 1,
+          "search_rank": 615
+        },
+        {
           "player_id": "7523",
           "name": "Trevor Lawrence",
           "position": "QB",
@@ -5193,19 +5257,6 @@
           "depth_chart_position": "QB",
           "depth_chart_order": 1,
           "search_rank": 42
-        },
-        {
-          "player_id": "7600",
-          "name": "Pat Freiermuth",
-          "position": "TE",
-          "team": "PIT",
-          "status": "Active",
-          "active": true,
-          "injury_status": null,
-          "injury_notes": null,
-          "depth_chart_position": "TE",
-          "depth_chart_order": 1,
-          "search_rank": 230
         },
         {
           "player_id": "7694",
@@ -5252,17 +5303,17 @@
       "taxi": [],
       "all_players": [
         {
-          "player_id": "11783",
-          "name": "Ryan Flournoy",
-          "position": "WR",
-          "team": "DAL",
+          "player_id": "11435",
+          "name": "Emanuel Wilson",
+          "position": "RB",
+          "team": "SEA",
           "status": "Active",
           "active": true,
           "injury_status": null,
           "injury_notes": null,
-          "depth_chart_position": "SWR",
-          "depth_chart_order": 3,
-          "search_rank": 199
+          "depth_chart_position": "RB",
+          "depth_chart_order": 2,
+          "search_rank": 161
         },
         {
           "player_id": "12526",
@@ -5330,6 +5381,19 @@
           "search_rank": 113
         },
         {
+          "player_id": "13670",
+          "name": "Harrison Wallace III",
+          "position": "WR",
+          "team": "ARI",
+          "status": "Active",
+          "active": true,
+          "injury_status": null,
+          "injury_notes": null,
+          "depth_chart_position": "LWR",
+          "depth_chart_order": 1,
+          "search_rank": 615
+        },
+        {
           "player_id": "4984",
           "name": "Josh Allen",
           "position": "QB",
@@ -5393,19 +5457,6 @@
           "depth_chart_position": "QB",
           "depth_chart_order": 1,
           "search_rank": 42
-        },
-        {
-          "player_id": "7600",
-          "name": "Pat Freiermuth",
-          "position": "TE",
-          "team": "PIT",
-          "status": "Active",
-          "active": true,
-          "injury_status": null,
-          "injury_notes": null,
-          "depth_chart_position": "TE",
-          "depth_chart_order": 1,
-          "search_rank": 230
         },
         {
           "player_id": "7694",
@@ -80983,6 +81034,375 @@
       ],
       "transactions": [
         {
+          "transaction_id": "1441314608806653952",
+          "week": 15,
+          "type": "waiver",
+          "status": "complete",
+          "created": 1797998690371,
+          "roster_ids": [
+            1
+          ],
+          "adds": [
+            {
+              "player": {
+                "player_id": "HOU",
+                "name": "Texans",
+                "position": "DEF",
+                "team": "HOU",
+                "status": null,
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": null,
+                "depth_chart_order": null,
+                "search_rank": null
+              },
+              "roster_id": 1,
+              "team_name": "El Guajolote Macias"
+            }
+          ],
+          "drops": [
+            {
+              "player": {
+                "player_id": "PIT",
+                "name": "Steelers",
+                "position": "DEF",
+                "team": "PIT",
+                "status": null,
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": null,
+                "depth_chart_order": null,
+                "search_rank": null
+              },
+              "roster_id": 1,
+              "team_name": "El Guajolote Macias"
+            }
+          ],
+          "waiver_bid": null
+        },
+        {
+          "transaction_id": "1441314507304472576",
+          "week": 15,
+          "type": "waiver",
+          "status": "complete",
+          "created": 1797998666171,
+          "roster_ids": [
+            1
+          ],
+          "adds": [
+            {
+              "player": {
+                "player_id": "2747",
+                "name": "Jason Myers",
+                "position": "K",
+                "team": "SEA",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "K",
+                "depth_chart_order": 1,
+                "search_rank": 124
+              },
+              "roster_id": 1,
+              "team_name": "El Guajolote Macias"
+            }
+          ],
+          "drops": [
+            {
+              "player": {
+                "player_id": "2020",
+                "name": "Cairo Santos",
+                "position": "K",
+                "team": "CHI",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "K",
+                "depth_chart_order": 1,
+                "search_rank": 190
+              },
+              "roster_id": 1,
+              "team_name": "El Guajolote Macias"
+            }
+          ],
+          "waiver_bid": null
+        },
+        {
+          "transaction_id": "1441314159206617088",
+          "week": 15,
+          "type": "waiver",
+          "status": "complete",
+          "created": 1797998583178,
+          "roster_ids": [
+            1
+          ],
+          "adds": [
+            {
+              "player": {
+                "player_id": "12499",
+                "name": "Elic Ayomanor",
+                "position": "WR",
+                "team": "TEN",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "LWR",
+                "depth_chart_order": 2,
+                "search_rank": 185
+              },
+              "roster_id": 1,
+              "team_name": "El Guajolote Macias"
+            }
+          ],
+          "drops": [],
+          "waiver_bid": null
+        },
+        {
+          "transaction_id": "1441313988355854336",
+          "week": 15,
+          "type": "waiver",
+          "status": "failed",
+          "created": 1797998542445,
+          "roster_ids": [
+            1
+          ],
+          "adds": [
+            {
+              "player": {
+                "player_id": "11435",
+                "name": "Emanuel Wilson",
+                "position": "RB",
+                "team": "SEA",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "RB",
+                "depth_chart_order": 2,
+                "search_rank": 161
+              },
+              "roster_id": 1,
+              "team_name": "El Guajolote Macias"
+            }
+          ],
+          "drops": [],
+          "waiver_bid": null
+        },
+        {
+          "transaction_id": "1441313883036856320",
+          "week": 15,
+          "type": "waiver",
+          "status": "complete",
+          "created": 1797998517334,
+          "roster_ids": [
+            1
+          ],
+          "adds": [
+            {
+              "player": {
+                "player_id": "13269",
+                "name": "Fernando Mendoza",
+                "position": "QB",
+                "team": "LV",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "QB",
+                "depth_chart_order": 1,
+                "search_rank": 108
+              },
+              "roster_id": 1,
+              "team_name": "El Guajolote Macias"
+            }
+          ],
+          "drops": [],
+          "waiver_bid": null
+        },
+        {
+          "transaction_id": "1441292545559625728",
+          "week": 15,
+          "type": "waiver",
+          "status": "complete",
+          "created": 1797993430083,
+          "roster_ids": [
+            10
+          ],
+          "adds": [
+            {
+              "player": {
+                "player_id": "8154",
+                "name": "Brian Robinson Jr.",
+                "position": "RB",
+                "team": "ATL",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "RB",
+                "depth_chart_order": 2,
+                "search_rank": 80
+              },
+              "roster_id": 10,
+              "team_name": "FearNando Mendoza"
+            }
+          ],
+          "drops": [
+            {
+              "player": {
+                "player_id": "5001",
+                "name": "Dalton Schultz",
+                "position": "TE",
+                "team": "HOU",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "TE",
+                "depth_chart_order": 1,
+                "search_rank": 98
+              },
+              "roster_id": 10,
+              "team_name": "FearNando Mendoza"
+            }
+          ],
+          "waiver_bid": null
+        },
+        {
+          "transaction_id": "1440856490045890560",
+          "week": 15,
+          "type": "waiver",
+          "status": "complete",
+          "created": 1797889466348,
+          "roster_ids": [
+            11
+          ],
+          "adds": [
+            {
+              "player": {
+                "player_id": "13670",
+                "name": "Harrison Wallace III",
+                "position": "WR",
+                "team": "ARI",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "LWR",
+                "depth_chart_order": 1,
+                "search_rank": 615
+              },
+              "roster_id": 11,
+              "team_name": "Makeroth"
+            }
+          ],
+          "drops": [
+            {
+              "player": {
+                "player_id": "7600",
+                "name": "Pat Freiermuth",
+                "position": "TE",
+                "team": "PIT",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "TE",
+                "depth_chart_order": 1,
+                "search_rank": 230
+              },
+              "roster_id": 11,
+              "team_name": "Makeroth"
+            }
+          ],
+          "waiver_bid": null
+        },
+        {
+          "transaction_id": "1440856457426792448",
+          "week": 15,
+          "type": "waiver",
+          "status": "failed",
+          "created": 1797889458570,
+          "roster_ids": [
+            11
+          ],
+          "adds": [
+            {
+              "player": {
+                "player_id": "13670",
+                "name": "Harrison Wallace III",
+                "position": "WR",
+                "team": "ARI",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "LWR",
+                "depth_chart_order": 1,
+                "search_rank": 615
+              },
+              "roster_id": 11,
+              "team_name": "Makeroth"
+            }
+          ],
+          "drops": [],
+          "waiver_bid": null
+        },
+        {
+          "transaction_id": "1440276301670809600",
+          "week": 15,
+          "type": "waiver",
+          "status": "complete",
+          "created": 1797751138660,
+          "roster_ids": [
+            11
+          ],
+          "adds": [
+            {
+              "player": {
+                "player_id": "11435",
+                "name": "Emanuel Wilson",
+                "position": "RB",
+                "team": "SEA",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "RB",
+                "depth_chart_order": 2,
+                "search_rank": 161
+              },
+              "roster_id": 11,
+              "team_name": "Makeroth"
+            }
+          ],
+          "drops": [
+            {
+              "player": {
+                "player_id": "11783",
+                "name": "Ryan Flournoy",
+                "position": "WR",
+                "team": "DAL",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "SWR",
+                "depth_chart_order": 3,
+                "search_rank": 199
+              },
+              "roster_id": 11,
+              "team_name": "Makeroth"
+            }
+          ],
+          "waiver_bid": null
+        },
+        {
           "transaction_id": "1440269630013726720",
           "week": 15,
           "type": "free_agent",
@@ -81244,9 +81664,4050 @@
     },
     {
       "week": 16,
-      "my_result": null,
-      "matchups": [],
-      "transactions": []
+      "my_result": {
+        "week": 16,
+        "result": "T",
+        "points": 0.0,
+        "lineup": [
+          {
+            "slot": "QB",
+            "player": {
+              "player_id": "9758",
+              "name": "C.J. Stroud",
+              "position": "QB",
+              "team": "HOU",
+              "status": "Active",
+              "active": true,
+              "injury_status": null,
+              "injury_notes": null,
+              "depth_chart_position": "QB",
+              "depth_chart_order": 1,
+              "search_rank": 102
+            },
+            "points": 0.0
+          },
+          {
+            "slot": "RB",
+            "player": {
+              "player_id": "12507",
+              "name": "Omarion Hampton",
+              "position": "RB",
+              "team": "LAC",
+              "status": "Active",
+              "active": true,
+              "injury_status": null,
+              "injury_notes": null,
+              "depth_chart_position": "RB",
+              "depth_chart_order": 1,
+              "search_rank": 12
+            },
+            "points": 0.0
+          },
+          {
+            "slot": "RB",
+            "player": {
+              "player_id": "8155",
+              "name": "Breece Hall",
+              "position": "RB",
+              "team": "NYJ",
+              "status": "Active",
+              "active": true,
+              "injury_status": null,
+              "injury_notes": null,
+              "depth_chart_position": "RB",
+              "depth_chart_order": 1,
+              "search_rank": 27
+            },
+            "points": 0.0
+          },
+          {
+            "slot": "WR",
+            "player": {
+              "player_id": "6786",
+              "name": "CeeDee Lamb",
+              "position": "WR",
+              "team": "DAL",
+              "status": "Active",
+              "active": true,
+              "injury_status": null,
+              "injury_notes": null,
+              "depth_chart_position": "LWR",
+              "depth_chart_order": 1,
+              "search_rank": 10
+            },
+            "points": 0.0
+          },
+          {
+            "slot": "WR",
+            "player": {
+              "player_id": "6801",
+              "name": "Tee Higgins",
+              "position": "WR",
+              "team": "CIN",
+              "status": "Active",
+              "active": true,
+              "injury_status": null,
+              "injury_notes": null,
+              "depth_chart_position": "RWR",
+              "depth_chart_order": 2,
+              "search_rank": 36
+            },
+            "points": 0.0
+          },
+          {
+            "slot": "TE",
+            "player": {
+              "player_id": "12506",
+              "name": "Harold Fannin Jr.",
+              "position": "TE",
+              "team": "CLE",
+              "status": "Active",
+              "active": true,
+              "injury_status": null,
+              "injury_notes": null,
+              "depth_chart_position": "TE",
+              "depth_chart_order": 1,
+              "search_rank": 63
+            },
+            "points": 0.0
+          },
+          {
+            "slot": "FLEX",
+            "player": {
+              "player_id": "12492",
+              "name": "Pat Bryant",
+              "position": "WR",
+              "team": "DEN",
+              "status": "Active",
+              "active": true,
+              "injury_status": null,
+              "injury_notes": null,
+              "depth_chart_position": "SWR",
+              "depth_chart_order": 1,
+              "search_rank": 172
+            },
+            "points": 0.0
+          },
+          {
+            "slot": "K",
+            "player": {
+              "player_id": "11792",
+              "name": "Will Reichard",
+              "position": "K",
+              "team": "MIN",
+              "status": "Active",
+              "active": true,
+              "injury_status": null,
+              "injury_notes": null,
+              "depth_chart_position": "K",
+              "depth_chart_order": 1,
+              "search_rank": 171
+            },
+            "points": 0.0
+          },
+          {
+            "slot": "DEF",
+            "player": {
+              "player_id": "SEA",
+              "name": "Seahawks",
+              "position": "DEF",
+              "team": "SEA",
+              "status": null,
+              "active": true,
+              "injury_status": null,
+              "injury_notes": null,
+              "depth_chart_position": null,
+              "depth_chart_order": null,
+              "search_rank": null
+            },
+            "points": 0.0
+          }
+        ],
+        "bench": [
+          {
+            "player": {
+              "player_id": "11566",
+              "name": "Jayden Daniels",
+              "position": "QB",
+              "team": "WAS",
+              "status": "Active",
+              "active": true,
+              "injury_status": "Questionable",
+              "injury_notes": null,
+              "depth_chart_position": "QB",
+              "depth_chart_order": 1,
+              "search_rank": 20
+            },
+            "points": 0.0
+          },
+          {
+            "player": {
+              "player_id": "11620",
+              "name": "Rome Odunze",
+              "position": "WR",
+              "team": "CHI",
+              "status": "Active",
+              "active": true,
+              "injury_status": null,
+              "injury_notes": null,
+              "depth_chart_position": "LWR",
+              "depth_chart_order": 1,
+              "search_rank": 65
+            },
+            "points": 0.0
+          },
+          {
+            "player": {
+              "player_id": "11655",
+              "name": "Tyrone Tracy Jr.",
+              "position": "RB",
+              "team": "NYG",
+              "status": "Active",
+              "active": true,
+              "injury_status": null,
+              "injury_notes": null,
+              "depth_chart_position": "RB",
+              "depth_chart_order": 2,
+              "search_rank": 110
+            },
+            "points": 0.0
+          },
+          {
+            "player": {
+              "player_id": "13296",
+              "name": "Caleb Douglas",
+              "position": "WR",
+              "team": "MIA",
+              "status": "Active",
+              "active": true,
+              "injury_status": null,
+              "injury_notes": null,
+              "depth_chart_position": "RWR",
+              "depth_chart_order": 1,
+              "search_rank": 199
+            },
+            "points": 0.0
+          },
+          {
+            "player": {
+              "player_id": "8132",
+              "name": "Tyler Allgeier",
+              "position": "RB",
+              "team": "ARI",
+              "status": "Active",
+              "active": true,
+              "injury_status": null,
+              "injury_notes": null,
+              "depth_chart_position": "RB",
+              "depth_chart_order": 1,
+              "search_rank": 89
+            },
+            "points": 0.0
+          },
+          {
+            "player": {
+              "player_id": "8154",
+              "name": "Brian Robinson Jr.",
+              "position": "RB",
+              "team": "ATL",
+              "status": "Active",
+              "active": true,
+              "injury_status": null,
+              "injury_notes": null,
+              "depth_chart_position": "RB",
+              "depth_chart_order": 2,
+              "search_rank": 80
+            },
+            "points": 0.0
+          }
+        ],
+        "opponent": {
+          "roster_id": 11,
+          "team_name": "Makeroth",
+          "username": "Makeroth",
+          "points": 0.0,
+          "lineup": [
+            {
+              "slot": "QB",
+              "player": {
+                "player_id": "4984",
+                "name": "Josh Allen",
+                "position": "QB",
+                "team": "BUF",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "QB",
+                "depth_chart_order": 1,
+                "search_rank": 4
+              },
+              "points": 0.0
+            },
+            {
+              "slot": "RB",
+              "player": {
+                "player_id": "12527",
+                "name": "Ashton Jeanty",
+                "position": "RB",
+                "team": "LV",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "RB",
+                "depth_chart_order": 1,
+                "search_rank": 12
+              },
+              "points": 0.0
+            },
+            {
+              "slot": "RB",
+              "player": {
+                "player_id": "9506",
+                "name": "Sean Tucker",
+                "position": "RB",
+                "team": "TB",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "RB",
+                "depth_chart_order": 2,
+                "search_rank": 155
+              },
+              "points": 0.0
+            },
+            {
+              "slot": "WR",
+              "player": {
+                "player_id": "12526",
+                "name": "Tetairoa McMillan",
+                "position": "WR",
+                "team": "CAR",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "LWR",
+                "depth_chart_order": 1,
+                "search_rank": 38
+              },
+              "points": 0.0
+            },
+            {
+              "slot": "WR",
+              "player": {
+                "player_id": "13317",
+                "name": "Ted Hurst III",
+                "position": "WR",
+                "team": "TB",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "RWR",
+                "depth_chart_order": 2,
+                "search_rank": 196
+              },
+              "points": 0.0
+            },
+            {
+              "slot": "TE",
+              "player": {
+                "player_id": "5844",
+                "name": "T.J. Hockenson",
+                "position": "TE",
+                "team": "MIN",
+                "status": "Active",
+                "active": true,
+                "injury_status": "Questionable",
+                "injury_notes": null,
+                "depth_chart_position": "TE",
+                "depth_chart_order": 1,
+                "search_rank": 128
+              },
+              "points": 0.0
+            },
+            {
+              "slot": "FLEX",
+              "player": {
+                "player_id": "9509",
+                "name": "Bijan Robinson",
+                "position": "RB",
+                "team": "ATL",
+                "status": "Active",
+                "active": true,
+                "injury_status": "Questionable",
+                "injury_notes": null,
+                "depth_chart_position": "RB",
+                "depth_chart_order": 1,
+                "search_rank": 1
+              },
+              "points": 0.0
+            },
+            {
+              "slot": "K",
+              "player": {
+                "player_id": "7042",
+                "name": "Tyler Bass",
+                "position": "K",
+                "team": "BUF",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "K",
+                "depth_chart_order": 1,
+                "search_rank": 288
+              },
+              "points": 0.0
+            },
+            {
+              "slot": "DEF",
+              "player": {
+                "player_id": "CHI",
+                "name": "Bears",
+                "position": "DEF",
+                "team": "CHI",
+                "status": null,
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": null,
+                "depth_chart_order": null,
+                "search_rank": null
+              },
+              "points": 0.0
+            }
+          ],
+          "bench": [
+            {
+              "player": {
+                "player_id": "11435",
+                "name": "Emanuel Wilson",
+                "position": "RB",
+                "team": "SEA",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "RB",
+                "depth_chart_order": 2,
+                "search_rank": 161
+              },
+              "points": 0.0
+            },
+            {
+              "player": {
+                "player_id": "13279",
+                "name": "Carnell Tate",
+                "position": "WR",
+                "team": "TEN",
+                "status": "Active",
+                "active": true,
+                "injury_status": "Out",
+                "injury_notes": null,
+                "depth_chart_position": "RWR",
+                "depth_chart_order": 1,
+                "search_rank": 61
+              },
+              "points": 0.0
+            },
+            {
+              "player": {
+                "player_id": "13337",
+                "name": "Emmett Johnson",
+                "position": "RB",
+                "team": "KC",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "RB",
+                "depth_chart_order": 2,
+                "search_rank": 113
+              },
+              "points": 0.0
+            },
+            {
+              "player": {
+                "player_id": "13670",
+                "name": "Harrison Wallace III",
+                "position": "WR",
+                "team": "ARI",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "LWR",
+                "depth_chart_order": 1,
+                "search_rank": 615
+              },
+              "points": 0.0
+            },
+            {
+              "player": {
+                "player_id": "5927",
+                "name": "Terry McLaurin",
+                "position": "WR",
+                "team": "WAS",
+                "status": "Inactive",
+                "active": true,
+                "injury_status": "IR",
+                "injury_notes": "Surgery",
+                "depth_chart_position": null,
+                "depth_chart_order": 6,
+                "search_rank": 55
+              },
+              "points": 0.0
+            },
+            {
+              "player": {
+                "player_id": "7523",
+                "name": "Trevor Lawrence",
+                "position": "QB",
+                "team": "JAX",
+                "status": "Active",
+                "active": true,
+                "injury_status": "Out",
+                "injury_notes": null,
+                "depth_chart_position": "QB",
+                "depth_chart_order": 1,
+                "search_rank": 42
+              },
+              "points": 0.0
+            },
+            {
+              "player": {
+                "player_id": "7694",
+                "name": "Tommy Tremble",
+                "position": "TE",
+                "team": "CAR",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "TE",
+                "depth_chart_order": 1,
+                "search_rank": 597
+              },
+              "points": 0.0
+            },
+            {
+              "player": {
+                "player_id": "8142",
+                "name": "Alec Pierce",
+                "position": "WR",
+                "team": "IND",
+                "status": "Inactive",
+                "active": true,
+                "injury_status": "IR",
+                "injury_notes": null,
+                "depth_chart_position": "LWR",
+                "depth_chart_order": 7,
+                "search_rank": 94
+              },
+              "points": 0.0
+            }
+          ]
+        }
+      },
+      "matchups": [
+        {
+          "matchup_id": 2,
+          "teams": [
+            {
+              "roster_id": 1,
+              "team_name": "El Guajolote Macias",
+              "username": "JerrysaurusRex",
+              "points": 0.0,
+              "lineup": [
+                {
+                  "slot": "QB",
+                  "player": {
+                    "player_id": "12524",
+                    "name": "Shedeur Sanders",
+                    "position": "QB",
+                    "team": "CLE",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "QB",
+                    "depth_chart_order": 1,
+                    "search_rank": 227
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "RB",
+                  "player": {
+                    "player_id": "8138",
+                    "name": "James Cook III",
+                    "position": "RB",
+                    "team": "BUF",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 1,
+                    "search_rank": 5
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "RB",
+                  "player": {
+                    "player_id": "13345",
+                    "name": "Jonah Coleman",
+                    "position": "RB",
+                    "team": "DEN",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 1,
+                    "search_rank": 118
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "WR",
+                  "player": {
+                    "player_id": "8167",
+                    "name": "Christian Watson",
+                    "position": "WR",
+                    "team": "GB",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": "Questionable",
+                    "injury_notes": null,
+                    "depth_chart_position": "LWR",
+                    "depth_chart_order": 1,
+                    "search_rank": 64
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "WR",
+                  "player": {
+                    "player_id": "8144",
+                    "name": "Chris Olave",
+                    "position": "WR",
+                    "team": "NO",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "LWR",
+                    "depth_chart_order": 1,
+                    "search_rank": 29
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "TE",
+                  "player": {
+                    "player_id": "10236",
+                    "name": "Dalton Kincaid",
+                    "position": "TE",
+                    "team": "BUF",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "TE",
+                    "depth_chart_order": 1,
+                    "search_rank": 81
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "FLEX",
+                  "player": {
+                    "player_id": "4983",
+                    "name": "DJ Moore",
+                    "position": "WR",
+                    "team": "BUF",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "LWR",
+                    "depth_chart_order": 1,
+                    "search_rank": 49
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "K",
+                  "player": {
+                    "player_id": "0",
+                    "name": "0",
+                    "position": null,
+                    "team": null,
+                    "status": null,
+                    "active": null,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": null,
+                    "depth_chart_order": null,
+                    "search_rank": null
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "DEF",
+                  "player": {
+                    "player_id": "0",
+                    "name": "0",
+                    "position": null,
+                    "team": null,
+                    "status": null,
+                    "active": null,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": null,
+                    "depth_chart_order": null,
+                    "search_rank": null
+                  },
+                  "points": 0.0
+                }
+              ],
+              "bench": [
+                {
+                  "player": {
+                    "player_id": "11584",
+                    "name": "Bucky Irving",
+                    "position": "RB",
+                    "team": "TB",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": "Out",
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 1,
+                    "search_rank": 32
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "12499",
+                    "name": "Elic Ayomanor",
+                    "position": "WR",
+                    "team": "TEN",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "LWR",
+                    "depth_chart_order": 2,
+                    "search_rank": 185
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "12512",
+                    "name": "Quinshon Judkins",
+                    "position": "RB",
+                    "team": "CLE",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": "Out",
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 1,
+                    "search_rank": 45
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "12787",
+                    "name": "Josh Williams",
+                    "position": "RB",
+                    "team": "TB",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 3,
+                    "search_rank": 655
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "13269",
+                    "name": "Fernando Mendoza",
+                    "position": "QB",
+                    "team": "LV",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "QB",
+                    "depth_chart_order": 1,
+                    "search_rank": 108
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "1479",
+                    "name": "Keenan Allen",
+                    "position": "WR",
+                    "team": "SF",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RWR",
+                    "depth_chart_order": 3,
+                    "search_rank": 180
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "2747",
+                    "name": "Jason Myers",
+                    "position": "K",
+                    "team": "SEA",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "K",
+                    "depth_chart_order": 1,
+                    "search_rank": 124
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "7002",
+                    "name": "Juwan Johnson",
+                    "position": "TE",
+                    "team": "NO",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "TE",
+                    "depth_chart_order": 1,
+                    "search_rank": 103
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "8112",
+                    "name": "Drake London",
+                    "position": "WR",
+                    "team": "ATL",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": "Out",
+                    "injury_notes": null,
+                    "depth_chart_position": "LWR",
+                    "depth_chart_order": 1,
+                    "search_rank": 19
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "HOU",
+                    "name": "Texans",
+                    "position": "DEF",
+                    "team": "HOU",
+                    "status": null,
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": null,
+                    "depth_chart_order": null,
+                    "search_rank": null
+                  },
+                  "points": 0.0
+                }
+              ]
+            },
+            {
+              "roster_id": 9,
+              "team_name": "Jsgzz18",
+              "username": "Jsgzz18",
+              "points": 0.0,
+              "lineup": [
+                {
+                  "slot": "QB",
+                  "player": {
+                    "player_id": "8183",
+                    "name": "Brock Purdy",
+                    "position": "QB",
+                    "team": "SF",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "QB",
+                    "depth_chart_order": 1,
+                    "search_rank": 56
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "RB",
+                  "player": {
+                    "player_id": "7588",
+                    "name": "Javonte Williams",
+                    "position": "RB",
+                    "team": "DAL",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 1,
+                    "search_rank": 30
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "RB",
+                  "player": {
+                    "player_id": "7611",
+                    "name": "Rhamondre Stevenson",
+                    "position": "RB",
+                    "team": "NE",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 1,
+                    "search_rank": 58
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "WR",
+                  "player": {
+                    "player_id": "6794",
+                    "name": "Justin Jefferson",
+                    "position": "WR",
+                    "team": "MIN",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "LWR",
+                    "depth_chart_order": 1,
+                    "search_rank": 12
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "WR",
+                  "player": {
+                    "player_id": "13298",
+                    "name": "KC Concepcion Jr.",
+                    "position": "WR",
+                    "team": "CLE",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "SWR",
+                    "depth_chart_order": 1,
+                    "search_rank": 111
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "TE",
+                  "player": {
+                    "player_id": "3214",
+                    "name": "Hunter Henry",
+                    "position": "TE",
+                    "team": "NE",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "TE",
+                    "depth_chart_order": 1,
+                    "search_rank": 92
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "FLEX",
+                  "player": {
+                    "player_id": "12472",
+                    "name": "Raheim Sanders",
+                    "position": "RB",
+                    "team": "CLE",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 3,
+                    "search_rank": 690
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "K",
+                  "player": {
+                    "player_id": "1264",
+                    "name": "Justin Tucker",
+                    "position": "K",
+                    "team": "KC",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "K",
+                    "depth_chart_order": 1,
+                    "search_rank": 660
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "DEF",
+                  "player": {
+                    "player_id": "NYJ",
+                    "name": "Jets",
+                    "position": "DEF",
+                    "team": "NYJ",
+                    "status": null,
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": null,
+                    "depth_chart_order": null,
+                    "search_rank": null
+                  },
+                  "points": 0.0
+                }
+              ],
+              "bench": [
+                {
+                  "player": {
+                    "player_id": "10859",
+                    "name": "Sam LaPorta",
+                    "position": "TE",
+                    "team": "DET",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "TE",
+                    "depth_chart_order": 1,
+                    "search_rank": 58
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "11564",
+                    "name": "Drake Maye",
+                    "position": "QB",
+                    "team": "NE",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": "Out",
+                    "injury_notes": null,
+                    "depth_chart_position": "QB",
+                    "depth_chart_order": 3,
+                    "search_rank": 11
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "11834",
+                    "name": "Devaughn Vele",
+                    "position": "WR",
+                    "team": "NO",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "SWR",
+                    "depth_chart_order": 2,
+                    "search_rank": 209
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "12469",
+                    "name": "Dylan Sampson",
+                    "position": "RB",
+                    "team": "CLE",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 2,
+                    "search_rank": 129
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "2133",
+                    "name": "Davante Adams",
+                    "position": "WR",
+                    "team": "LAR",
+                    "status": "Inactive",
+                    "active": true,
+                    "injury_status": "IR",
+                    "injury_notes": "Surgery",
+                    "depth_chart_position": "LWR",
+                    "depth_chart_order": 6,
+                    "search_rank": 46
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "2449",
+                    "name": "Stefon Diggs",
+                    "position": "WR",
+                    "team": "WAS",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": "Questionable",
+                    "injury_notes": null,
+                    "depth_chart_position": "SWR",
+                    "depth_chart_order": 1,
+                    "search_rank": 105
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "9501",
+                    "name": "DeMario Douglas",
+                    "position": "WR",
+                    "team": "NE",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "SWR",
+                    "depth_chart_order": 3,
+                    "search_rank": 484
+                  },
+                  "points": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "matchup_id": 3,
+          "teams": [
+            {
+              "roster_id": 2,
+              "team_name": "Horsepower",
+              "username": "MD1AZ",
+              "points": 0.0,
+              "lineup": [
+                {
+                  "slot": "QB",
+                  "player": {
+                    "player_id": "1373",
+                    "name": "Geno Smith",
+                    "position": "QB",
+                    "team": "NYJ",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "QB",
+                    "depth_chart_order": 1,
+                    "search_rank": 210
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "RB",
+                  "player": {
+                    "player_id": "11586",
+                    "name": "Blake Corum",
+                    "position": "RB",
+                    "team": "LAR",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 1,
+                    "search_rank": 68
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "RB",
+                  "player": {
+                    "player_id": "7543",
+                    "name": "Travis Etienne Jr.",
+                    "position": "RB",
+                    "team": "NO",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 1,
+                    "search_rank": 34
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "WR",
+                  "player": {
+                    "player_id": "9488",
+                    "name": "Jaxon Smith-Njigba",
+                    "position": "WR",
+                    "team": "SEA",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "LWR",
+                    "depth_chart_order": 1,
+                    "search_rank": 6
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "WR",
+                  "player": {
+                    "player_id": "9756",
+                    "name": "Jordan Addison",
+                    "position": "WR",
+                    "team": "MIN",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "SWR",
+                    "depth_chart_order": 2,
+                    "search_rank": 99
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "TE",
+                  "player": {
+                    "player_id": "1466",
+                    "name": "Travis Kelce",
+                    "position": "TE",
+                    "team": "KC",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "TE",
+                    "depth_chart_order": 1,
+                    "search_rank": 89
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "FLEX",
+                  "player": {
+                    "player_id": "5995",
+                    "name": "Justice Hill",
+                    "position": "RB",
+                    "team": "BAL",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": "Questionable",
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 2,
+                    "search_rank": 220
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "K",
+                  "player": {
+                    "player_id": "5119",
+                    "name": "Jason Sanders",
+                    "position": "K",
+                    "team": "NYJ",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "K",
+                    "depth_chart_order": 1,
+                    "search_rank": 582
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "DEF",
+                  "player": {
+                    "player_id": "NO",
+                    "name": "Saints",
+                    "position": "DEF",
+                    "team": "NO",
+                    "status": null,
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": null,
+                    "depth_chart_order": null,
+                    "search_rank": null
+                  },
+                  "points": 0.0
+                }
+              ],
+              "bench": [
+                {
+                  "player": {
+                    "player_id": "10229",
+                    "name": "Rashee Rice",
+                    "position": "WR",
+                    "team": "KC",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "SWR",
+                    "depth_chart_order": 1,
+                    "search_rank": 30
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "12533",
+                    "name": "Jacory Croskey-Merritt",
+                    "position": "RB",
+                    "team": "WAS",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": "Questionable",
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 1,
+                    "search_rank": 95
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "4199",
+                    "name": "Aaron Jones Sr.",
+                    "position": "RB",
+                    "team": "MIN",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": "Questionable",
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 1,
+                    "search_rank": 85
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "5872",
+                    "name": "Deebo Samuel Sr.",
+                    "position": "WR",
+                    "team": "SF",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": "Questionable",
+                    "injury_notes": null,
+                    "depth_chart_position": "SWR",
+                    "depth_chart_order": 2,
+                    "search_rank": 130
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "8111",
+                    "name": "Cade Otton",
+                    "position": "TE",
+                    "team": "TB",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "TE",
+                    "depth_chart_order": 1,
+                    "search_rank": 148
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "8150",
+                    "name": "Kyren Williams",
+                    "position": "RB",
+                    "team": "LAR",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 2,
+                    "search_rank": 13
+                  },
+                  "points": 0.0
+                }
+              ]
+            },
+            {
+              "roster_id": 4,
+              "team_name": "ManuBro",
+              "username": "ManuBro",
+              "points": 0.0,
+              "lineup": [
+                {
+                  "slot": "QB",
+                  "player": {
+                    "player_id": "3294",
+                    "name": "Dak Prescott",
+                    "position": "QB",
+                    "team": "DAL",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "QB",
+                    "depth_chart_order": 1,
+                    "search_rank": 37
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "RB",
+                  "player": {
+                    "player_id": "6813",
+                    "name": "Jonathan Taylor",
+                    "position": "RB",
+                    "team": "IND",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 1,
+                    "search_rank": 4
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "RB",
+                  "player": {
+                    "player_id": "8228",
+                    "name": "Jaylen Warren",
+                    "position": "RB",
+                    "team": "PIT",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 1,
+                    "search_rank": 52
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "WR",
+                  "player": {
+                    "player_id": "9997",
+                    "name": "Zay Flowers",
+                    "position": "WR",
+                    "team": "BAL",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "SWR",
+                    "depth_chart_order": 1,
+                    "search_rank": 40
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "WR",
+                  "player": {
+                    "player_id": "7569",
+                    "name": "Nico Collins",
+                    "position": "WR",
+                    "team": "HOU",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "LWR",
+                    "depth_chart_order": 1,
+                    "search_rank": 23
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "TE",
+                  "player": {
+                    "player_id": "8131",
+                    "name": "Isaiah Likely",
+                    "position": "TE",
+                    "team": "NYG",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "TE",
+                    "depth_chart_order": 1,
+                    "search_rank": 105
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "FLEX",
+                  "player": {
+                    "player_id": "12481",
+                    "name": "Cam Skattebo",
+                    "position": "RB",
+                    "team": "NYG",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 1,
+                    "search_rank": 37
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "K",
+                  "player": {
+                    "player_id": "12185",
+                    "name": "Spencer Shrader",
+                    "position": "K",
+                    "team": "IND",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "K",
+                    "depth_chart_order": 1,
+                    "search_rank": 355
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "DEF",
+                  "player": {
+                    "player_id": "KC",
+                    "name": "Chiefs",
+                    "position": "DEF",
+                    "team": "KC",
+                    "status": null,
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": null,
+                    "depth_chart_order": null,
+                    "search_rank": null
+                  },
+                  "points": 0.0
+                }
+              ],
+              "bench": [
+                {
+                  "player": {
+                    "player_id": "11576",
+                    "name": "Braelon Allen",
+                    "position": "RB",
+                    "team": "NYJ",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 2,
+                    "search_rank": 135
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "12474",
+                    "name": "Woody Marks",
+                    "position": "RB",
+                    "team": "HOU",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 1,
+                    "search_rank": 105
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "12514",
+                    "name": "Emeka Egbuka",
+                    "position": "WR",
+                    "team": "TB",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "LWR",
+                    "depth_chart_order": 1,
+                    "search_rank": 38
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "12517",
+                    "name": "Colston Loveland",
+                    "position": "TE",
+                    "team": "CHI",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": "Out",
+                    "injury_notes": null,
+                    "depth_chart_position": "TE",
+                    "depth_chart_order": 1,
+                    "search_rank": 37
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "13545",
+                    "name": "Trey Smack",
+                    "position": "K",
+                    "team": "GB",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "K",
+                    "depth_chart_order": 1,
+                    "search_rank": 194
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "8121",
+                    "name": "Romeo Doubs",
+                    "position": "WR",
+                    "team": "NE",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RWR",
+                    "depth_chart_order": 1,
+                    "search_rank": 117
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "DET",
+                    "name": "Lions",
+                    "position": "DEF",
+                    "team": "DET",
+                    "status": null,
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": null,
+                    "depth_chart_order": null,
+                    "search_rank": null
+                  },
+                  "points": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "matchup_id": 6,
+          "teams": [
+            {
+              "roster_id": 3,
+              "team_name": "Acaríciame El Lombardi",
+              "username": "FCD123",
+              "points": 0.0,
+              "lineup": [
+                {
+                  "slot": "QB",
+                  "player": {
+                    "player_id": "4046",
+                    "name": "Patrick Mahomes",
+                    "position": "QB",
+                    "team": "KC",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "QB",
+                    "depth_chart_order": 1,
+                    "search_rank": 39
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "RB",
+                  "player": {
+                    "player_id": "8151",
+                    "name": "Kenneth Walker III",
+                    "position": "RB",
+                    "team": "KC",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 1,
+                    "search_rank": 19
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "RB",
+                  "player": {
+                    "player_id": "9753",
+                    "name": "Zach Charbonnet",
+                    "position": "RB",
+                    "team": "SEA",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": "Out",
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 1,
+                    "search_rank": 101
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "WR",
+                  "player": {
+                    "player_id": "7564",
+                    "name": "Ja'Marr Chase",
+                    "position": "WR",
+                    "team": "CIN",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "LWR",
+                    "depth_chart_order": 1,
+                    "search_rank": 4
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "WR",
+                  "player": {
+                    "player_id": "11632",
+                    "name": "Malik Nabers",
+                    "position": "WR",
+                    "team": "NYG",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "LWR",
+                    "depth_chart_order": 1,
+                    "search_rank": 27
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "TE",
+                  "player": {
+                    "player_id": "4217",
+                    "name": "George Kittle",
+                    "position": "TE",
+                    "team": "SF",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "TE",
+                    "depth_chart_order": 1,
+                    "search_rank": 80
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "FLEX",
+                  "player": {
+                    "player_id": "9224",
+                    "name": "Chase Brown",
+                    "position": "RB",
+                    "team": "CIN",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": "Questionable",
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 1,
+                    "search_rank": 14
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "K",
+                  "player": {
+                    "player_id": "11786",
+                    "name": "Cam Little",
+                    "position": "K",
+                    "team": "JAX",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "K",
+                    "depth_chart_order": 1,
+                    "search_rank": 132
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "DEF",
+                  "player": {
+                    "player_id": "MIN",
+                    "name": "Vikings",
+                    "position": "DEF",
+                    "team": "MIN",
+                    "status": null,
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": null,
+                    "depth_chart_order": null,
+                    "search_rank": null
+                  },
+                  "points": 0.0
+                }
+              ],
+              "bench": [
+                {
+                  "player": {
+                    "player_id": "10218",
+                    "name": "Xavier Hutchinson",
+                    "position": "WR",
+                    "team": "HOU",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": "Questionable",
+                    "injury_notes": null,
+                    "depth_chart_position": "SWR",
+                    "depth_chart_order": 3,
+                    "search_rank": 679
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "13417",
+                    "name": "De'Zhaun Stribling",
+                    "position": "WR",
+                    "team": "SF",
+                    "status": "Inactive",
+                    "active": true,
+                    "injury_status": "IR",
+                    "injury_notes": "Surgery",
+                    "depth_chart_position": "SWR",
+                    "depth_chart_order": 11,
+                    "search_rank": 112
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "8148",
+                    "name": "Jameson Williams",
+                    "position": "WR",
+                    "team": "DET",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RWR",
+                    "depth_chart_order": 2,
+                    "search_rank": 53
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "8205",
+                    "name": "Isiah Pacheco",
+                    "position": "RB",
+                    "team": "DET",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": "Out",
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 3,
+                    "search_rank": 151
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "9480",
+                    "name": "Brenton Strange",
+                    "position": "TE",
+                    "team": "JAX",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "TE",
+                    "depth_chart_order": 1,
+                    "search_rank": 104
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "9487",
+                    "name": "Parker Washington",
+                    "position": "WR",
+                    "team": "JAX",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "SWR",
+                    "depth_chart_order": 1,
+                    "search_rank": 68
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "9500",
+                    "name": "Josh Downs",
+                    "position": "WR",
+                    "team": "KC",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "LWR",
+                    "depth_chart_order": 2,
+                    "search_rank": 111
+                  },
+                  "points": 0.0
+                }
+              ]
+            },
+            {
+              "roster_id": 7,
+              "team_name": "Don Bitij",
+              "username": "JorgeFdz",
+              "points": 0.0,
+              "lineup": [
+                {
+                  "slot": "QB",
+                  "player": {
+                    "player_id": "3163",
+                    "name": "Jared Goff",
+                    "position": "QB",
+                    "team": "DET",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "QB",
+                    "depth_chart_order": 1,
+                    "search_rank": 62
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "RB",
+                  "player": {
+                    "player_id": "4034",
+                    "name": "Christian McCaffrey",
+                    "position": "RB",
+                    "team": "SF",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 1,
+                    "search_rank": 4
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "RB",
+                  "player": {
+                    "player_id": "11579",
+                    "name": "Audric Estime",
+                    "position": "RB",
+                    "team": "NO",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 2,
+                    "search_rank": 190
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "WR",
+                  "player": {
+                    "player_id": "2216",
+                    "name": "Mike Evans",
+                    "position": "WR",
+                    "team": "SF",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": "Out",
+                    "injury_notes": "Tendinitis",
+                    "depth_chart_position": "LWR",
+                    "depth_chart_order": 1,
+                    "search_rank": 60
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "WR",
+                  "player": {
+                    "player_id": "5846",
+                    "name": "DK Metcalf",
+                    "position": "WR",
+                    "team": "PIT",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "LWR",
+                    "depth_chart_order": 1,
+                    "search_rank": 73
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "TE",
+                  "player": {
+                    "player_id": "4993",
+                    "name": "Mike Gesicki",
+                    "position": "TE",
+                    "team": "CIN",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "TE",
+                    "depth_chart_order": 1,
+                    "search_rank": 396
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "FLEX",
+                  "player": {
+                    "player_id": "10213",
+                    "name": "Tre Tucker",
+                    "position": "WR",
+                    "team": "LV",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RWR",
+                    "depth_chart_order": 1,
+                    "search_rank": 184
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "K",
+                  "player": {
+                    "player_id": "7839",
+                    "name": "Evan McPherson",
+                    "position": "K",
+                    "team": "CIN",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "K",
+                    "depth_chart_order": 1,
+                    "search_rank": 153
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "DEF",
+                  "player": {
+                    "player_id": "PHI",
+                    "name": "Eagles",
+                    "position": "DEF",
+                    "team": "PHI",
+                    "status": null,
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": null,
+                    "depth_chart_order": null,
+                    "search_rank": null
+                  },
+                  "points": 0.0
+                }
+              ],
+              "bench": [
+                {
+                  "player": {
+                    "player_id": "11560",
+                    "name": "Caleb Williams",
+                    "position": "QB",
+                    "team": "CHI",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "QB",
+                    "depth_chart_order": 1,
+                    "search_rank": 22
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "13287",
+                    "name": "Jeremiyah Love",
+                    "position": "RB",
+                    "team": "ARI",
+                    "status": "Inactive",
+                    "active": true,
+                    "injury_status": "IR",
+                    "injury_notes": "Sprain",
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 7,
+                    "search_rank": 15
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "6790",
+                    "name": "D'Andre Swift",
+                    "position": "RB",
+                    "team": "CHI",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 1,
+                    "search_rank": 46
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "6806",
+                    "name": "J.K. Dobbins",
+                    "position": "RB",
+                    "team": "JAX",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 2,
+                    "search_rank": 68
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "8136",
+                    "name": "Rachaad White",
+                    "position": "RB",
+                    "team": "WAS",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 3,
+                    "search_rank": 125
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "8137",
+                    "name": "George Pickens",
+                    "position": "WR",
+                    "team": "DAL",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RWR",
+                    "depth_chart_order": 2,
+                    "search_rank": 23
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "8210",
+                    "name": "Chig Okonkwo",
+                    "position": "TE",
+                    "team": "WAS",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "TE",
+                    "depth_chart_order": 1,
+                    "search_rank": 137
+                  },
+                  "points": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "matchup_id": 5,
+          "teams": [
+            {
+              "roster_id": 5,
+              "team_name": "Burros Negros",
+              "username": "Duarfo02",
+              "points": 0.0,
+              "lineup": [
+                {
+                  "slot": "QB",
+                  "player": {
+                    "player_id": "9228",
+                    "name": "Bryce Young",
+                    "position": "QB",
+                    "team": "CAR",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "QB",
+                    "depth_chart_order": 1,
+                    "search_rank": 130
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "RB",
+                  "player": {
+                    "player_id": "8408",
+                    "name": "Jordan Mason",
+                    "position": "RB",
+                    "team": "MIN",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 2,
+                    "search_rank": 91
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "RB",
+                  "player": {
+                    "player_id": "9221",
+                    "name": "Jahmyr Gibbs",
+                    "position": "RB",
+                    "team": "DET",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 1,
+                    "search_rank": 1
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "WR",
+                  "player": {
+                    "player_id": "4037",
+                    "name": "Chris Godwin Jr.",
+                    "position": "WR",
+                    "team": "TB",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "SWR",
+                    "depth_chart_order": 3,
+                    "search_rank": 88
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "WR",
+                  "player": {
+                    "player_id": "7526",
+                    "name": "Jaylen Waddle",
+                    "position": "WR",
+                    "team": "DEN",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RWR",
+                    "depth_chart_order": 2,
+                    "search_rank": 42
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "TE",
+                  "player": {
+                    "player_id": "11604",
+                    "name": "Brock Bowers",
+                    "position": "TE",
+                    "team": "LV",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "TE",
+                    "depth_chart_order": 1,
+                    "search_rank": 19
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "FLEX",
+                  "player": {
+                    "player_id": "8146",
+                    "name": "Garrett Wilson",
+                    "position": "WR",
+                    "team": "NYJ",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "LWR",
+                    "depth_chart_order": 1,
+                    "search_rank": 38
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "K",
+                  "player": {
+                    "player_id": "3451",
+                    "name": "Ka'imi Fairbairn",
+                    "position": "K",
+                    "team": "HOU",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "K",
+                    "depth_chart_order": 1,
+                    "search_rank": 128
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "DEF",
+                  "player": {
+                    "player_id": "DEN",
+                    "name": "Broncos",
+                    "position": "DEF",
+                    "team": "DEN",
+                    "status": null,
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": null,
+                    "depth_chart_order": null,
+                    "search_rank": null
+                  },
+                  "points": 0.0
+                }
+              ],
+              "bench": [
+                {
+                  "player": {
+                    "player_id": "13286",
+                    "name": "Jadarian Price",
+                    "position": "RB",
+                    "team": "SEA",
+                    "status": "Inactive",
+                    "active": true,
+                    "injury_status": "IR",
+                    "injury_notes": "Surgery",
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 9,
+                    "search_rank": 52
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "3286",
+                    "name": "Demarcus Robinson",
+                    "position": "WR",
+                    "team": "SF",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "LWR",
+                    "depth_chart_order": 5,
+                    "search_rank": 679
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "4035",
+                    "name": "Alvin Kamara",
+                    "position": "RB",
+                    "team": "NO",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 3,
+                    "search_rank": 119
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "4943",
+                    "name": "Sam Darnold",
+                    "position": "QB",
+                    "team": "SEA",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "QB",
+                    "depth_chart_order": 1,
+                    "search_rank": 92
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "8130",
+                    "name": "Trey McBride",
+                    "position": "TE",
+                    "team": "ARI",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "TE",
+                    "depth_chart_order": 1,
+                    "search_rank": 22
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "9508",
+                    "name": "Tyjae Spears",
+                    "position": "RB",
+                    "team": "TEN",
+                    "status": "Inactive",
+                    "active": true,
+                    "injury_status": "IR",
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 5,
+                    "search_rank": 122
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "CIN",
+                    "name": "Bengals",
+                    "position": "DEF",
+                    "team": "CIN",
+                    "status": null,
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": null,
+                    "depth_chart_order": null,
+                    "search_rank": null
+                  },
+                  "points": 0.0
+                }
+              ]
+            },
+            {
+              "roster_id": 8,
+              "team_name": "This Is Our Year",
+              "username": "juandelagarza",
+              "points": 0.0,
+              "lineup": [
+                {
+                  "slot": "QB",
+                  "player": {
+                    "player_id": "12522",
+                    "name": "Cam Ward",
+                    "position": "QB",
+                    "team": "TEN",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "QB",
+                    "depth_chart_order": 1,
+                    "search_rank": 116
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "RB",
+                  "player": {
+                    "player_id": "7594",
+                    "name": "Chuba Hubbard",
+                    "position": "RB",
+                    "team": "CAR",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 1,
+                    "search_rank": 66
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "RB",
+                  "player": {
+                    "player_id": "4866",
+                    "name": "Saquon Barkley",
+                    "position": "RB",
+                    "team": "PHI",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": "Out",
+                    "injury_notes": "Stinger",
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 1,
+                    "search_rank": 10
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "WR",
+                  "player": {
+                    "player_id": "7525",
+                    "name": "DeVonta Smith",
+                    "position": "WR",
+                    "team": "PHI",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": "Questionable",
+                    "injury_notes": null,
+                    "depth_chart_position": "LWR",
+                    "depth_chart_order": 1,
+                    "search_rank": 33
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "WR",
+                  "player": {
+                    "player_id": "12519",
+                    "name": "Luther Burden III",
+                    "position": "WR",
+                    "team": "CHI",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RWR",
+                    "depth_chart_order": 2,
+                    "search_rank": 40
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "TE",
+                  "player": {
+                    "player_id": "9484",
+                    "name": "Tucker Kraft",
+                    "position": "TE",
+                    "team": "GB",
+                    "status": "Inactive",
+                    "active": true,
+                    "injury_status": "IR",
+                    "injury_notes": "Surgery",
+                    "depth_chart_position": "TE",
+                    "depth_chart_order": 4,
+                    "search_rank": 65
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "FLEX",
+                  "player": {
+                    "player_id": "4147",
+                    "name": "Samaje Perine",
+                    "position": "RB",
+                    "team": "CIN",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 2,
+                    "search_rank": 456
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "K",
+                  "player": {
+                    "player_id": "13968",
+                    "name": "Drew Stevens",
+                    "position": "K",
+                    "team": "WAS",
+                    "status": "Inactive",
+                    "active": true,
+                    "injury_status": "IR",
+                    "injury_notes": "Strain",
+                    "depth_chart_position": "K",
+                    "depth_chart_order": 2,
+                    "search_rank": 630
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "DEF",
+                  "player": {
+                    "player_id": "SF",
+                    "name": "49ers",
+                    "position": "DEF",
+                    "team": "SF",
+                    "status": null,
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": null,
+                    "depth_chart_order": null,
+                    "search_rank": null
+                  },
+                  "points": 0.0
+                }
+              ],
+              "bench": [
+                {
+                  "player": {
+                    "player_id": "12489",
+                    "name": "RJ Harvey",
+                    "position": "RB",
+                    "team": "DEN",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 2,
+                    "search_rank": 56
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "421",
+                    "name": "Matthew Stafford",
+                    "position": "QB",
+                    "team": "LAR",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "QB",
+                    "depth_chart_order": 1,
+                    "search_rank": 65
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "5022",
+                    "name": "Dallas Goedert",
+                    "position": "TE",
+                    "team": "PHI",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": "Out",
+                    "injury_notes": null,
+                    "depth_chart_position": "TE",
+                    "depth_chart_order": 1,
+                    "search_rank": 94
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "5045",
+                    "name": "Courtland Sutton",
+                    "position": "WR",
+                    "team": "DEN",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "LWR",
+                    "depth_chart_order": 3,
+                    "search_rank": 72
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "5947",
+                    "name": "Jakobi Meyers",
+                    "position": "WR",
+                    "team": "JAX",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RWR",
+                    "depth_chart_order": 2,
+                    "search_rank": 77
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "6083",
+                    "name": "Matt Gay",
+                    "position": "K",
+                    "team": "LV",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "K",
+                    "depth_chart_order": 1,
+                    "search_rank": 239
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "8134",
+                    "name": "Khalil Shakir",
+                    "position": "WR",
+                    "team": "BUF",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "SWR",
+                    "depth_chart_order": 2,
+                    "search_rank": 120
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "9226",
+                    "name": "De'Von Achane",
+                    "position": "RB",
+                    "team": "MIA",
+                    "status": "Inactive",
+                    "active": true,
+                    "injury_status": "IR",
+                    "injury_notes": "Surgery",
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 6,
+                    "search_rank": 8
+                  },
+                  "points": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "matchup_id": 4,
+          "teams": [
+            {
+              "roster_id": 6,
+              "team_name": "ivasol",
+              "username": "ivasol",
+              "points": 0.0,
+              "lineup": [
+                {
+                  "slot": "QB",
+                  "player": {
+                    "player_id": "6770",
+                    "name": "Joe Burrow",
+                    "position": "QB",
+                    "team": "CIN",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": "Questionable",
+                    "injury_notes": "Soreness",
+                    "depth_chart_position": "QB",
+                    "depth_chart_order": 1,
+                    "search_rank": 15
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "RB",
+                  "player": {
+                    "player_id": "5850",
+                    "name": "Josh Jacobs",
+                    "position": "RB",
+                    "team": "GB",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": "Questionable",
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 1,
+                    "search_rank": 20
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "RB",
+                  "player": {
+                    "player_id": "5892",
+                    "name": "David Montgomery",
+                    "position": "RB",
+                    "team": "HOU",
+                    "status": "Inactive",
+                    "active": true,
+                    "injury_status": "IR",
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 3,
+                    "search_rank": 42
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "WR",
+                  "player": {
+                    "player_id": "11646",
+                    "name": "Jalen Coker",
+                    "position": "WR",
+                    "team": "CAR",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "SWR",
+                    "depth_chart_order": 2,
+                    "search_rank": 132
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "WR",
+                  "player": {
+                    "player_id": "13281",
+                    "name": "Jordyn Tyson",
+                    "position": "WR",
+                    "team": "NO",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RWR",
+                    "depth_chart_order": 3,
+                    "search_rank": 62
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "TE",
+                  "player": {
+                    "player_id": "7553",
+                    "name": "Kyle Pitts Sr.",
+                    "position": "TE",
+                    "team": "ATL",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "TE",
+                    "depth_chart_order": 1,
+                    "search_rank": 67
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "FLEX",
+                  "player": {
+                    "player_id": "12501",
+                    "name": "Matthew Golden",
+                    "position": "WR",
+                    "team": "GB",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RWR",
+                    "depth_chart_order": 2,
+                    "search_rank": 118
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "K",
+                  "player": {
+                    "player_id": "6650",
+                    "name": "Chase McLaughlin",
+                    "position": "K",
+                    "team": "TB",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "K",
+                    "depth_chart_order": 1,
+                    "search_rank": 199
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "DEF",
+                  "player": {
+                    "player_id": "WAS",
+                    "name": "Commanders",
+                    "position": "DEF",
+                    "team": "WAS",
+                    "status": null,
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": null,
+                    "depth_chart_order": null,
+                    "search_rank": null
+                  },
+                  "points": 0.0
+                }
+              ],
+              "bench": [
+                {
+                  "player": {
+                    "player_id": "11625",
+                    "name": "Adonai Mitchell",
+                    "position": "WR",
+                    "team": "NYJ",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RWR",
+                    "depth_chart_order": 2,
+                    "search_rank": 162
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "12504",
+                    "name": "Kaleb Johnson",
+                    "position": "RB",
+                    "team": "GB",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 4,
+                    "search_rank": 173
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "12534",
+                    "name": "Kyle Monangai",
+                    "position": "RB",
+                    "team": "CHI",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 2,
+                    "search_rank": 61
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "12540",
+                    "name": "Chimere Dike",
+                    "position": "WR",
+                    "team": "TEN",
+                    "status": "Inactive",
+                    "active": true,
+                    "injury_status": "IR",
+                    "injury_notes": null,
+                    "depth_chart_position": null,
+                    "depth_chart_order": 9,
+                    "search_rank": 175
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "13276",
+                    "name": "Omar Cooper Jr.",
+                    "position": "WR",
+                    "team": "NYJ",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "SWR",
+                    "depth_chart_order": 3,
+                    "search_rank": 151
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "5859",
+                    "name": "A.J. Brown",
+                    "position": "WR",
+                    "team": "NE",
+                    "status": "Inactive",
+                    "active": true,
+                    "injury_status": "IR",
+                    "injury_notes": null,
+                    "depth_chart_position": "LWR",
+                    "depth_chart_order": 6,
+                    "search_rank": 17
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "9493",
+                    "name": "Puka Nacua",
+                    "position": "WR",
+                    "team": "LAR",
+                    "status": "Inactive",
+                    "active": true,
+                    "injury_status": "IR",
+                    "injury_notes": "Sprain",
+                    "depth_chart_position": null,
+                    "depth_chart_order": 8,
+                    "search_rank": 4
+                  },
+                  "points": 0.0
+                }
+              ]
+            },
+            {
+              "roster_id": 12,
+              "team_name": "Los Mapachitos",
+              "username": "Juanpmv",
+              "points": 0.0,
+              "lineup": [
+                {
+                  "slot": "QB",
+                  "player": {
+                    "player_id": "6804",
+                    "name": "Jordan Love",
+                    "position": "QB",
+                    "team": "GB",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "QB",
+                    "depth_chart_order": 1,
+                    "search_rank": 66
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "RB",
+                  "player": {
+                    "player_id": "3198",
+                    "name": "Derrick Henry",
+                    "position": "RB",
+                    "team": "BAL",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 1,
+                    "search_rank": 7
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "RB",
+                  "player": {
+                    "player_id": "12490",
+                    "name": "Bhayshul Tuten",
+                    "position": "RB",
+                    "team": "JAX",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 1,
+                    "search_rank": 44
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "WR",
+                  "player": {
+                    "player_id": "7547",
+                    "name": "Amon-Ra St. Brown",
+                    "position": "WR",
+                    "team": "DET",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": "Out",
+                    "injury_notes": null,
+                    "depth_chart_position": "SWR",
+                    "depth_chart_order": 1,
+                    "search_rank": 7
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "WR",
+                  "player": {
+                    "player_id": "11635",
+                    "name": "Ladd McConkey",
+                    "position": "WR",
+                    "team": "LAC",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "SWR",
+                    "depth_chart_order": 1,
+                    "search_rank": 35
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "TE",
+                  "player": {
+                    "player_id": "12518",
+                    "name": "Tyler Warren",
+                    "position": "TE",
+                    "team": "IND",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": "Questionable",
+                    "injury_notes": null,
+                    "depth_chart_position": "TE",
+                    "depth_chart_order": 1,
+                    "search_rank": 49
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "FLEX",
+                  "player": {
+                    "player_id": "5967",
+                    "name": "Tony Pollard",
+                    "position": "RB",
+                    "team": "TEN",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 1,
+                    "search_rank": 63
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "K",
+                  "player": {
+                    "player_id": "11539",
+                    "name": "Jake Bates",
+                    "position": "K",
+                    "team": "DET",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "K",
+                    "depth_chart_order": 1,
+                    "search_rank": 148
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "DEF",
+                  "player": {
+                    "player_id": "TB",
+                    "name": "Buccaneers",
+                    "position": "DEF",
+                    "team": "TB",
+                    "status": null,
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": null,
+                    "depth_chart_order": null,
+                    "search_rank": null
+                  },
+                  "points": 0.0
+                }
+              ],
+              "bench": [
+                {
+                  "player": {
+                    "player_id": "13150",
+                    "name": "Darius Cooper",
+                    "position": "WR",
+                    "team": "PHI",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": "Out",
+                    "injury_notes": null,
+                    "depth_chart_position": "RWR",
+                    "depth_chart_order": 3,
+                    "search_rank": 658
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "13330",
+                    "name": "Kenyon Sadiq",
+                    "position": "TE",
+                    "team": "NYJ",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "TE",
+                    "depth_chart_order": 2,
+                    "search_rank": 109
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "8110",
+                    "name": "Jake Ferguson",
+                    "position": "TE",
+                    "team": "DAL",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": "Out",
+                    "injury_notes": "Sprain",
+                    "depth_chart_position": "TE",
+                    "depth_chart_order": 1,
+                    "search_rank": 97
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "9486",
+                    "name": "Dontayvion Wicks",
+                    "position": "WR",
+                    "team": "PHI",
+                    "status": "Inactive",
+                    "active": true,
+                    "injury_status": "IR",
+                    "injury_notes": null,
+                    "depth_chart_position": "RWR",
+                    "depth_chart_order": 6,
+                    "search_rank": 203
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "96",
+                    "name": "Aaron Rodgers",
+                    "position": "QB",
+                    "team": null,
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": null,
+                    "depth_chart_order": null,
+                    "search_rank": 186
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "BUF",
+                    "name": "Bills",
+                    "position": "DEF",
+                    "team": "BUF",
+                    "status": null,
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": null,
+                    "depth_chart_order": null,
+                    "search_rank": null
+                  },
+                  "points": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "matchup_id": 1,
+          "teams": [
+            {
+              "roster_id": 10,
+              "team_name": "FearNando Mendoza",
+              "username": "Hyrum75",
+              "points": 0.0,
+              "lineup": [
+                {
+                  "slot": "QB",
+                  "player": {
+                    "player_id": "9758",
+                    "name": "C.J. Stroud",
+                    "position": "QB",
+                    "team": "HOU",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "QB",
+                    "depth_chart_order": 1,
+                    "search_rank": 102
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "RB",
+                  "player": {
+                    "player_id": "12507",
+                    "name": "Omarion Hampton",
+                    "position": "RB",
+                    "team": "LAC",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 1,
+                    "search_rank": 12
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "RB",
+                  "player": {
+                    "player_id": "8155",
+                    "name": "Breece Hall",
+                    "position": "RB",
+                    "team": "NYJ",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 1,
+                    "search_rank": 27
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "WR",
+                  "player": {
+                    "player_id": "6786",
+                    "name": "CeeDee Lamb",
+                    "position": "WR",
+                    "team": "DAL",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "LWR",
+                    "depth_chart_order": 1,
+                    "search_rank": 10
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "WR",
+                  "player": {
+                    "player_id": "6801",
+                    "name": "Tee Higgins",
+                    "position": "WR",
+                    "team": "CIN",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RWR",
+                    "depth_chart_order": 2,
+                    "search_rank": 36
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "TE",
+                  "player": {
+                    "player_id": "12506",
+                    "name": "Harold Fannin Jr.",
+                    "position": "TE",
+                    "team": "CLE",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "TE",
+                    "depth_chart_order": 1,
+                    "search_rank": 63
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "FLEX",
+                  "player": {
+                    "player_id": "12492",
+                    "name": "Pat Bryant",
+                    "position": "WR",
+                    "team": "DEN",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "SWR",
+                    "depth_chart_order": 1,
+                    "search_rank": 172
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "K",
+                  "player": {
+                    "player_id": "11792",
+                    "name": "Will Reichard",
+                    "position": "K",
+                    "team": "MIN",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "K",
+                    "depth_chart_order": 1,
+                    "search_rank": 171
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "DEF",
+                  "player": {
+                    "player_id": "SEA",
+                    "name": "Seahawks",
+                    "position": "DEF",
+                    "team": "SEA",
+                    "status": null,
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": null,
+                    "depth_chart_order": null,
+                    "search_rank": null
+                  },
+                  "points": 0.0
+                }
+              ],
+              "bench": [
+                {
+                  "player": {
+                    "player_id": "11566",
+                    "name": "Jayden Daniels",
+                    "position": "QB",
+                    "team": "WAS",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": "Questionable",
+                    "injury_notes": null,
+                    "depth_chart_position": "QB",
+                    "depth_chart_order": 1,
+                    "search_rank": 20
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "11620",
+                    "name": "Rome Odunze",
+                    "position": "WR",
+                    "team": "CHI",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "LWR",
+                    "depth_chart_order": 1,
+                    "search_rank": 65
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "11655",
+                    "name": "Tyrone Tracy Jr.",
+                    "position": "RB",
+                    "team": "NYG",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 2,
+                    "search_rank": 110
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "13296",
+                    "name": "Caleb Douglas",
+                    "position": "WR",
+                    "team": "MIA",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RWR",
+                    "depth_chart_order": 1,
+                    "search_rank": 199
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "8132",
+                    "name": "Tyler Allgeier",
+                    "position": "RB",
+                    "team": "ARI",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 1,
+                    "search_rank": 89
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "8154",
+                    "name": "Brian Robinson Jr.",
+                    "position": "RB",
+                    "team": "ATL",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 2,
+                    "search_rank": 80
+                  },
+                  "points": 0.0
+                }
+              ]
+            },
+            {
+              "roster_id": 11,
+              "team_name": "Makeroth",
+              "username": "Makeroth",
+              "points": 0.0,
+              "lineup": [
+                {
+                  "slot": "QB",
+                  "player": {
+                    "player_id": "4984",
+                    "name": "Josh Allen",
+                    "position": "QB",
+                    "team": "BUF",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "QB",
+                    "depth_chart_order": 1,
+                    "search_rank": 4
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "RB",
+                  "player": {
+                    "player_id": "12527",
+                    "name": "Ashton Jeanty",
+                    "position": "RB",
+                    "team": "LV",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 1,
+                    "search_rank": 12
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "RB",
+                  "player": {
+                    "player_id": "9506",
+                    "name": "Sean Tucker",
+                    "position": "RB",
+                    "team": "TB",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 2,
+                    "search_rank": 155
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "WR",
+                  "player": {
+                    "player_id": "12526",
+                    "name": "Tetairoa McMillan",
+                    "position": "WR",
+                    "team": "CAR",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "LWR",
+                    "depth_chart_order": 1,
+                    "search_rank": 38
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "WR",
+                  "player": {
+                    "player_id": "13317",
+                    "name": "Ted Hurst III",
+                    "position": "WR",
+                    "team": "TB",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RWR",
+                    "depth_chart_order": 2,
+                    "search_rank": 196
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "TE",
+                  "player": {
+                    "player_id": "5844",
+                    "name": "T.J. Hockenson",
+                    "position": "TE",
+                    "team": "MIN",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": "Questionable",
+                    "injury_notes": null,
+                    "depth_chart_position": "TE",
+                    "depth_chart_order": 1,
+                    "search_rank": 128
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "FLEX",
+                  "player": {
+                    "player_id": "9509",
+                    "name": "Bijan Robinson",
+                    "position": "RB",
+                    "team": "ATL",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": "Questionable",
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 1,
+                    "search_rank": 1
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "K",
+                  "player": {
+                    "player_id": "7042",
+                    "name": "Tyler Bass",
+                    "position": "K",
+                    "team": "BUF",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "K",
+                    "depth_chart_order": 1,
+                    "search_rank": 288
+                  },
+                  "points": 0.0
+                },
+                {
+                  "slot": "DEF",
+                  "player": {
+                    "player_id": "CHI",
+                    "name": "Bears",
+                    "position": "DEF",
+                    "team": "CHI",
+                    "status": null,
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": null,
+                    "depth_chart_order": null,
+                    "search_rank": null
+                  },
+                  "points": 0.0
+                }
+              ],
+              "bench": [
+                {
+                  "player": {
+                    "player_id": "11435",
+                    "name": "Emanuel Wilson",
+                    "position": "RB",
+                    "team": "SEA",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 2,
+                    "search_rank": 161
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "13279",
+                    "name": "Carnell Tate",
+                    "position": "WR",
+                    "team": "TEN",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": "Out",
+                    "injury_notes": null,
+                    "depth_chart_position": "RWR",
+                    "depth_chart_order": 1,
+                    "search_rank": 61
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "13337",
+                    "name": "Emmett Johnson",
+                    "position": "RB",
+                    "team": "KC",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 2,
+                    "search_rank": 113
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "13670",
+                    "name": "Harrison Wallace III",
+                    "position": "WR",
+                    "team": "ARI",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "LWR",
+                    "depth_chart_order": 1,
+                    "search_rank": 615
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "5927",
+                    "name": "Terry McLaurin",
+                    "position": "WR",
+                    "team": "WAS",
+                    "status": "Inactive",
+                    "active": true,
+                    "injury_status": "IR",
+                    "injury_notes": "Surgery",
+                    "depth_chart_position": null,
+                    "depth_chart_order": 6,
+                    "search_rank": 55
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "7523",
+                    "name": "Trevor Lawrence",
+                    "position": "QB",
+                    "team": "JAX",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": "Out",
+                    "injury_notes": null,
+                    "depth_chart_position": "QB",
+                    "depth_chart_order": 1,
+                    "search_rank": 42
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "7694",
+                    "name": "Tommy Tremble",
+                    "position": "TE",
+                    "team": "CAR",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "TE",
+                    "depth_chart_order": 1,
+                    "search_rank": 597
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "8142",
+                    "name": "Alec Pierce",
+                    "position": "WR",
+                    "team": "IND",
+                    "status": "Inactive",
+                    "active": true,
+                    "injury_status": "IR",
+                    "injury_notes": null,
+                    "depth_chart_position": "LWR",
+                    "depth_chart_order": 7,
+                    "search_rank": 94
+                  },
+                  "points": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "transactions": [
+        {
+          "transaction_id": "1441423695909253120",
+          "week": 16,
+          "type": "free_agent",
+          "status": "complete",
+          "created": 1798024698763,
+          "roster_ids": [
+            10
+          ],
+          "adds": [],
+          "drops": [
+            {
+              "player": {
+                "player_id": "12495",
+                "name": "Ollie Gordon II",
+                "position": "RB",
+                "team": "MIA",
+                "status": "Active",
+                "active": true,
+                "injury_status": "Out",
+                "injury_notes": "Soreness",
+                "depth_chart_position": "RB",
+                "depth_chart_order": 1,
+                "search_rank": 385
+              },
+              "roster_id": 10,
+              "team_name": "FearNando Mendoza"
+            }
+          ],
+          "waiver_bid": null
+        },
+        {
+          "transaction_id": "1441380358485475328",
+          "week": 16,
+          "type": "free_agent",
+          "status": "complete",
+          "created": 1798014366316,
+          "roster_ids": [
+            2
+          ],
+          "adds": [
+            {
+              "player": {
+                "player_id": "5995",
+                "name": "Justice Hill",
+                "position": "RB",
+                "team": "BAL",
+                "status": "Active",
+                "active": true,
+                "injury_status": "Questionable",
+                "injury_notes": null,
+                "depth_chart_position": "RB",
+                "depth_chart_order": 2,
+                "search_rank": 220
+              },
+              "roster_id": 2,
+              "team_name": "Horsepower"
+            }
+          ],
+          "drops": [
+            {
+              "player": {
+                "player_id": "11729",
+                "name": "Sione Vaki",
+                "position": "RB",
+                "team": "DET",
+                "status": "Active",
+                "active": true,
+                "injury_status": "Out",
+                "injury_notes": null,
+                "depth_chart_position": "RB",
+                "depth_chart_order": 2,
+                "search_rank": 527
+              },
+              "roster_id": 2,
+              "team_name": "Horsepower"
+            }
+          ],
+          "waiver_bid": null
+        },
+        {
+          "transaction_id": "1441380226884984832",
+          "week": 16,
+          "type": "free_agent",
+          "status": "complete",
+          "created": 1798014334941,
+          "roster_ids": [
+            2
+          ],
+          "adds": [
+            {
+              "player": {
+                "player_id": "NO",
+                "name": "Saints",
+                "position": "DEF",
+                "team": "NO",
+                "status": null,
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": null,
+                "depth_chart_order": null,
+                "search_rank": null
+              },
+              "roster_id": 2,
+              "team_name": "Horsepower"
+            }
+          ],
+          "drops": [
+            {
+              "player": {
+                "player_id": "GB",
+                "name": "Packers",
+                "position": "DEF",
+                "team": "GB",
+                "status": null,
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": null,
+                "depth_chart_order": null,
+                "search_rank": null
+              },
+              "roster_id": 2,
+              "team_name": "Horsepower"
+            }
+          ],
+          "waiver_bid": null
+        }
+      ]
     }
   ]
 }
