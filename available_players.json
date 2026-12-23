@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:37:51.089542+00:00",
+  "generated_at": "2026-12-23T22:51:36.285163+00:00",
   "player_database_source": "cache",
   "schema_version": 4,
   "league_id": "1394662729981120512",
@@ -177,6 +177,19 @@
         "search_rank": 203
       },
       {
+        "player_id": "1373",
+        "name": "Geno Smith",
+        "position": "QB",
+        "team": "NYJ",
+        "status": "Active",
+        "active": true,
+        "injury_status": null,
+        "injury_notes": null,
+        "depth_chart_position": "QB",
+        "depth_chart_order": 1,
+        "search_rank": 210
+      },
+      {
         "player_id": "11565",
         "name": "J.J. McCarthy",
         "position": "QB",
@@ -227,19 +240,6 @@
         "depth_chart_position": "QB",
         "depth_chart_order": 3,
         "search_rank": 242
-      },
-      {
-        "player_id": "1166",
-        "name": "Kirk Cousins",
-        "position": "QB",
-        "team": "MIN",
-        "status": "Active",
-        "active": true,
-        "injury_status": null,
-        "injury_notes": null,
-        "depth_chart_position": "QB",
-        "depth_chart_order": 1,
-        "search_rank": 260
       },
       {
         "player_id": "11851",
