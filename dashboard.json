@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:43:55.234428+00:00",
+  "generated_at": "2026-12-24T22:47:42.703643+00:00",
   "player_database_source": "cache",
   "schema_version": 4,
   "league_id": "1394662729981120512",
@@ -1257,20 +1257,33 @@
         "search_rank": 125
       },
       {
-        "player_id": "11647",
-        "name": "Kimani Vidal",
+        "player_id": "12469",
+        "name": "Dylan Sampson",
         "position": "RB",
-        "team": "LAC",
+        "team": "CLE",
         "status": "Active",
         "active": true,
-        "injury_status": "Questionable",
-        "injury_notes": "Sprain",
+        "injury_status": null,
+        "injury_notes": null,
         "depth_chart_position": "RB",
-        "depth_chart_order": 3,
-        "search_rank": 141
+        "depth_chart_order": 2,
+        "search_rank": 129
       }
     ],
     "WR": [
+      {
+        "player_id": "5927",
+        "name": "Terry McLaurin",
+        "position": "WR",
+        "team": "WAS",
+        "status": "Inactive",
+        "active": true,
+        "injury_status": "IR",
+        "injury_notes": "Surgery",
+        "depth_chart_position": null,
+        "depth_chart_order": 6,
+        "search_rank": 55
+      },
       {
         "player_id": "11628",
         "name": "Marvin Harrison Jr.",
@@ -1324,6 +1337,19 @@
         "search_rank": 91
       },
       {
+        "player_id": "8142",
+        "name": "Alec Pierce",
+        "position": "WR",
+        "team": "IND",
+        "status": "Inactive",
+        "active": true,
+        "injury_status": "IR",
+        "injury_notes": null,
+        "depth_chart_position": "LWR",
+        "depth_chart_order": 9,
+        "search_rank": 94
+      },
+      {
         "player_id": "10222",
         "name": "Jayden Reed",
         "position": "WR",
@@ -1374,32 +1400,6 @@
         "depth_chart_position": "RWR",
         "depth_chart_order": 4,
         "search_rank": 107
-      },
-      {
-        "player_id": "11624",
-        "name": "Xavier Worthy",
-        "position": "WR",
-        "team": "KC",
-        "status": "Active",
-        "active": true,
-        "injury_status": null,
-        "injury_notes": null,
-        "depth_chart_position": "RWR",
-        "depth_chart_order": 3,
-        "search_rank": 122
-      },
-      {
-        "player_id": "12484",
-        "name": "Jayden Higgins",
-        "position": "WR",
-        "team": "HOU",
-        "status": "Inactive",
-        "active": true,
-        "injury_status": "IR",
-        "injury_notes": "Surgery",
-        "depth_chart_position": null,
-        "depth_chart_order": 10,
-        "search_rank": 126
       }
     ],
     "TE": [
@@ -1785,10 +1785,10 @@
         "search_rank": null
       },
       {
-        "player_id": "GB",
-        "name": "Packers",
+        "player_id": "NYJ",
+        "name": "Jets",
         "position": "DEF",
-        "team": "GB",
+        "team": "NYJ",
         "status": null,
         "active": true,
         "injury_status": null,
