@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T05:51:36.178526+00:00",
-  "player_database_source": "cache",
+  "generated_at": "2026-12-25T13:36:44.320349+00:00",
+  "player_database_source": "sleeper_api",
   "schema_version": 4,
   "league_id": "1394662729981120512",
   "season": "2026",
@@ -688,7 +688,7 @@
             "injury_status": null,
             "injury_notes": null,
             "depth_chart_position": "LWR",
-            "depth_chart_order": 2,
+            "depth_chart_order": 1,
             "search_rank": 153
           },
           "roster_id": 10,
@@ -915,7 +915,7 @@
             "injury_status": "Questionable",
             "injury_notes": null,
             "depth_chart_position": "SWR",
-            "depth_chart_order": 1,
+            "depth_chart_order": 2,
             "search_rank": 111
           },
           "roster_id": 10,
@@ -1201,7 +1201,7 @@
         "injury_status": "IR",
         "injury_notes": null,
         "depth_chart_position": "RB",
-        "depth_chart_order": 4,
+        "depth_chart_order": 5,
         "search_rank": 92
       },
       {
@@ -1227,7 +1227,7 @@
         "injury_status": "IR",
         "injury_notes": null,
         "depth_chart_position": "RB",
-        "depth_chart_order": 6,
+        "depth_chart_order": 7,
         "search_rank": 114
       },
       {
@@ -1250,7 +1250,7 @@
         "team": "JAX",
         "status": "Active",
         "active": true,
-        "injury_status": "Questionable",
+        "injury_status": null,
         "injury_notes": null,
         "depth_chart_position": "RB",
         "depth_chart_order": 3,
@@ -1281,7 +1281,7 @@
         "injury_status": "IR",
         "injury_notes": "Surgery",
         "depth_chart_position": null,
-        "depth_chart_order": 6,
+        "depth_chart_order": 5,
         "search_rank": 55
       },
       {
@@ -1462,7 +1462,7 @@
         "team": "LAC",
         "status": "Active",
         "active": true,
-        "injury_status": "Questionable",
+        "injury_status": null,
         "injury_notes": null,
         "depth_chart_position": "TE",
         "depth_chart_order": 1,
@@ -1581,7 +1581,7 @@
         "team": "PIT",
         "status": "Active",
         "active": true,
-        "injury_status": "Questionable",
+        "injury_status": null,
         "injury_notes": null,
         "depth_chart_position": "K",
         "depth_chart_order": 1,
