@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T22:47:50.968030+00:00",
+  "generated_at": "2026-12-26T05:44:26.753117+00:00",
   "player_database_source": "cache",
   "schema_version": 4,
   "league_id": "1394662729981120512",
@@ -476,7 +476,7 @@
   "current_matchup": {
     "week": 16,
     "matchup_id": 1,
-    "my_points": 23.56,
+    "my_points": 55.16,
     "my_lineup": [
       {
         "slot": "QB",
@@ -627,7 +627,7 @@
       "roster_id": 11,
       "team_name": "Makeroth",
       "username": "Makeroth",
-      "points": 22.9,
+      "points": 66.04,
       "lineup": [
         {
           "slot": "QB",
@@ -8950,8 +8950,8 @@
     },
     {
       "week": 16,
-      "result": "W",
-      "points": 23.56,
+      "result": "L",
+      "points": 55.16,
       "lineup": [
         {
           "slot": "QB",
@@ -9070,7 +9070,7 @@
             "depth_chart_order": 1,
             "search_rank": 172
           },
-          "points": 5.5
+          "points": 29.1
         },
         {
           "slot": "K",
@@ -9104,7 +9104,7 @@
             "depth_chart_order": null,
             "search_rank": null
           },
-          "points": 0.0
+          "points": 8.0
         }
       ],
       "bench": [
@@ -9209,7 +9209,7 @@
         "roster_id": 11,
         "team_name": "Makeroth",
         "username": "Makeroth",
-        "points": 22.9,
+        "points": 66.04,
         "lineup": [
           {
             "slot": "QB",
@@ -9226,7 +9226,7 @@
               "depth_chart_order": 1,
               "search_rank": 4
             },
-            "points": 10.9
+            "points": 37.14
           },
           {
             "slot": "RB",
@@ -9328,7 +9328,7 @@
               "depth_chart_order": 1,
               "search_rank": 161
             },
-            "points": 0.0
+            "points": 15.9
           },
           {
             "slot": "K",
@@ -9345,7 +9345,7 @@
               "depth_chart_order": 1,
               "search_rank": 288
             },
-            "points": 5.0
+            "points": 6.0
           },
           {
             "slot": "DEF",
