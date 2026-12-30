@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T14:10:19.765860+00:00",
+  "generated_at": "2026-12-30T23:39:23.241333+00:00",
   "player_database_source": "cache",
   "schema_version": 4,
   "league_id": "1394662729981120512",
@@ -1342,17 +1342,17 @@
         {
           "slot": "RB2",
           "player": {
-            "player_id": "7021",
-            "name": "Rico Dowdle",
+            "player_id": "9753",
+            "name": "Zach Charbonnet",
             "position": "RB",
-            "team": "PIT",
+            "team": "SEA",
             "status": "Active",
             "active": true,
-            "injury_status": null,
+            "injury_status": "Out",
             "injury_notes": null,
             "depth_chart_position": "RB",
-            "depth_chart_order": 2,
-            "search_rank": 65
+            "depth_chart_order": 1,
+            "search_rank": 101
           }
         },
         {
@@ -1467,6 +1467,19 @@
           "search_rank": 679
         },
         {
+          "player_id": "7021",
+          "name": "Rico Dowdle",
+          "position": "RB",
+          "team": "PIT",
+          "status": "Active",
+          "active": true,
+          "injury_status": null,
+          "injury_notes": null,
+          "depth_chart_position": "RB",
+          "depth_chart_order": 2,
+          "search_rank": 65
+        },
+        {
           "player_id": "8148",
           "name": "Jameson Williams",
           "position": "WR",
@@ -1517,19 +1530,6 @@
           "depth_chart_position": "LWR",
           "depth_chart_order": 2,
           "search_rank": 111
-        },
-        {
-          "player_id": "9753",
-          "name": "Zach Charbonnet",
-          "position": "RB",
-          "team": "SEA",
-          "status": "Active",
-          "active": true,
-          "injury_status": "Out",
-          "injury_notes": null,
-          "depth_chart_position": "RB",
-          "depth_chart_order": 1,
-          "search_rank": 101
         }
       ],
       "reserve": [
@@ -5101,17 +5101,17 @@
         {
           "slot": "WR2",
           "player": {
-            "player_id": "13670",
-            "name": "Harrison Wallace III",
+            "player_id": "13301",
+            "name": "Antonio Williams",
             "position": "WR",
-            "team": "ARI",
+            "team": "WAS",
             "status": "Active",
             "active": true,
             "injury_status": null,
             "injury_notes": null,
             "depth_chart_position": "LWR",
-            "depth_chart_order": 1,
-            "search_rank": 615
+            "depth_chart_order": 2,
+            "search_rank": 156
           }
         },
         {
@@ -5133,17 +5133,17 @@
         {
           "slot": "FLEX",
           "player": {
-            "player_id": "11435",
-            "name": "Emanuel Wilson",
+            "player_id": "9509",
+            "name": "Bijan Robinson",
             "position": "RB",
-            "team": "SEA",
+            "team": "ATL",
             "status": "Active",
             "active": true,
-            "injury_status": null,
+            "injury_status": "Out",
             "injury_notes": null,
             "depth_chart_position": "RB",
-            "depth_chart_order": 2,
-            "search_rank": 161
+            "depth_chart_order": 1,
+            "search_rank": 1
           }
         },
         {
@@ -5165,12 +5165,12 @@
         {
           "slot": "DEF",
           "player": {
-            "player_id": "0",
-            "name": "0",
-            "position": null,
-            "team": null,
+            "player_id": "CLE",
+            "name": "Browns",
+            "position": "DEF",
+            "team": "CLE",
             "status": null,
-            "active": null,
+            "active": true,
             "injury_status": null,
             "injury_notes": null,
             "depth_chart_position": null,
@@ -5180,6 +5180,19 @@
         }
       ],
       "bench": [
+        {
+          "player_id": "11435",
+          "name": "Emanuel Wilson",
+          "position": "RB",
+          "team": "SEA",
+          "status": "Active",
+          "active": true,
+          "injury_status": null,
+          "injury_notes": null,
+          "depth_chart_position": "RB",
+          "depth_chart_order": 2,
+          "search_rank": 161
+        },
         {
           "player_id": "13279",
           "name": "Carnell Tate",
@@ -5194,19 +5207,6 @@
           "search_rank": 61
         },
         {
-          "player_id": "13301",
-          "name": "Antonio Williams",
-          "position": "WR",
-          "team": "WAS",
-          "status": "Active",
-          "active": true,
-          "injury_status": null,
-          "injury_notes": null,
-          "depth_chart_position": "LWR",
-          "depth_chart_order": 2,
-          "search_rank": 156
-        },
-        {
           "player_id": "13317",
           "name": "Ted Hurst III",
           "position": "WR",
@@ -5218,6 +5218,19 @@
           "depth_chart_position": "RWR",
           "depth_chart_order": 2,
           "search_rank": 196
+        },
+        {
+          "player_id": "13670",
+          "name": "Harrison Wallace III",
+          "position": "WR",
+          "team": "ARI",
+          "status": "Active",
+          "active": true,
+          "injury_status": null,
+          "injury_notes": null,
+          "depth_chart_position": "LWR",
+          "depth_chart_order": 1,
+          "search_rank": 615
         },
         {
           "player_id": "7523",
@@ -5244,32 +5257,6 @@
           "depth_chart_position": "TE",
           "depth_chart_order": 1,
           "search_rank": 597
-        },
-        {
-          "player_id": "9509",
-          "name": "Bijan Robinson",
-          "position": "RB",
-          "team": "ATL",
-          "status": "Active",
-          "active": true,
-          "injury_status": "Out",
-          "injury_notes": null,
-          "depth_chart_position": "RB",
-          "depth_chart_order": 1,
-          "search_rank": 1
-        },
-        {
-          "player_id": "CLE",
-          "name": "Browns",
-          "position": "DEF",
-          "team": "CLE",
-          "status": null,
-          "active": true,
-          "injury_status": null,
-          "injury_notes": null,
-          "depth_chart_position": null,
-          "depth_chart_order": null,
-          "search_rank": null
         }
       ],
       "reserve": [],
@@ -87011,17 +86998,17 @@
                 {
                   "slot": "WR",
                   "player": {
-                    "player_id": "13670",
-                    "name": "Harrison Wallace III",
+                    "player_id": "13301",
+                    "name": "Antonio Williams",
                     "position": "WR",
-                    "team": "ARI",
+                    "team": "WAS",
                     "status": "Active",
                     "active": true,
                     "injury_status": null,
                     "injury_notes": null,
                     "depth_chart_position": "LWR",
-                    "depth_chart_order": 1,
-                    "search_rank": 615
+                    "depth_chart_order": 2,
+                    "search_rank": 156
                   },
                   "points": 0.0
                 },
@@ -87045,17 +87032,17 @@
                 {
                   "slot": "FLEX",
                   "player": {
-                    "player_id": "11435",
-                    "name": "Emanuel Wilson",
+                    "player_id": "9509",
+                    "name": "Bijan Robinson",
                     "position": "RB",
-                    "team": "SEA",
+                    "team": "ATL",
                     "status": "Active",
                     "active": true,
-                    "injury_status": null,
+                    "injury_status": "Out",
                     "injury_notes": null,
                     "depth_chart_position": "RB",
-                    "depth_chart_order": 2,
-                    "search_rank": 161
+                    "depth_chart_order": 1,
+                    "search_rank": 1
                   },
                   "points": 0.0
                 },
@@ -87079,12 +87066,12 @@
                 {
                   "slot": "DEF",
                   "player": {
-                    "player_id": "0",
-                    "name": "0",
-                    "position": null,
-                    "team": null,
+                    "player_id": "CLE",
+                    "name": "Browns",
+                    "position": "DEF",
+                    "team": "CLE",
                     "status": null,
-                    "active": null,
+                    "active": true,
                     "injury_status": null,
                     "injury_notes": null,
                     "depth_chart_position": null,
@@ -87095,6 +87082,22 @@
                 }
               ],
               "bench": [
+                {
+                  "player": {
+                    "player_id": "11435",
+                    "name": "Emanuel Wilson",
+                    "position": "RB",
+                    "team": "SEA",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 2,
+                    "search_rank": 161
+                  },
+                  "points": 0.0
+                },
                 {
                   "player": {
                     "player_id": "13279",
@@ -87113,22 +87116,6 @@
                 },
                 {
                   "player": {
-                    "player_id": "13301",
-                    "name": "Antonio Williams",
-                    "position": "WR",
-                    "team": "WAS",
-                    "status": "Active",
-                    "active": true,
-                    "injury_status": null,
-                    "injury_notes": null,
-                    "depth_chart_position": "LWR",
-                    "depth_chart_order": 2,
-                    "search_rank": 156
-                  },
-                  "points": 0.0
-                },
-                {
-                  "player": {
                     "player_id": "13317",
                     "name": "Ted Hurst III",
                     "position": "WR",
@@ -87140,6 +87127,22 @@
                     "depth_chart_position": "RWR",
                     "depth_chart_order": 2,
                     "search_rank": 196
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "13670",
+                    "name": "Harrison Wallace III",
+                    "position": "WR",
+                    "team": "ARI",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "LWR",
+                    "depth_chart_order": 1,
+                    "search_rank": 615
                   },
                   "points": 0.0
                 },
@@ -87172,38 +87175,6 @@
                     "depth_chart_position": "TE",
                     "depth_chart_order": 1,
                     "search_rank": 597
-                  },
-                  "points": 0.0
-                },
-                {
-                  "player": {
-                    "player_id": "9509",
-                    "name": "Bijan Robinson",
-                    "position": "RB",
-                    "team": "ATL",
-                    "status": "Active",
-                    "active": true,
-                    "injury_status": "Out",
-                    "injury_notes": null,
-                    "depth_chart_position": "RB",
-                    "depth_chart_order": 1,
-                    "search_rank": 1
-                  },
-                  "points": 0.0
-                },
-                {
-                  "player": {
-                    "player_id": "CLE",
-                    "name": "Browns",
-                    "position": "DEF",
-                    "team": "CLE",
-                    "status": null,
-                    "active": true,
-                    "injury_status": null,
-                    "injury_notes": null,
-                    "depth_chart_position": null,
-                    "depth_chart_order": null,
-                    "search_rank": null
                   },
                   "points": 0.0
                 }
