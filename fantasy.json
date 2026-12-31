@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T14:23:30.592571+00:00",
-  "player_database_source": "sleeper_api",
+  "generated_at": "2026-12-31T23:29:30.719333+00:00",
+  "player_database_source": "cache",
   "schema_version": 4,
   "league_id": "1394662729981120512",
   "season": "2026",
@@ -414,17 +414,17 @@
         {
           "slot": "WR1",
           "player": {
-            "player_id": "8167",
-            "name": "Christian Watson",
+            "player_id": "8112",
+            "name": "Drake London",
             "position": "WR",
-            "team": "GB",
+            "team": "ATL",
             "status": "Active",
             "active": true,
-            "injury_status": null,
+            "injury_status": "Questionable",
             "injury_notes": null,
             "depth_chart_position": "LWR",
-            "depth_chart_order": 2,
-            "search_rank": 64
+            "depth_chart_order": 1,
+            "search_rank": 19
           }
         },
         {
@@ -462,17 +462,17 @@
         {
           "slot": "FLEX",
           "player": {
-            "player_id": "4983",
-            "name": "DJ Moore",
+            "player_id": "8167",
+            "name": "Christian Watson",
             "position": "WR",
-            "team": "BUF",
+            "team": "GB",
             "status": "Active",
             "active": true,
-            "injury_status": "Questionable",
+            "injury_status": null,
             "injury_notes": null,
             "depth_chart_position": "LWR",
-            "depth_chart_order": 1,
-            "search_rank": 49
+            "depth_chart_order": 2,
+            "search_rank": 64
           }
         },
         {
@@ -494,12 +494,12 @@
         {
           "slot": "DEF",
           "player": {
-            "player_id": "0",
-            "name": "0",
-            "position": null,
-            "team": null,
+            "player_id": "PIT",
+            "name": "Steelers",
+            "position": "DEF",
+            "team": "PIT",
             "status": null,
-            "active": null,
+            "active": true,
             "injury_status": null,
             "injury_notes": null,
             "depth_chart_position": null,
@@ -521,19 +521,6 @@
           "depth_chart_position": "QB",
           "depth_chart_order": 1,
           "search_rank": 686
-        },
-        {
-          "player_id": "12482",
-          "name": "Savion Williams",
-          "position": "WR",
-          "team": "GB",
-          "status": "Active",
-          "active": true,
-          "injury_status": null,
-          "injury_notes": null,
-          "depth_chart_position": "SWR",
-          "depth_chart_order": 3,
-          "search_rank": 679
         },
         {
           "player_id": "12499",
@@ -562,17 +549,30 @@
           "search_rank": 45
         },
         {
-          "player_id": "12787",
-          "name": "Josh Williams",
-          "position": "RB",
-          "team": "TB",
+          "player_id": "1479",
+          "name": "Keenan Allen",
+          "position": "WR",
+          "team": "SF",
           "status": "Active",
           "active": true,
           "injury_status": null,
           "injury_notes": null,
-          "depth_chart_position": "RB",
-          "depth_chart_order": 2,
-          "search_rank": 655
+          "depth_chart_position": "RWR",
+          "depth_chart_order": 3,
+          "search_rank": 180
+        },
+        {
+          "player_id": "4983",
+          "name": "DJ Moore",
+          "position": "WR",
+          "team": "BUF",
+          "status": "Active",
+          "active": true,
+          "injury_status": "Questionable",
+          "injury_notes": null,
+          "depth_chart_position": "LWR",
+          "depth_chart_order": 1,
+          "search_rank": 49
         },
         {
           "player_id": "7002",
@@ -586,32 +586,6 @@
           "depth_chart_position": "TE",
           "depth_chart_order": 1,
           "search_rank": 103
-        },
-        {
-          "player_id": "8112",
-          "name": "Drake London",
-          "position": "WR",
-          "team": "ATL",
-          "status": "Active",
-          "active": true,
-          "injury_status": "Questionable",
-          "injury_notes": null,
-          "depth_chart_position": "LWR",
-          "depth_chart_order": 1,
-          "search_rank": 19
-        },
-        {
-          "player_id": "LV",
-          "name": "Raiders",
-          "position": "DEF",
-          "team": "LV",
-          "status": null,
-          "active": true,
-          "injury_status": null,
-          "injury_notes": null,
-          "depth_chart_position": null,
-          "depth_chart_order": null,
-          "search_rank": null
         }
       ],
       "reserve": [
@@ -671,19 +645,6 @@
           "search_rank": 32
         },
         {
-          "player_id": "12482",
-          "name": "Savion Williams",
-          "position": "WR",
-          "team": "GB",
-          "status": "Active",
-          "active": true,
-          "injury_status": null,
-          "injury_notes": null,
-          "depth_chart_position": "SWR",
-          "depth_chart_order": 3,
-          "search_rank": 679
-        },
-        {
           "player_id": "12499",
           "name": "Elic Ayomanor",
           "position": "WR",
@@ -710,19 +671,6 @@
           "search_rank": 45
         },
         {
-          "player_id": "12787",
-          "name": "Josh Williams",
-          "position": "RB",
-          "team": "TB",
-          "status": "Active",
-          "active": true,
-          "injury_status": null,
-          "injury_notes": null,
-          "depth_chart_position": "RB",
-          "depth_chart_order": 2,
-          "search_rank": 655
-        },
-        {
           "player_id": "13269",
           "name": "Fernando Mendoza",
           "position": "QB",
@@ -747,6 +695,19 @@
           "depth_chart_position": "RB",
           "depth_chart_order": 1,
           "search_rank": 118
+        },
+        {
+          "player_id": "1479",
+          "name": "Keenan Allen",
+          "position": "WR",
+          "team": "SF",
+          "status": "Active",
+          "active": true,
+          "injury_status": null,
+          "injury_notes": null,
+          "depth_chart_position": "RWR",
+          "depth_chart_order": 3,
+          "search_rank": 180
         },
         {
           "player_id": "2747",
@@ -840,10 +801,10 @@
           "search_rank": 64
         },
         {
-          "player_id": "LV",
-          "name": "Raiders",
+          "player_id": "PIT",
+          "name": "Steelers",
           "position": "DEF",
-          "team": "LV",
+          "team": "PIT",
           "status": null,
           "active": true,
           "injury_status": null,
@@ -86674,17 +86635,17 @@
                 {
                   "slot": "WR",
                   "player": {
-                    "player_id": "8167",
-                    "name": "Christian Watson",
+                    "player_id": "8112",
+                    "name": "Drake London",
                     "position": "WR",
-                    "team": "GB",
+                    "team": "ATL",
                     "status": "Active",
                     "active": true,
-                    "injury_status": null,
+                    "injury_status": "Questionable",
                     "injury_notes": null,
                     "depth_chart_position": "LWR",
-                    "depth_chart_order": 2,
-                    "search_rank": 64
+                    "depth_chart_order": 1,
+                    "search_rank": 19
                   },
                   "points": 0.0
                 },
@@ -86725,17 +86686,17 @@
                 {
                   "slot": "FLEX",
                   "player": {
-                    "player_id": "4983",
-                    "name": "DJ Moore",
+                    "player_id": "8167",
+                    "name": "Christian Watson",
                     "position": "WR",
-                    "team": "BUF",
+                    "team": "GB",
                     "status": "Active",
                     "active": true,
-                    "injury_status": "Questionable",
+                    "injury_status": null,
                     "injury_notes": null,
                     "depth_chart_position": "LWR",
-                    "depth_chart_order": 1,
-                    "search_rank": 49
+                    "depth_chart_order": 2,
+                    "search_rank": 64
                   },
                   "points": 0.0
                 },
@@ -86759,12 +86720,12 @@
                 {
                   "slot": "DEF",
                   "player": {
-                    "player_id": "0",
-                    "name": "0",
-                    "position": null,
-                    "team": null,
+                    "player_id": "PIT",
+                    "name": "Steelers",
+                    "position": "DEF",
+                    "team": "PIT",
                     "status": null,
-                    "active": null,
+                    "active": true,
                     "injury_status": null,
                     "injury_notes": null,
                     "depth_chart_position": null,
@@ -86809,22 +86770,6 @@
                 },
                 {
                   "player": {
-                    "player_id": "12482",
-                    "name": "Savion Williams",
-                    "position": "WR",
-                    "team": "GB",
-                    "status": "Active",
-                    "active": true,
-                    "injury_status": null,
-                    "injury_notes": null,
-                    "depth_chart_position": "SWR",
-                    "depth_chart_order": 3,
-                    "search_rank": 679
-                  },
-                  "points": 0.0
-                },
-                {
-                  "player": {
                     "player_id": "12499",
                     "name": "Elic Ayomanor",
                     "position": "WR",
@@ -86857,17 +86802,33 @@
                 },
                 {
                   "player": {
-                    "player_id": "12787",
-                    "name": "Josh Williams",
-                    "position": "RB",
-                    "team": "TB",
+                    "player_id": "1479",
+                    "name": "Keenan Allen",
+                    "position": "WR",
+                    "team": "SF",
                     "status": "Active",
                     "active": true,
                     "injury_status": null,
                     "injury_notes": null,
-                    "depth_chart_position": "RB",
-                    "depth_chart_order": 2,
-                    "search_rank": 655
+                    "depth_chart_position": "RWR",
+                    "depth_chart_order": 3,
+                    "search_rank": 180
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "4983",
+                    "name": "DJ Moore",
+                    "position": "WR",
+                    "team": "BUF",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": "Questionable",
+                    "injury_notes": null,
+                    "depth_chart_position": "LWR",
+                    "depth_chart_order": 1,
+                    "search_rank": 49
                   },
                   "points": 0.0
                 },
@@ -86884,38 +86845,6 @@
                     "depth_chart_position": "TE",
                     "depth_chart_order": 1,
                     "search_rank": 103
-                  },
-                  "points": 0.0
-                },
-                {
-                  "player": {
-                    "player_id": "8112",
-                    "name": "Drake London",
-                    "position": "WR",
-                    "team": "ATL",
-                    "status": "Active",
-                    "active": true,
-                    "injury_status": "Questionable",
-                    "injury_notes": null,
-                    "depth_chart_position": "LWR",
-                    "depth_chart_order": 1,
-                    "search_rank": 19
-                  },
-                  "points": 0.0
-                },
-                {
-                  "player": {
-                    "player_id": "LV",
-                    "name": "Raiders",
-                    "position": "DEF",
-                    "team": "LV",
-                    "status": null,
-                    "active": true,
-                    "injury_status": null,
-                    "injury_notes": null,
-                    "depth_chart_position": null,
-                    "depth_chart_order": null,
-                    "search_rank": null
                   },
                   "points": 0.0
                 }
@@ -88832,7 +88761,137 @@
           ]
         }
       ],
-      "transactions": []
+      "transactions": [
+        {
+          "transaction_id": "1444417158837727232",
+          "week": 17,
+          "type": "free_agent",
+          "status": "complete",
+          "created": 1798738395941,
+          "roster_ids": [
+            1
+          ],
+          "adds": [
+            {
+              "player": {
+                "player_id": "1479",
+                "name": "Keenan Allen",
+                "position": "WR",
+                "team": "SF",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "RWR",
+                "depth_chart_order": 3,
+                "search_rank": 180
+              },
+              "roster_id": 1,
+              "team_name": "El Guajolote Macias"
+            }
+          ],
+          "drops": [
+            {
+              "player": {
+                "player_id": "12482",
+                "name": "Savion Williams",
+                "position": "WR",
+                "team": "GB",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "SWR",
+                "depth_chart_order": 3,
+                "search_rank": 679
+              },
+              "roster_id": 1,
+              "team_name": "El Guajolote Macias"
+            }
+          ],
+          "waiver_bid": null
+        },
+        {
+          "transaction_id": "1444417028810108928",
+          "week": 17,
+          "type": "free_agent",
+          "status": "complete",
+          "created": 1798738364940,
+          "roster_ids": [
+            1
+          ],
+          "adds": [
+            {
+              "player": {
+                "player_id": "PIT",
+                "name": "Steelers",
+                "position": "DEF",
+                "team": "PIT",
+                "status": null,
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": null,
+                "depth_chart_order": null,
+                "search_rank": null
+              },
+              "roster_id": 1,
+              "team_name": "El Guajolote Macias"
+            }
+          ],
+          "drops": [
+            {
+              "player": {
+                "player_id": "12787",
+                "name": "Josh Williams",
+                "position": "RB",
+                "team": "TB",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "RB",
+                "depth_chart_order": 2,
+                "search_rank": 655
+              },
+              "roster_id": 1,
+              "team_name": "El Guajolote Macias"
+            }
+          ],
+          "waiver_bid": null
+        },
+        {
+          "transaction_id": "1444416852926156800",
+          "week": 17,
+          "type": "free_agent",
+          "status": "complete",
+          "created": 1798738323006,
+          "roster_ids": [
+            1
+          ],
+          "adds": [],
+          "drops": [
+            {
+              "player": {
+                "player_id": "LV",
+                "name": "Raiders",
+                "position": "DEF",
+                "team": "LV",
+                "status": null,
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": null,
+                "depth_chart_order": null,
+                "search_rank": null
+              },
+              "roster_id": 1,
+              "team_name": "El Guajolote Macias"
+            }
+          ],
+          "waiver_bid": null
+        }
+      ]
     }
   ]
 }
