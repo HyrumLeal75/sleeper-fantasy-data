@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T23:39:23.241333+00:00",
+  "generated_at": "2026-12-31T06:08:07.683741+00:00",
   "player_database_source": "cache",
   "schema_version": 4,
   "league_id": "1394662729981120512",
@@ -588,6 +588,19 @@
           "search_rank": 103
         },
         {
+          "player_id": "8112",
+          "name": "Drake London",
+          "position": "WR",
+          "team": "ATL",
+          "status": "Active",
+          "active": true,
+          "injury_status": "Out",
+          "injury_notes": null,
+          "depth_chart_position": "LWR",
+          "depth_chart_order": 1,
+          "search_rank": 19
+        },
+        {
           "player_id": "LV",
           "name": "Raiders",
           "position": "DEF",
@@ -614,19 +627,6 @@
           "depth_chart_position": "RB",
           "depth_chart_order": 3,
           "search_rank": 32
-        },
-        {
-          "player_id": "8112",
-          "name": "Drake London",
-          "position": "WR",
-          "team": "ATL",
-          "status": "Active",
-          "active": true,
-          "injury_status": "Out",
-          "injury_notes": null,
-          "depth_chart_position": "LWR",
-          "depth_chart_order": 1,
-          "search_rank": 19
         }
       ],
       "taxi": [],
@@ -4228,17 +4228,17 @@
         {
           "slot": "FLEX",
           "player": {
-            "player_id": "9225",
-            "name": "Tank Bigsby",
-            "position": "RB",
-            "team": "PHI",
+            "player_id": "11834",
+            "name": "Devaughn Vele",
+            "position": "WR",
+            "team": "NO",
             "status": "Active",
             "active": true,
             "injury_status": null,
             "injury_notes": null,
-            "depth_chart_position": "RB",
-            "depth_chart_order": 1,
-            "search_rank": 147
+            "depth_chart_position": "SWR",
+            "depth_chart_order": 3,
+            "search_rank": 209
           }
         },
         {
@@ -4302,19 +4302,6 @@
           "search_rank": 11
         },
         {
-          "player_id": "11834",
-          "name": "Devaughn Vele",
-          "position": "WR",
-          "team": "NO",
-          "status": "Active",
-          "active": true,
-          "injury_status": null,
-          "injury_notes": null,
-          "depth_chart_position": "SWR",
-          "depth_chart_order": 3,
-          "search_rank": 209
-        },
-        {
           "player_id": "12472",
           "name": "Raheim Sanders",
           "position": "RB",
@@ -4339,6 +4326,19 @@
           "depth_chart_position": "SWR",
           "depth_chart_order": 1,
           "search_rank": 105
+        },
+        {
+          "player_id": "9225",
+          "name": "Tank Bigsby",
+          "position": "RB",
+          "team": "PHI",
+          "status": "Active",
+          "active": true,
+          "injury_status": null,
+          "injury_notes": null,
+          "depth_chart_position": "RB",
+          "depth_chart_order": 1,
+          "search_rank": 147
         },
         {
           "player_id": "9501",
@@ -86445,17 +86445,17 @@
             {
               "slot": "FLEX",
               "player": {
-                "player_id": "9225",
-                "name": "Tank Bigsby",
-                "position": "RB",
-                "team": "PHI",
+                "player_id": "11834",
+                "name": "Devaughn Vele",
+                "position": "WR",
+                "team": "NO",
                 "status": "Active",
                 "active": true,
                 "injury_status": null,
                 "injury_notes": null,
-                "depth_chart_position": "RB",
-                "depth_chart_order": 1,
-                "search_rank": 147
+                "depth_chart_position": "SWR",
+                "depth_chart_order": 3,
+                "search_rank": 209
               },
               "points": 0.0
             },
@@ -86529,22 +86529,6 @@
             },
             {
               "player": {
-                "player_id": "11834",
-                "name": "Devaughn Vele",
-                "position": "WR",
-                "team": "NO",
-                "status": "Active",
-                "active": true,
-                "injury_status": null,
-                "injury_notes": null,
-                "depth_chart_position": "SWR",
-                "depth_chart_order": 3,
-                "search_rank": 209
-              },
-              "points": 0.0
-            },
-            {
-              "player": {
                 "player_id": "12472",
                 "name": "Raheim Sanders",
                 "position": "RB",
@@ -86588,6 +86572,22 @@
                 "depth_chart_position": "SWR",
                 "depth_chart_order": 1,
                 "search_rank": 105
+              },
+              "points": 0.0
+            },
+            {
+              "player": {
+                "player_id": "9225",
+                "name": "Tank Bigsby",
+                "position": "RB",
+                "team": "PHI",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "RB",
+                "depth_chart_order": 1,
+                "search_rank": 147
               },
               "points": 0.0
             },
@@ -88406,17 +88406,17 @@
                 {
                   "slot": "FLEX",
                   "player": {
-                    "player_id": "9225",
-                    "name": "Tank Bigsby",
-                    "position": "RB",
-                    "team": "PHI",
+                    "player_id": "11834",
+                    "name": "Devaughn Vele",
+                    "position": "WR",
+                    "team": "NO",
                     "status": "Active",
                     "active": true,
                     "injury_status": null,
                     "injury_notes": null,
-                    "depth_chart_position": "RB",
-                    "depth_chart_order": 1,
-                    "search_rank": 147
+                    "depth_chart_position": "SWR",
+                    "depth_chart_order": 3,
+                    "search_rank": 209
                   },
                   "points": 0.0
                 },
@@ -88490,22 +88490,6 @@
                 },
                 {
                   "player": {
-                    "player_id": "11834",
-                    "name": "Devaughn Vele",
-                    "position": "WR",
-                    "team": "NO",
-                    "status": "Active",
-                    "active": true,
-                    "injury_status": null,
-                    "injury_notes": null,
-                    "depth_chart_position": "SWR",
-                    "depth_chart_order": 3,
-                    "search_rank": 209
-                  },
-                  "points": 0.0
-                },
-                {
-                  "player": {
                     "player_id": "12472",
                     "name": "Raheim Sanders",
                     "position": "RB",
@@ -88549,6 +88533,22 @@
                     "depth_chart_position": "SWR",
                     "depth_chart_order": 1,
                     "search_rank": 105
+                  },
+                  "points": 0.0
+                },
+                {
+                  "player": {
+                    "player_id": "9225",
+                    "name": "Tank Bigsby",
+                    "position": "RB",
+                    "team": "PHI",
+                    "status": "Active",
+                    "active": true,
+                    "injury_status": null,
+                    "injury_notes": null,
+                    "depth_chart_position": "RB",
+                    "depth_chart_order": 1,
+                    "search_rank": 147
                   },
                   "points": 0.0
                 },
