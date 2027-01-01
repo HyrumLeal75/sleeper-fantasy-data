@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T23:29:30.719333+00:00",
+  "generated_at": "2027-01-01T06:42:11.886438+00:00",
   "player_database_source": "cache",
   "schema_version": 4,
   "league_id": "1394662729981120512",
@@ -1428,17 +1428,17 @@
           "search_rank": 679
         },
         {
-          "player_id": "7021",
-          "name": "Rico Dowdle",
+          "player_id": "13414",
+          "name": "Kaelon Black",
           "position": "RB",
-          "team": "PIT",
+          "team": "SF",
           "status": "Active",
           "active": true,
           "injury_status": null,
           "injury_notes": null,
           "depth_chart_position": "RB",
           "depth_chart_order": 2,
-          "search_rank": 65
+          "search_rank": 161
         },
         {
           "player_id": "8148",
@@ -1550,6 +1550,19 @@
           "search_rank": 132
         },
         {
+          "player_id": "13414",
+          "name": "Kaelon Black",
+          "position": "RB",
+          "team": "SF",
+          "status": "Active",
+          "active": true,
+          "injury_status": null,
+          "injury_notes": null,
+          "depth_chart_position": "RB",
+          "depth_chart_order": 2,
+          "search_rank": 161
+        },
+        {
           "player_id": "13417",
           "name": "De'Zhaun Stribling",
           "position": "WR",
@@ -1587,19 +1600,6 @@
           "depth_chart_position": "TE",
           "depth_chart_order": 1,
           "search_rank": 80
-        },
-        {
-          "player_id": "7021",
-          "name": "Rico Dowdle",
-          "position": "RB",
-          "team": "PIT",
-          "status": "Active",
-          "active": true,
-          "injury_status": null,
-          "injury_notes": null,
-          "depth_chart_position": "RB",
-          "depth_chart_order": 2,
-          "search_rank": 65
         },
         {
           "player_id": "7564",
@@ -86040,8 +86040,8 @@
       "week": 17,
       "my_result": {
         "week": 17,
-        "result": "T",
-        "points": 0.0,
+        "result": "W",
+        "points": 19.6,
         "lineup": [
           {
             "slot": "QB",
@@ -86126,7 +86126,7 @@
               "depth_chart_order": 2,
               "search_rank": 36
             },
-            "points": 0.0
+            "points": 19.6
           },
           {
             "slot": "TE",
@@ -87385,7 +87385,7 @@
                     "depth_chart_order": null,
                     "search_rank": null
                   },
-                  "points": 0.0
+                  "points": 6.0
                 }
               ]
             },
@@ -87393,7 +87393,7 @@
               "roster_id": 12,
               "team_name": "Los Mapachitos",
               "username": "Juanpmv",
-              "points": 0.0,
+              "points": 26.7,
               "lineup": [
                 {
                   "slot": "QB",
@@ -87427,7 +87427,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 7
                   },
-                  "points": 0.0
+                  "points": 26.7
                 },
                 {
                   "slot": "RB",
@@ -87657,7 +87657,7 @@
               "roster_id": 6,
               "team_name": "ivasol",
               "username": "ivasol",
-              "points": 0.0,
+              "points": 47.6,
               "lineup": [
                 {
                   "slot": "QB",
@@ -87674,7 +87674,7 @@
                     "depth_chart_order": 1,
                     "search_rank": 15
                   },
-                  "points": 0.0
+                  "points": 47.6
                 },
                 {
                   "slot": "RB",
@@ -87932,7 +87932,7 @@
               "roster_id": 8,
               "team_name": "This Is Our Year",
               "username": "juandelagarza",
-              "points": 0.0,
+              "points": 6.5,
               "lineup": [
                 {
                   "slot": "QB",
@@ -88051,7 +88051,7 @@
                     "depth_chart_order": 2,
                     "search_rank": 456
                   },
-                  "points": 0.0
+                  "points": 6.5
                 },
                 {
                   "slot": "K",
@@ -88503,7 +88503,7 @@
               "roster_id": 10,
               "team_name": "FearNando Mendoza",
               "username": "Hyrum75",
-              "points": 0.0,
+              "points": 19.6,
               "lineup": [
                 {
                   "slot": "QB",
@@ -88588,7 +88588,7 @@
                     "depth_chart_order": 2,
                     "search_rank": 36
                   },
-                  "points": 0.0
+                  "points": 19.6
                 },
                 {
                   "slot": "TE",
@@ -88762,6 +88762,55 @@
         }
       ],
       "transactions": [
+        {
+          "transaction_id": "1444595410101342208",
+          "week": 17,
+          "type": "free_agent",
+          "status": "complete",
+          "created": 1798780894354,
+          "roster_ids": [
+            3
+          ],
+          "adds": [
+            {
+              "player": {
+                "player_id": "13414",
+                "name": "Kaelon Black",
+                "position": "RB",
+                "team": "SF",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "RB",
+                "depth_chart_order": 2,
+                "search_rank": 161
+              },
+              "roster_id": 3,
+              "team_name": "Acaríciame El Lombardi"
+            }
+          ],
+          "drops": [
+            {
+              "player": {
+                "player_id": "7021",
+                "name": "Rico Dowdle",
+                "position": "RB",
+                "team": "PIT",
+                "status": "Active",
+                "active": true,
+                "injury_status": null,
+                "injury_notes": null,
+                "depth_chart_position": "RB",
+                "depth_chart_order": 2,
+                "search_rank": 65
+              },
+              "roster_id": 3,
+              "team_name": "Acaríciame El Lombardi"
+            }
+          ],
+          "waiver_bid": null
+        },
         {
           "transaction_id": "1444417158837727232",
           "week": 17,
