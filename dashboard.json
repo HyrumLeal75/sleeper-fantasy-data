@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T19:45:56.831331+00:00",
-  "player_database_source": "sleeper_api",
+  "generated_at": "2027-01-02T05:58:14.542239+00:00",
+  "player_database_source": "cache",
   "schema_version": 4,
   "league_id": "1394662729981120512",
   "season": "2026",
@@ -89,17 +89,17 @@
     {
       "slot": "WR1",
       "player": {
-        "player_id": "6786",
-        "name": "CeeDee Lamb",
+        "player_id": "12492",
+        "name": "Pat Bryant",
         "position": "WR",
-        "team": "DAL",
+        "team": "DEN",
         "status": "Active",
         "active": true,
-        "injury_status": "Doubtful",
+        "injury_status": null,
         "injury_notes": null,
-        "depth_chart_position": "LWR",
+        "depth_chart_position": "SWR",
         "depth_chart_order": 1,
-        "search_rank": 10
+        "search_rank": 172
       }
     },
     {
@@ -137,17 +137,17 @@
     {
       "slot": "FLEX",
       "player": {
-        "player_id": "12492",
-        "name": "Pat Bryant",
+        "player_id": "11620",
+        "name": "Rome Odunze",
         "position": "WR",
-        "team": "DEN",
+        "team": "CHI",
         "status": "Active",
         "active": true,
         "injury_status": null,
         "injury_notes": null,
-        "depth_chart_position": "SWR",
+        "depth_chart_position": "LWR",
         "depth_chart_order": 1,
-        "search_rank": 172
+        "search_rank": 65
       }
     },
     {
@@ -198,19 +198,6 @@
       "search_rank": 20
     },
     {
-      "player_id": "11620",
-      "name": "Rome Odunze",
-      "position": "WR",
-      "team": "CHI",
-      "status": "Active",
-      "active": true,
-      "injury_status": null,
-      "injury_notes": null,
-      "depth_chart_position": "LWR",
-      "depth_chart_order": 1,
-      "search_rank": 65
-    },
-    {
       "player_id": "11655",
       "name": "Tyrone Tracy Jr.",
       "position": "RB",
@@ -235,6 +222,19 @@
       "depth_chart_position": "RWR",
       "depth_chart_order": 1,
       "search_rank": 199
+    },
+    {
+      "player_id": "6786",
+      "name": "CeeDee Lamb",
+      "position": "WR",
+      "team": "DAL",
+      "status": "Active",
+      "active": true,
+      "injury_status": "Doubtful",
+      "injury_notes": null,
+      "depth_chart_position": "LWR",
+      "depth_chart_order": 1,
+      "search_rank": 10
     },
     {
       "player_id": "8132",
@@ -320,17 +320,17 @@
       {
         "slot": "WR1",
         "player": {
-          "player_id": "6786",
-          "name": "CeeDee Lamb",
+          "player_id": "12492",
+          "name": "Pat Bryant",
           "position": "WR",
-          "team": "DAL",
+          "team": "DEN",
           "status": "Active",
           "active": true,
-          "injury_status": "Doubtful",
+          "injury_status": null,
           "injury_notes": null,
-          "depth_chart_position": "LWR",
+          "depth_chart_position": "SWR",
           "depth_chart_order": 1,
-          "search_rank": 10
+          "search_rank": 172
         }
       },
       {
@@ -368,17 +368,17 @@
       {
         "slot": "FLEX",
         "player": {
-          "player_id": "12492",
-          "name": "Pat Bryant",
+          "player_id": "11620",
+          "name": "Rome Odunze",
           "position": "WR",
-          "team": "DEN",
+          "team": "CHI",
           "status": "Active",
           "active": true,
           "injury_status": null,
           "injury_notes": null,
-          "depth_chart_position": "SWR",
+          "depth_chart_position": "LWR",
           "depth_chart_order": 1,
-          "search_rank": 172
+          "search_rank": 65
         }
       },
       {
@@ -503,33 +503,33 @@
         {
           "slot": "TE",
           "player": {
-            "player_id": "3214",
-            "name": "Hunter Henry",
+            "player_id": "10859",
+            "name": "Sam LaPorta",
             "position": "TE",
-            "team": "NE",
+            "team": "DET",
             "status": "Active",
             "active": true,
             "injury_status": null,
             "injury_notes": null,
             "depth_chart_position": "TE",
             "depth_chart_order": 1,
-            "search_rank": 92
+            "search_rank": 58
           }
         },
         {
           "slot": "FLEX",
           "player": {
-            "player_id": "11834",
-            "name": "Devaughn Vele",
+            "player_id": "11783",
+            "name": "Ryan Flournoy",
             "position": "WR",
-            "team": "NO",
+            "team": "DAL",
             "status": "Active",
             "active": true,
             "injury_status": null,
             "injury_notes": null,
             "depth_chart_position": "SWR",
             "depth_chart_order": 3,
-            "search_rank": 209
+            "search_rank": 199
           }
         },
         {
